@@ -11,7 +11,7 @@
     "label": "標籤",
     "id": "tbldJciCsar1CCjYx"
   },
-  "recordCount": 146,
+  "recordCount": 151,
   "fields": [
     {
       "id": "fldGLkzEjr1wVn5CX",
@@ -74,6 +74,10 @@
           {
             "id": "reczL786PCWHraYmE",
             "name": "CCAPI 議會資訊平台"
+          },
+          {
+            "id": "rec4ymUjI3SKlHGg5",
+            "name": "台灣門牌經緯度查詢 / 台灣門牌地址轉經緯度 API（taiwan-address）"
           }
         ],
         "tag": "對策_開放資料 Open Data / API / Portal",
@@ -384,6 +388,14 @@
           {
             "id": "rectJsPMfwJ3IWAt5",
             "name": "空間泡泡"
+          },
+          {
+            "id": "rec4K1jss8poQV4ME",
+            "name": "強化台灣數位服務的網路韌性 How does your digital service’s internet resilience stand in Taiwan?"
+          },
+          {
+            "id": "rec59fjJcZem8rAwO",
+            "name": "留白投票所 / 政見兌現所"
           }
         ],
         "tag": "對策_情境網頁遊戲框架 / 模擬遊戲 / 心理測驗架構",
@@ -526,6 +538,10 @@
           {
             "id": "recxoEmd6YCrDieev",
             "name": "OpenTransLive 開源即時語音翻譯系統"
+          },
+          {
+            "id": "rec5JJDPTEBOOAWlx",
+            "name": "OwnVoice Meet"
           }
         ],
         "tag": "翻譯",
@@ -574,9 +590,13 @@
           {
             "id": "recODhbbzU5JzqbZJ",
             "name": "政治獻金數位化"
+          },
+          {
+            "id": "rec3li57sPE5g5IK7",
+            "name": "秒批 _ 鏡頭掃過，分數與作答結果一次完成"
           }
         ],
-        "tag": "OCR / 文字化",
+        "tag": "OCR / 文字化 / 影像辨識 ",
         "presentation name": [
           {
             "id": "reca84dnTHkxfx4Sj",
@@ -735,7 +755,7 @@
           },
           {
             "id": "recJKSO4l4l3Qce1E",
-            "name": "零時小學校"
+            "name": "零時小學校 Sch001"
           },
           {
             "id": "reczgPKqGuibIlmXZ",
@@ -976,7 +996,7 @@
           },
           {
             "id": "recjxrp1mYyNRKPFS",
-            "name": "群眾標註地圖工具"
+            "name": "CommuTag 群眾標註地圖工具"
           },
           {
             "id": "recQfQpnFuR7TvXcG",
@@ -2321,6 +2341,14 @@
           {
             "id": "recOq2iR7bw3wSTBr",
             "name": "臺灣黑熊通報與資訊平台"
+          },
+          {
+            "id": "rec3wuqxqjEvrSi9w",
+            "name": "CommuTag 2.0 開源群眾標記專案復活計劃"
+          },
+          {
+            "id": "rec5q9loCFYrxDU5j",
+            "name": "東港好鎮_東港生活大小事，一頁找齊。"
           }
         ],
         "tag": "對策_群眾外包 Crowdsourcing"
@@ -2459,6 +2487,26 @@
           {
             "id": "recy2oNFD9FX5RlN6",
             "name": "籽樂教育SEL服務"
+          },
+          {
+            "id": "recA9CGk2LlWYfyy5",
+            "name": "淨零量能雷達圖"
+          },
+          {
+            "id": "recB7fFAxffZXdSaw",
+            "name": "TaigiCubes"
+          },
+          {
+            "id": "rec3wuqxqjEvrSi9w",
+            "name": "CommuTag 2.0 開源群眾標記專案復活計劃"
+          },
+          {
+            "id": "rec3li57sPE5g5IK7",
+            "name": "秒批 _ 鏡頭掃過，分數與作答結果一次完成"
+          },
+          {
+            "id": "rec7UcERWiep1jXJP",
+            "name": "DocuSky 數位人文學術研究平台"
           }
         ],
         "tag": "對策_小幫手 / 小工具"
@@ -2520,6 +2568,18 @@
           {
             "id": "recovGGCM1idUzpUe",
             "name": "BopoBear _ 為外國人設計的注音符號學習網頁"
+          },
+          {
+            "id": "recB7fFAxffZXdSaw",
+            "name": "TaigiCubes"
+          },
+          {
+            "id": "rec4tvO6Bk286oDjP",
+            "name": "karamome 唱歌學台語"
+          },
+          {
+            "id": "rec4w2gO2HPMtw6KN",
+            "name": "台語文閱讀輔助系統"
           }
         ],
         "tag": "社會文化-文字 / 語言 / 發音"
@@ -2576,9 +2636,21 @@
           {
             "id": "reck8etov5ciHSMnx",
             "name": "視覺化速查選舉資料庫"
+          },
+          {
+            "id": "rec59fjJcZem8rAwO",
+            "name": "留白投票所 / 政見兌現所"
+          },
+          {
+            "id": "rec5g41rl4sQusKs1",
+            "name": "Formosa Bulletin 認識你的候選人，掌握每一份政見"
+          },
+          {
+            "id": "rec6pLvj1zZLNo4JY",
+            "name": "政治設計"
           }
         ],
-        "tag": "選舉"
+        "tag": "選舉 / 政見"
       }
     },
     {
@@ -2627,9 +2699,26 @@
           {
             "id": "recFwd9Fks9TXTUMh",
             "name": "臺灣好植地 Patch by Planting"
+          },
+          {
+            "id": "recAevREZPKyZIcPF",
+            "name": "樹導航 Treeway"
           }
         ],
         "tag": "樹木 / 種樹"
+      }
+    },
+    {
+      "id": "rec9QUU1TuSS9kjWC",
+      "createdTime": "2026-04-21T02:57:20.000Z",
+      "fields": {
+        "project list": [
+          {
+            "id": "rec2kIjDr3z8ZAARn",
+            "name": "文字勞動者（藝評）支持計畫"
+          }
+        ],
+        "tag": "加密貨幣"
       }
     },
     {
@@ -2694,6 +2783,10 @@
           {
             "id": "recwHZT8o0zVnLocv",
             "name": "最佳路徑交通費計算工具"
+          },
+          {
+            "id": "rec5Cz0BdrNT0kdtj",
+            "name": "Kindwide 開闊 _ 營運工具"
           }
         ],
         "tag": "NGO 會務"
@@ -2766,6 +2859,14 @@
           {
             "id": "recF6BAX3TYNNWHaO",
             "name": "Ian Open News 開放科技閱讀版"
+          },
+          {
+            "id": "rec4K1jss8poQV4ME",
+            "name": "強化台灣數位服務的網路韌性 How does your digital service’s internet resilience stand in Taiwan?"
+          },
+          {
+            "id": "rec57vWAV4mM3KPvP",
+            "name": "台灣海纜動態地圖"
           }
         ],
         "tag": "網路治理"
@@ -2816,6 +2917,40 @@
           }
         ],
         "tag": "對策_專案續命 / 早年網站改版續航"
+      }
+    },
+    {
+      "id": "recdoPkBGzyPCMupt",
+      "createdTime": "2026-04-21T02:57:20.000Z",
+      "fields": {
+        "project list": [
+          {
+            "id": "recA9CGk2LlWYfyy5",
+            "name": "淨零量能雷達圖"
+          }
+        ],
+        "tag": "永續 / 淨零 / 減碳 / 低碳"
+      }
+    },
+    {
+      "id": "receaz5yZ704OHm4Y",
+      "createdTime": "2026-04-21T02:57:20.000Z",
+      "fields": {
+        "project list": [
+          {
+            "id": "rec2kIjDr3z8ZAARn",
+            "name": "文字勞動者（藝評）支持計畫"
+          },
+          {
+            "id": "recMxR3Y5DH7vVBpP",
+            "name": "求職小幫手"
+          },
+          {
+            "id": "recGxLs2qNaBY4XLt",
+            "name": "GoodJob 職場透明化運動"
+          }
+        ],
+        "tag": "勞動權益 / 職場"
       }
     },
     {
@@ -2956,6 +3091,10 @@
           {
             "id": "recr7RAYkd9Z8o8L5",
             "name": "地方實踐指南"
+          },
+          {
+            "id": "rec5q9loCFYrxDU5j",
+            "name": "東港好鎮_東港生活大小事，一頁找齊。"
           }
         ],
         "tag": "對策_各項資訊彙整提供給使用者 / 懶人包 / 一站式"
@@ -2969,6 +3108,10 @@
           {
             "id": "recAeUCNREg7xMWVv",
             "name": "HePai | 合拍"
+          },
+          {
+            "id": "rec4tvO6Bk286oDjP",
+            "name": "karamome 唱歌學台語"
           }
         ],
         "tag": "音樂"
@@ -3120,6 +3263,10 @@
           {
             "id": "recwHZT8o0zVnLocv",
             "name": "最佳路徑交通費計算工具"
+          },
+          {
+            "id": "recAevREZPKyZIcPF",
+            "name": "樹導航 Treeway"
           }
         ],
         "tag": "路徑分析"
@@ -3174,6 +3321,10 @@
           {
             "id": "recxUfF1F3rwwAiUS",
             "name": "建築人的 AI 提示詞社群"
+          },
+          {
+            "id": "recVc8JtkANdA8IcQ",
+            "name": "rep0rter"
           }
         ],
         "tag": "AI"
@@ -3207,6 +3358,26 @@
           {
             "id": "recwigJuoaWU1hth4",
             "name": "地籍查詢 APP"
+          },
+          {
+            "id": "rec3wuqxqjEvrSi9w",
+            "name": "CommuTag 2.0 開源群眾標記專案復活計劃"
+          },
+          {
+            "id": "rec4ymUjI3SKlHGg5",
+            "name": "台灣門牌經緯度查詢 / 台灣門牌地址轉經緯度 API（taiwan-address）"
+          },
+          {
+            "id": "recbzHnQvonWANYXr",
+            "name": "Open Street Map"
+          },
+          {
+            "id": "recbCmaD0E157W6Jn",
+            "name": "HOT Tasking Manager 開放街圖繪製工作特定任務區"
+          },
+          {
+            "id": "rec7UcERWiep1jXJP",
+            "name": "DocuSky 數位人文學術研究平台"
           }
         ],
         "tag": "地圖 GIS"
@@ -3231,6 +3402,19 @@
           }
         ],
         "tag": "對策_建立參與者的成就系統 / 貢獻歷程"
+      }
+    },
+    {
+      "id": "recvFBugXfNpCZ0jB",
+      "createdTime": "2026-04-21T02:57:20.000Z",
+      "fields": {
+        "project list": [
+          {
+            "id": "rec4ymUjI3SKlHGg5",
+            "name": "台灣門牌經緯度查詢 / 台灣門牌地址轉經緯度 API（taiwan-address）"
+          }
+        ],
+        "tag": "門牌地址"
       }
     },
     {
@@ -3261,6 +3445,23 @@
           }
         ],
         "tag": "能源 / 電力"
+      }
+    },
+    {
+      "id": "recVkjb93q2V1egmx",
+      "createdTime": "2026-04-21T02:57:20.000Z",
+      "fields": {
+        "project list": [
+          {
+            "id": "rec5q9loCFYrxDU5j",
+            "name": "東港好鎮_東港生活大小事，一頁找齊。"
+          },
+          {
+            "id": "rec6jNhVrkpdjuHCv",
+            "name": "六張犁生活雷達"
+          }
+        ],
+        "tag": "對策_地理地區範圍內的數位工具"
       }
     },
     {
@@ -3331,6 +3532,19 @@
       }
     },
     {
+      "id": "recYWJKefNo6ee1uJ",
+      "createdTime": "2026-04-21T02:57:20.000Z",
+      "fields": {
+        "project list": [
+          {
+            "id": "rec57vWAV4mM3KPvP",
+            "name": "台灣海纜動態地圖"
+          }
+        ],
+        "tag": "海纜"
+      }
+    },
+    {
       "id": "recZPAiEQdIo02zkC",
       "createdTime": "2026-04-21T02:57:20.000Z",
       "fields": {
@@ -3354,6 +3568,10 @@
           {
             "id": "reczRV5Xq49W7CIrj",
             "name": "Talk to the City (T3C)"
+          },
+          {
+            "id": "rec7xmWyF3niMVMPV",
+            "name": "Civic Talk"
           }
         ],
         "tag": "對策_數位審議討論工具 / 意見徵集與分群"
@@ -3841,6 +4059,10 @@
           {
             "id": "receEtZGRmpPAheFr",
             "name": "重機車友 ❘ 各區路況天氣、資訊分享中心"
+          },
+          {
+            "id": "rec5q9loCFYrxDU5j",
+            "name": "東港好鎮_東港生活大小事，一頁找齊。"
           }
         ],
         "tag": "環境-道路"
@@ -4453,6 +4675,10 @@
           {
             "id": "recXuErizHTo8mJKS",
             "name": "紅火蟻防治中心通報網頁"
+          },
+          {
+            "id": "rec5q9loCFYrxDU5j",
+            "name": "東港好鎮_東港生活大小事，一頁找齊。"
           }
         ],
         "tag": "生物-外來種移除"
@@ -5378,6 +5604,10 @@
           {
             "id": "rec9b9UkWQ5vqHqvF",
             "name": "ROCKD"
+          },
+          {
+            "id": "recAH8q1iYOcOUIuC",
+            "name": "地質圖判釋工作台"
           }
         ],
         "tag": "環境-地質景觀"
@@ -5623,23 +5853,6 @@
           }
         ],
         "tag": "環境-工廠"
-      }
-    },
-    {
-      "id": "recXtG6H9fNcdTrKw",
-      "createdTime": "2026-11-16T01:39:52.000Z",
-      "fields": {
-        "project list": [
-          {
-            "id": "recbzHnQvonWANYXr",
-            "name": "Open Street Map"
-          },
-          {
-            "id": "recbCmaD0E157W6Jn",
-            "name": "HOT Tasking Manager 開放街圖繪製工作特定任務區"
-          }
-        ],
-        "tag": "環境-地理資料"
       }
     },
     {

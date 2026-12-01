@@ -146,7 +146,7 @@
           },
           {
             "id": "recJKSO4l4l3Qce1E",
-            "name": "零時小學校"
+            "name": "零時小學校 Sch001"
           },
           {
             "id": "reczgPKqGuibIlmXZ",
@@ -279,10 +279,26 @@
           {
             "id": "recvND3M6MtYvrYIX",
             "name": "班級排座位工具"
+          },
+          {
+            "id": "recB7fFAxffZXdSaw",
+            "name": "TaigiCubes"
+          },
+          {
+            "id": "rec3li57sPE5g5IK7",
+            "name": "秒批 _ 鏡頭掃過，分數與作答結果一次完成"
+          },
+          {
+            "id": "rec4tvO6Bk286oDjP",
+            "name": "karamome 唱歌學台語"
+          },
+          {
+            "id": "rec4w2gO2HPMtw6KN",
+            "name": "台語文閱讀輔助系統"
           }
         ],
         "行政院永續會提出的台灣版目標側重方向": "核心目標 04 確保全面、公平及高品質教育，提倡終身學習",
-        "多少個專案？": 42,
+        "多少個專案？": 46,
         "特別備註選入條件": "chewei> 語言、字體類的專案，可能會採用此分類\nchewei> 國家寶藏、文件與文獻",
         "影響力類別": "4-SDGS-優質教育"
       }
@@ -1002,10 +1018,22 @@
           {
             "id": "rectH3zdErwVMdksg",
             "name": "AI 設計策略生成工具"
+          },
+          {
+            "id": "rec4ymUjI3SKlHGg5",
+            "name": "台灣門牌經緯度查詢 / 台灣門牌地址轉經緯度 API（taiwan-address）"
+          },
+          {
+            "id": "rec4K1jss8poQV4ME",
+            "name": "強化台灣數位服務的網路韌性 How does your digital service’s internet resilience stand in Taiwan?"
+          },
+          {
+            "id": "rec57vWAV4mM3KPvP",
+            "name": "台灣海纜動態地圖"
           }
         ],
         "行政院永續會提出的台灣版目標側重方向": "核心目標 09 建構民眾可負擔、安全、對環境友善，且具韌性及可永續發展的運輸",
-        "多少個專案？": 13,
+        "多少個專案？": 16,
         "影響力類別": "9-SDGS-工業化、創新及基礎建設"
       }
     },
@@ -1742,10 +1770,18 @@
           {
             "id": "recoAAtC9UCND8vJX",
             "name": "NEXT GEN 生育門檻可視化"
+          },
+          {
+            "id": "rec6jNhVrkpdjuHCv",
+            "name": "六張犁生活雷達"
+          },
+          {
+            "id": "rec5q9loCFYrxDU5j",
+            "name": "東港好鎮_東港生活大小事，一頁找齊。"
           }
         ],
         "行政院永續會提出的台灣版目標側重方向": "核心目標 03 確保及促進各年齡層健康生活與福祉",
-        "多少個專案？": 72,
+        "多少個專案？": 74,
         "特別備註選入條件": "chewei> 醫療與健康相關\nchewei> 救災、災情整合相關專案",
         "影響力類別": "3-SDGS-健全生活品質"
       }
@@ -2146,10 +2182,18 @@
           {
             "id": "recuto6IT6WqThe1o",
             "name": "邊坡穩定風險模擬系統"
+          },
+          {
+            "id": "recA9CGk2LlWYfyy5",
+            "name": "淨零量能雷達圖"
+          },
+          {
+            "id": "recAevREZPKyZIcPF",
+            "name": "樹導航 Treeway"
           }
         ],
         "行政院永續會提出的台灣版目標側重方向": "核心目標 11 建構具包容、安全、韌性及永續特質的城市與鄉村",
-        "多少個專案？": 98,
+        "多少個專案？": 100,
         "特別備註選入條件": "chewei> 農業生產相關專案\nchewei> 環境污染防治相關\nchewei> 居住相關\nchewei> 文化資產相關\nchewei> 空間政策與規劃政策相關",
         "影響力類別": "11-SDGS-永續城鄉"
       }
@@ -2289,10 +2333,18 @@
           {
             "id": "recxJwIMYjYuE6VE2",
             "name": "考上社工師"
+          },
+          {
+            "id": "rec2kIjDr3z8ZAARn",
+            "name": "文字勞動者（藝評）支持計畫"
+          },
+          {
+            "id": "rec5Cz0BdrNT0kdtj",
+            "name": "Kindwide 開闊 _ 營運工具"
           }
         ],
         "行政院永續會提出的台灣版目標側重方向": "核心目標 08 促進包容且永續的經濟成長，提升勞動生產力，確保全民享有優質就業機會",
-        "多少個專案？": 9,
+        "多少個專案？": 11,
         "特別備註選入條件": "chewei> 勞動條件相關\nchewei> 公司資料、集團資料相關",
         "影響力類別": "8-SDGS-良好就業和經濟成長"
       }
@@ -2433,10 +2485,30 @@
           {
             "id": "reczL786PCWHraYmE",
             "name": "CCAPI 議會資訊平台"
+          },
+          {
+            "id": "rec59fjJcZem8rAwO",
+            "name": "留白投票所 / 政見兌現所"
+          },
+          {
+            "id": "rec5g41rl4sQusKs1",
+            "name": "Formosa Bulletin 認識你的候選人，掌握每一份政見"
+          },
+          {
+            "id": "rec5pRVGetGoOmQon",
+            "name": "[蒐集] 民意代表的數位實踐"
+          },
+          {
+            "id": "rec6pLvj1zZLNo4JY",
+            "name": "政治設計"
+          },
+          {
+            "id": "rec7xmWyF3niMVMPV",
+            "name": "Civic Talk"
           }
         ],
         "行政院永續會提出的台灣版目標側重方向": "無",
-        "多少個專案？": 33,
+        "多少個專案？": 38,
         "特別備註選入條件": "chewei> 立法院國會相關專案\nchewei> 投票指南相關\nchewei> 公職監督、課責相關\nchewei> 預算視覺化與資金監督\nchewei> 政策影響評估，例如「你被服貿了嗎?」",
         "影響力類別": "18-行政制度變革與民主治理"
       }
@@ -2616,7 +2688,7 @@
           },
           {
             "id": "recjxrp1mYyNRKPFS",
-            "name": "群眾標註地圖工具"
+            "name": "CommuTag 群眾標註地圖工具"
           },
           {
             "id": "recfN5MqYeRvFSDJH",
@@ -2877,10 +2949,18 @@
           {
             "id": "reczL786PCWHraYmE",
             "name": "CCAPI 議會資訊平台"
+          },
+          {
+            "id": "rec3wuqxqjEvrSi9w",
+            "name": "CommuTag 2.0 開源群眾標記專案復活計劃"
+          },
+          {
+            "id": "rec4ymUjI3SKlHGg5",
+            "name": "台灣門牌經緯度查詢 / 台灣門牌地址轉經緯度 API（taiwan-address）"
           }
         ],
         "行政院永續會提出的台灣版目標側重方向": "無",
-        "多少個專案？": 108,
+        "多少個專案？": 110,
         "特別備註選入條件": "chewei> 社群基礎建設、社群治理、籌辦黑客松的工具或經驗\nchewei> 把主題內容轉變成「開放資料or結構化資料」進行應用推廣的專案\nchewei> hackfoldr\nchewei> Ptt\nchewei> 數位人權相關專案",
         "影響力類別": "20-開放資料與開源社群基礎建設"
       }
