@@ -1,0 +1,33 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recTnExdXdHC3msAt",
+  "issue": 28,
+  "changes": [
+    {
+      "field": "project name EN",
+      "from": "Moedict",
+      "to": "MoeDict"
+    },
+    {
+      "field": "Intro",
+      "from": "萌典共收錄十六萬筆國語、兩萬筆臺語、一萬四千筆客語條目，並支援「自動完成」功能及「%_ *? ^.$」等萬用字元。",
+      "to": "萌典共收錄十六萬筆國語、兩萬筆臺語、一萬四千筆客語條目，並支援「自動完成」功能及「%_ *? ^.$」等萬用字元。\n定義裡的每個字詞都可以點擊連到說明。"
+    },
+    {
+      "field": "Website URL",
+      "from": "https://www.moedict.tw/",
+      "to": "https://www.moedict.tw"
+    },
+    {
+      "field": "github",
+      "from": "https://github.com/g0v/moedict-webkit",
+      "to": "https://github.com/g0v/moedict.tw"
+    },
+    {
+      "field": "document",
+      "from": "http://x.co/moedict",
+      "to": "https://www.moedict.tw/about"
+    }
+  ]
+}
