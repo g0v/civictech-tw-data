@@ -1,6 +1,6 @@
 name: 修改申請寫回 Airtable
 
-# 修改申請（edits/issue-*.json）合併進 main 之後，用 scripts/apply-edit.mjs 寫回 Airtable，
+# 修改申請（edits/issue-*.json：社群從 issue 送來的；edits/insight-*.json：AI insight 批次）合併進 main 之後，用 scripts/apply-edit.mjs 寫回 Airtable，
 # 結果留言在原本的 PR 上。Airtable 是正本；data/ 由每日同步帶回，這裡不動它。
 #
 # 寫回前會比對 Airtable 現值是否還是申請時的值，不是就整份不寫（exit 2）。
@@ -9,7 +9,7 @@ name: 修改申請寫回 Airtable
 on:
   push:
     branches: [main]
-    paths: ['edits/issue-*.json']
+    paths: ['edits/issue-*.json', 'edits/insight-*.json']
   workflow_dispatch:
     inputs:
       file:
@@ -47,10 +47,12 @@ jobs:
           if [ -n "$INPUT_FILE" ]; then
             files="$INPUT_FILE"
           else
-            files=$(git diff --name-only --diff-filter=AM "$BEFORE" "$GITHUB_SHA" -- 'edits/issue-*.json')
+            files=$(git diff --name-only --diff-filter=AM "$BEFORE" "$GITHUB_SHA" -- 'edits/issue-*.json' 'edits/insight-*.json')
           fi
           pr=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/pulls" --jq '.[0].number // empty')
-          failed=0
+          # 一次合併可能有幾十份（AI insight 批次），所以結果收成 PR 上的一則留言，
+          # 成功的只列一行，失敗與衝突才附完整輸出
+          failed=0; ok=0; : > comment.md
           for f in $files; do
             set +e
             node scripts/apply-edit.mjs "$f" --apply ${BASE_OVERRIDE:+--base "$BASE_OVERRIDE"} > out.txt 2>&1
@@ -58,14 +60,20 @@ jobs:
             set -e
             cat out.txt
             case $code in
-              0) head="✅ \`$f\` 已寫回 Airtable，隔天同步後出現在 civictech.tw。" ;;
+              0) ok=$((ok + 1)); echo "- ✅ \`$f\`" >> ok.md; continue ;;
               2) head="⚠️ \`$f\` 沒有寫入：申請送出後，Airtable 上的值被改過了。請到 Airtable 看過再決定。" ;;
               *) head="❌ \`$f\` 寫回失敗，請看 Actions 的紀錄。" ;;
             esac
-            [ $code -ne 0 ] && failed=1
-            if [ -n "$pr" ]; then
-              { echo "$head"; echo; echo '```'; cat out.txt; echo '```'; } > comment.md
-              gh pr comment "$pr" --body-file comment.md
-            fi
+            failed=1
+            { echo "$head"; echo; echo '```'; cat out.txt; echo '```'; echo; } >> comment.md
           done
+          if [ -n "$pr" ]; then
+            {
+              echo "寫回 Airtable：成功 $ok 份，隔天同步後出現在 civictech.tw。"
+              echo
+              cat comment.md
+              [ -s ok.md ] && { echo "<details><summary>成功的 $ok 份</summary>"; echo; cat ok.md; echo; echo "</details>"; }
+            } > summary.md
+            gh pr comment "$pr" --body-file summary.md
+          fi
           exit $failed
