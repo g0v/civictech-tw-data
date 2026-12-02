@@ -11,7 +11,7 @@
     "label": "公民科技專案",
     "id": "tblDkM54gu9kbmAbW"
   },
-  "recordCount": 669,
+  "recordCount": 670,
   "fields": [
     {
       "id": "fldRxrQ1qAuQfqDOS",
@@ -25390,6 +25390,10 @@
           {
             "id": "reccfTvsPvkXCFDpx",
             "name": "對策_小幫手 / 小工具"
+          },
+          {
+            "id": "recdNeiBAdxy2ZpkE",
+            "name": "對策_專案續命 / 早年網站改版續航"
           }
         ],
         "Website URL": "https://g0v.hackmd.io/@Dong/CommuTag",
@@ -25727,6 +25731,43 @@
           }
         ],
         "Website URL": "https://politicsdesign.tw/gallery"
+      }
+    },
+    {
+      "id": "rec79XT6Had3JPVUj",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "影響力類別": [
+          {
+            "id": "recOjCFAJLMF0vXek",
+            "name": "3-SDGS-健全生活品質"
+          }
+        ],
+        "project name": "急救站佈局挑戰",
+        "標籤": [
+          {
+            "id": "rec0j8YA5iuE4rKh0",
+            "name": "對策_情境網頁遊戲框架 / 模擬遊戲 / 心理測驗架構"
+          },
+          {
+            "id": "reccfTvsPvkXCFDpx",
+            "name": "對策_小幫手 / 小工具"
+          },
+          {
+            "id": "reckURZyLLwUuaoAZ",
+            "name": "健康與醫療"
+          },
+          {
+            "id": "recDTnGInCF2SMqef",
+            "name": "防災-社區人員培訓"
+          },
+          {
+            "id": "recz7luUrceNu2NAp",
+            "name": "防災"
+          }
+        ],
+        "Website URL": "https://u101001702.github.io/medical-station-game/game/",
+        "補充內容筆記區": "https://www.facebook.com/share/1A8FshmmKh/"
       }
     },
     {
