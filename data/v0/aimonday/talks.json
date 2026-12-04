@@ -10,7 +10,7 @@
     "name": "講題",
     "label": "講題"
   },
-  "recordCount": 72,
+  "recordCount": 73,
   "records": [
     {
       "id": "2026-02-08-congressthon-1",
@@ -670,8 +670,15 @@
       "open_slot": false,
       "duration_min": 20,
       "slides_url": "https://docs.google.com/presentation/d/1n0ZGY4gHX0SZAULvRM1lejSMntlokk7HVect6zWCksQ/edit?slide=id.g3790eff3c71_0_75#slide=id.g3790eff3c71_0_75",
-      "video": null,
-      "keywords": [],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=0oMPoMS1nN4",
+        "youtube_id": "0oMPoMS1nN4",
+        "start_sec": 0
+      },
+      "keywords": [
+        "假訊息",
+        "資訊操弄"
+      ],
       "license": "CC-BY",
       "license_status": "confirmed"
     },
@@ -693,9 +700,14 @@
       "open_slot": false,
       "duration_min": null,
       "slides_url": null,
-      "video": null,
+      "video": {
+        "url": "https://www.youtube.com/watch?v=0oMPoMS1nN4&t=1772s",
+        "youtube_id": "0oMPoMS1nN4",
+        "start_sec": 1772
+      },
       "keywords": [
-        "用藥資訊"
+        "仿單用藥資訊",
+        "與醫院合作"
       ],
       "license": "CC-BY",
       "license_status": "confirmed"
@@ -718,8 +730,15 @@
       "open_slot": false,
       "duration_min": null,
       "slides_url": null,
-      "video": null,
-      "keywords": [],
+      "video": {
+        "url": "https://www.youtube.com/watch?v=0oMPoMS1nN4&t=3725s",
+        "youtube_id": "0oMPoMS1nN4",
+        "start_sec": 3725
+      },
+      "keywords": [
+        "Skill",
+        "文字工作"
+      ],
       "license": null,
       "license_status": "pending"
     },
@@ -728,11 +747,18 @@
       "event_id": "2026-12-07-ai-monday",
       "order": 1,
       "kind": "talk",
-      "title": null,
-      "description": null,
-      "speakers": [],
-      "open_slot": true,
-      "duration_min": null,
+      "title": "AI 培力課程設計經驗分享：從公部門、NGO 到企業",
+      "description": "分享自 2025 年起在公部門、NGO 與企業等場域推廣 AI 應用的經驗，包括如何讓學員先想清楚再用 AI、帶著自己的問題或工作流程進教室，以及在工具快速變化下，如何培養學員的判斷力，換了工具也能持續應用。",
+      "speakers": [
+        {
+          "name": "林靜",
+          "affiliation": null,
+          "affiliation_url": null,
+          "url": null
+        }
+      ],
+      "open_slot": false,
+      "duration_min": 10,
       "slides_url": null,
       "video": null,
       "keywords": [],
@@ -744,11 +770,18 @@
       "event_id": "2026-12-07-ai-monday",
       "order": 2,
       "kind": "talk",
-      "title": null,
-      "description": null,
-      "speakers": [],
-      "open_slot": true,
-      "duration_min": null,
+      "title": "AI 素養推廣經驗分享",
+      "description": "分享從 2025 年底擔任 AIA 種子教師至今的 AI 素養推廣經驗。除了聊聊這段期間的推廣模式、教材設計與互動方法之外，也試著整理出針對不同受眾的需求與推廣策略，並回顧實際推廣成效及過程中所遇到的挑戰。",
+      "speakers": [
+        {
+          "name": "謝宜暉",
+          "affiliation": null,
+          "affiliation_url": null,
+          "url": null
+        }
+      ],
+      "open_slot": false,
+      "duration_min": 10,
       "slides_url": null,
       "video": null,
       "keywords": [],
@@ -760,11 +793,41 @@
       "event_id": "2026-12-07-ai-monday",
       "order": 3,
       "kind": "talk",
-      "title": null,
+      "title": "讓 AI 成為神隊友而非豬隊友：有溫度的 AI 培力推廣心法",
+      "description": "針對沒時間學科技、又擔心個資外洩的第一線工作者，分享如何設計「無痛上手」的 AI 培力課程。從破除心理抗拒、現場任務實作，到建立隱私保護與人工核實的安全邊界，提供跨領域種子教師最實用的教學引導策略。",
+      "speakers": [
+        {
+          "name": "張盟宜",
+          "affiliation": null,
+          "affiliation_url": null,
+          "url": null
+        }
+      ],
+      "open_slot": false,
+      "duration_min": 10,
+      "slides_url": null,
+      "video": null,
+      "keywords": [],
+      "license": null,
+      "license_status": null
+    },
+    {
+      "id": "2026-12-07-ai-monday-4",
+      "event_id": "2026-12-07-ai-monday",
+      "order": 4,
+      "kind": "talk",
+      "title": "綜合交流",
       "description": null,
-      "speakers": [],
-      "open_slot": true,
-      "duration_min": null,
+      "speakers": [
+        {
+          "name": "AI 培力課程推廣經驗座談",
+          "affiliation": null,
+          "affiliation_url": null,
+          "url": null
+        }
+      ],
+      "open_slot": false,
+      "duration_min": 20,
       "slides_url": null,
       "video": null,
       "keywords": [],

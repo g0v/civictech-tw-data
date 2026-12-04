@@ -209,7 +209,7 @@
       "series": "AI Monday",
       "series_slug": "ai-monday",
       "theme": null,
-      "status": "已排定",
+      "status": "已完成",
       "start_time": "20:00",
       "end_time": "21:30",
       "format": "線上",
@@ -239,18 +239,34 @@
       "series": "AI Monday",
       "series_slug": "ai-monday",
       "theme": null,
-      "status": "邀約中",
-      "start_time": null,
-      "end_time": null,
-      "format": null,
+      "status": "已排定",
+      "start_time": "20:00",
+      "end_time": "21:30",
+      "format": "線上",
       "venue": null,
       "notes_url": null,
       "sponsor": null,
-      "promotions": [],
+      "promotions": [
+        {
+          "text": "01/09 週六上下午 g0v 黑客松\n．高雄左營高鐵共構大樓四樓，高雄市新興區七賢一路294號\n．臺北場地，重慶南路三段 2 號 2 樓",
+          "urls": []
+        },
+        {
+          "text": "01/10 週日上下午 g0v 黑客松\n．屏東市讀者城市空間，屏東縣屏東市民生路4-17號\n．臺北場地，重慶南路三段 2 號 2 樓",
+          "urls": []
+        },
+        {
+          "text": "訂閱揪松團電子報 https://g0v-jothon.oen.tw/",
+          "urls": [
+            "https://g0v-jothon.oen.tw/"
+          ]
+        }
+      ],
       "talk_ids": [
         "2026-12-07-ai-monday-1",
         "2026-12-07-ai-monday-2",
-        "2026-12-07-ai-monday-3"
+        "2026-12-07-ai-monday-3",
+        "2026-12-07-ai-monday-4"
       ]
     },
     {
