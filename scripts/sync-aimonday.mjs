@@ -6,6 +6,8 @@
 // 有 error 就不動 data/、exit 1——寧可讓排程亮紅燈，也不要拿壞資料蓋掉昨天的好資料。
 //
 // 用法：node scripts/sync-aimonday.mjs（不需要 token，Sheet 是「知道連結者可檢視」）
+// 測試用：AIMONDAY_SHEET_ID=<副本的 ID> 改讀另一份試算表（例如測 AI-Monday repo 的 GAS 編輯器）。
+//   副本的分頁 gid 要跟正本一樣（「建立副本」會保留）。不要在 VPS 上設它，否則正式資料會被副本蓋掉
 // sync.mjs 結尾也會呼叫它。
 
 import fs from 'node:fs/promises';
@@ -15,7 +17,7 @@ import { buildIndex } from './build-index.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-const SHEET_ID = '1y9RLwi-O040_NhvmGpuEhXXPSvsbgbHWgiAmIioI6i0';
+const SHEET_ID = process.env.AIMONDAY_SHEET_ID || '1y9RLwi-O040_NhvmGpuEhXXPSvsbgbHWgiAmIioI6i0';
 const GIDS = { events: '1021523876', talks: '2123466296' };
 const OUT_DIR = path.join(ROOT, 'data', 'v0', 'aimonday');
 const REPORT = path.join(ROOT, 'reports', 'aimonday.json');
