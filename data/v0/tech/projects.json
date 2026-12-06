@@ -11,7 +11,7 @@
     "label": "公民科技專案",
     "id": "tblDkM54gu9kbmAbW"
   },
-  "recordCount": 670,
+  "recordCount": 677,
   "fields": [
     {
       "id": "fldRxrQ1qAuQfqDOS",
@@ -4018,6 +4018,10 @@
           {
             "id": "recgju1kjunx4E2Hv",
             "name": "教育"
+          },
+          {
+            "id": "recuiTib4bRLqPcWH",
+            "name": "地圖 GIS"
           }
         ],
         "Website URL": "https://linktr.ee/reschool.tw"
@@ -17744,7 +17748,8 @@
             "name": "永續 / 淨零 / 減碳 / 低碳"
           }
         ],
-        "Website URL": "https://script.google.com/macros/s/AKfycby7tXi7JM5gJetcosxQD6retTxOOnsrm810b6cxeuXXtw2_Ptih4P2CGiRKmmrSPbfx4Q/exec"
+        "Website URL": "https://script.google.com/macros/s/AKfycby7tXi7JM5gJetcosxQD6retTxOOnsrm810b6cxeuXXtw2_Ptih4P2CGiRKmmrSPbfx4Q/exec",
+        "補充內容筆記區": "減碳循證工具包，民間團體減碳效益自主估算指引\nhttps://drive.google.com/drive/folders/1NVpcrYOmhX9jnLmO547h2FFO8cKsiNHR\n\n淨零量能雷達圖，填寫六大面向分數、說明與總評，右側即時產生雷達圖。填完按「送出並存檔」，圖片與 Excel 會自動存到專管團隊的雲端硬碟。\nhttps://script.google.com/macros/s/AKfycby7tXi7JM5gJetcosxQD6retTxOOnsrm810b6cxeuXXtw2_Ptih4P2CGiRKmmrSPbfx4Q/exec\n\n\n"
       }
     },
     {
@@ -17883,7 +17888,7 @@
         "標籤": [
           {
             "id": "recgwbN3Wn2ZEyw58",
-            "name": "氣象-觀測"
+            "name": "氣象-觀測 / 微氣候體感 "
           },
           {
             "id": "recmNjusE9u9rOH6X",
@@ -18142,7 +18147,7 @@
         "標籤": [
           {
             "id": "recgwbN3Wn2ZEyw58",
-            "name": "氣象-觀測"
+            "name": "氣象-觀測 / 微氣候體感 "
           }
         ],
         "Website URL": "https://www.facebook.com/WithinCloudBand/posts/2744636539133786",
@@ -18767,7 +18772,7 @@
         "標籤": [
           {
             "id": "recgwbN3Wn2ZEyw58",
-            "name": "氣象-觀測"
+            "name": "氣象-觀測 / 微氣候體感 "
           },
           {
             "id": "recKMNZI5L2FXS1Pw",
@@ -18810,7 +18815,7 @@
         "標籤": [
           {
             "id": "recgwbN3Wn2ZEyw58",
-            "name": "氣象-觀測"
+            "name": "氣象-觀測 / 微氣候體感 "
           },
           {
             "id": "recbGYUDQ6y46wJ6Q",
@@ -19007,7 +19012,7 @@
         "標籤": [
           {
             "id": "recgwbN3Wn2ZEyw58",
-            "name": "氣象-觀測"
+            "name": "氣象-觀測 / 微氣候體感 "
           },
           {
             "id": "recmNjusE9u9rOH6X",
@@ -19041,7 +19046,7 @@
         "標籤": [
           {
             "id": "recgwbN3Wn2ZEyw58",
-            "name": "氣象-觀測"
+            "name": "氣象-觀測 / 微氣候體感 "
           },
           {
             "id": "recmNjusE9u9rOH6X",
@@ -21898,7 +21903,7 @@
         "標籤": [
           {
             "id": "recgwbN3Wn2ZEyw58",
-            "name": "氣象-觀測"
+            "name": "氣象-觀測 / 微氣候體感 "
           },
           {
             "id": "recmNjusE9u9rOH6X",
@@ -24161,7 +24166,7 @@
         "標籤": [
           {
             "id": "recgwbN3Wn2ZEyw58",
-            "name": "氣象-觀測"
+            "name": "氣象-觀測 / 微氣候體感 "
           }
         ],
         "Website URL": "https://fc.nekolens.tw/"
@@ -25771,9 +25776,60 @@
       }
     },
     {
+      "id": "rec7lmAqGyziH9HFL",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "影響力類別": [
+          {
+            "id": "rec1wxbekqwY7Sfgw",
+            "name": "6-SDGS-乾淨飲用水"
+          },
+          {
+            "id": "recSzTednNMwt2hpM",
+            "name": "11-SDGS-永續城鄉"
+          },
+          {
+            "id": "recA06noUkZx5JfI9",
+            "name": "15-SDGS-陸域生態"
+          }
+        ],
+        "Intro": "「台灣河溪守護網」集結台灣各地關心溪流環境的公民，一同組成「河溪守護網絡」，推動 🔎環境記錄，邀請公民在走訪關心的溪流時，以影像搭配文字記錄溪流環境現況，包括工程治理前後的棲地樣貌、溪流受構造物阻隔的情形，以及水質混濁與污染事件等等。📢揪眾參與，是在地圖上標註各個河溪守護夥伴的所在位置，顯示他們關懷的溪流及關注議題，並向河川管理單位傳達：「如有關於該溪流的治理與管理討論及公民參與，請來找我！」🫶社群連結，是組成河溪守護夥伴的共學社群，藉由社群聚會及議題聚會，彼此分享觀看溪流的觀點及經驗、共同學習河溪相關新知，與其他夥伴們在溪流守護道路上一同成長。",
+        "禮品與回饋品_相關內容描述": "https://www.facebook.com/TaiwanRiversNetwork/posts/pfbid0vaULtGLgtfRaevuotBeJucbD9YtS5cvj72KJAo7vjZGfQPXvUQseM3Gi5pdPsTbal",
+        "project name": "台灣河溪守護網",
+        "製作過哪些禮品與回饋品": [
+          {
+            "id": "recFXr35XKrx9utxN",
+            "name": "木漿海綿"
+          },
+          {
+            "id": "recOrix8oMIoEBV0g",
+            "name": "網袋"
+          }
+        ],
+        "標籤": [
+          {
+            "id": "recmNjusE9u9rOH6X",
+            "name": "對策_群眾外包 Crowdsourcing"
+          },
+          {
+            "id": "recw8dlcxNtnpz7RK",
+            "name": "環境-水環境 / 水資源 / 水質採樣 / 溪流 / 河川 / 野溪"
+          }
+        ],
+        "Website URL": "https://iriver.tw/",
+        "補充內容筆記區": "https://www.facebook.com/share/p/19ptGTx3We/"
+      }
+    },
+    {
       "id": "rec7UcERWiep1jXJP",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "影響力類別": [
+          {
+            "id": "rec2Tb3wIdxoRKePG",
+            "name": "4-SDGS-優質教育"
+          }
+        ],
         "Intro": "DocuSky 數位人文學術研究平台是一個符合人文學者研究需要，進行個人化材料整理、使用與分析的網路平台。",
         "project name": "DocuSky 數位人文學術研究平台",
         "標籤": [
@@ -25815,6 +25871,192 @@
         ],
         "Website URL": "https://civic.vtaiwan.tw/",
         "project name EN": "Civic Talk"
+      }
+    },
+    {
+      "id": "rec86dYEe1759t75U",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "影響力類別": [
+          {
+            "id": "rec2Tb3wIdxoRKePG",
+            "name": "4-SDGS-優質教育"
+          }
+        ],
+        "Intro": "從風險辨識，到學校續航，以公開資料、校長經驗與地方創生脈絡，協助縣府與學校共同展開下一步。",
+        "縣市": [
+          {
+            "id": "recfIbOKKQHDHMNvu",
+            "name": "雲林縣"
+          }
+        ],
+        "project name": "雲林縣少子化脆弱度數位地圖決策平台",
+        "標籤": [
+          {
+            "id": "recgju1kjunx4E2Hv",
+            "name": "教育"
+          },
+          {
+            "id": "recuiTib4bRLqPcWH",
+            "name": "地圖 GIS"
+          }
+        ],
+        "Website URL": "https://schoolmap.tw/"
+      }
+    },
+    {
+      "id": "rec87svUwsErO1vZN",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "影響力類別": [
+          {
+            "id": "recA06noUkZx5JfI9",
+            "name": "15-SDGS-陸域生態"
+          }
+        ],
+        "Intro": "河川不對勁，拍一張就好，死魚、水變色、怪味、斷流、排水口冒出不明液體，常常只有路過的人看得到。用手機拍照、標位置，一分鐘留下紀錄；看到一切正常，也請回報。📷 怎麼回報：1. 拍照：一張看得出是哪段河，一張近照 2. 標位置：用目前位置，把大頭針拖到異常的地方 3. 選類型、送出：拿到回報編號。巡查一切正常也請回報，那是河川的健康紀錄。🔍 回報之後：團隊檢核後，紀錄公開在事件地圖，位置只到約 100 公尺、不顯示回報人；每年整理成「河川異常年度報告」，提供主管機關參考。⚠️ 正在發生的污染，請先撥 0800-066-666（環保報案專線，全國免付費）。川流之島流域學校不處理個案、也不代為報案。🦺 安全第一：不下水、不碰不明物、不進私人土地、不與人起衝突。",
+        "project name": "河川異常回報",
+        "標籤": [
+          {
+            "id": "reclQxnd7C3tdehlY",
+            "name": "環境-垃圾/廢棄物/海漂"
+          },
+          {
+            "id": "recw8dlcxNtnpz7RK",
+            "name": "環境-水環境 / 水資源 / 水質採樣 / 溪流 / 河川 / 野溪"
+          },
+          {
+            "id": "recEj8rcEEqOO9rRZ",
+            "name": "生物-死亡或受傷狀態通報 / 路殺 / 毒鳥回報 / 油污鳥類回報 / 砍樹"
+          },
+          {
+            "id": "recmNjusE9u9rOH6X",
+            "name": "對策_群眾外包 Crowdsourcing"
+          }
+        ],
+        "Website URL": "https://doriver.com.tw/riverwatch/",
+        "補充內容筆記區": "https://www.facebook.com/permalink.php?story_fbid=pfbid02PV5sAPW7Hn43vs9ioTxzz33RcJVdKKAU3CvQ4azq8ziPdrVAsCR422dnTcLFKZHRl&id=100064190973605"
+      }
+    },
+    {
+      "id": "rec8aDoN1ADTx6D5K",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "影響力類別": [
+          {
+            "id": "rec2Tb3wIdxoRKePG",
+            "name": "4-SDGS-優質教育"
+          }
+        ],
+        "Intro": "開源免費、單校自架的中小學排課與調代課系統(國小/國中/高中職)。Free, self-hosted course-scheduling & teacher-substitution system for Taiwan K–12 schools.",
+        "project name": "排課與調代課系統",
+        "github": "https://github.com/begin0808/Course_Scheduling_System",
+        "標籤": [
+          {
+            "id": "reccfTvsPvkXCFDpx",
+            "name": "對策_小幫手 / 小工具"
+          }
+        ],
+        "Website URL": "https://begin0808.github.io/Course_Scheduling_System/",
+        "補充內容筆記區": "https://www.facebook.com/begin.li.1/posts/pfbid0sNvcNQKoGU1JH5PoGS4uSExSBSozz9gpaSz2pDJ5MyAg1qdjCteoAAiMVENpw7Kol"
+      }
+    },
+    {
+      "id": "rec8kn2AY3fOPjhl4",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "影響力類別": [
+          {
+            "id": "recSzTednNMwt2hpM",
+            "name": "11-SDGS-永續城鄉"
+          }
+        ],
+        "Intro": "民間團體減碳效益自主估算指引，分為 (1) 目的 (2) 標的 (3) 功能單位與邊界 (4) 活動清單 (5) 數據與佐證 (6) 係數 (7) 計算與比較 (8) 揭露",
+        "project name": "減碳循證工具包_民間團體減碳效益自主估算指引",
+        "標籤": [
+          {
+            "id": "recyJqJBaxEjtNBX4",
+            "name": "對策_指引 / 手冊 / 指南"
+          },
+          {
+            "id": "recdoPkBGzyPCMupt",
+            "name": "永續 / 淨零 / 減碳 / 低碳"
+          }
+        ],
+        "Website URL": "https://drive.google.com/drive/folders/1NVpcrYOmhX9jnLmO547h2FFO8cKsiNHR",
+        "補充內容筆記區": "https://www.facebook.com/DENDoENergy/posts/pfbid02yE2B5EEkauFMtcHKxsNcgUL1ke8ZeX5Vtiu3LmNHrhLfyFnUVSHNioGgXw5ojSZjl?locale=zh_TW"
+      }
+    },
+    {
+      "id": "rec8ntZWXOAmFXoUj",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "影響力類別": [
+          {
+            "id": "recSzTednNMwt2hpM",
+            "name": "11-SDGS-永續城鄉"
+          },
+          {
+            "id": "recoF0G2XzmbVC4bs",
+            "name": "13-SDGS-氣候變遷對策"
+          }
+        ],
+        "Intro": "一起回報身邊的冷熱點，你身邊哪裡最熱？哪裡最舒服？氣象站量得到氣溫，量不到你站在沒有遮蔭的路口、等不到公車的那幾分鐘。把你的體感標在地圖上，我們一起找出臺灣最需要降溫的地方。",
+        "project name": "臺灣熱地圖",
+        "標籤": [
+          {
+            "id": "recmNjusE9u9rOH6X",
+            "name": "對策_群眾外包 Crowdsourcing"
+          },
+          {
+            "id": "recuiTib4bRLqPcWH",
+            "name": "地圖 GIS"
+          },
+          {
+            "id": "recgwbN3Wn2ZEyw58",
+            "name": "氣象-觀測 / 微氣候體感 "
+          }
+        ],
+        "Website URL": "https://www.bigswelldata.com.tw/heatmap/",
+        "補充內容筆記區": "https://www.facebook.com/share/p/1Kgmy27vCK/"
+      }
+    },
+    {
+      "id": "rec8tnEJcnB3jwoSO",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "影響力類別": [
+          {
+            "id": "recSzTednNMwt2hpM",
+            "name": "11-SDGS-永續城鄉"
+          },
+          {
+            "id": "rec1wxbekqwY7Sfgw",
+            "name": "6-SDGS-乾淨飲用水"
+          },
+          {
+            "id": "recA06noUkZx5JfI9",
+            "name": "15-SDGS-陸域生態"
+          }
+        ],
+        "Intro": "【一網打盡廢棄物 指尖通報護河川👆💧】散步、騎腳踏車經過河邊或河川景觀步道，看見岸邊或水面上堆積不該出現的廢棄物，是不是覺得非常煞風景？別讓美麗的河川被髒亂淹沒！環境部 LINE OA 一鍵通報超便利：先拍照記錄河川狀況，打開環境部LINE OA 的便民服務，點選「嶼水相惜民眾資訊網通報」，分享當下定位，並上傳河川照片就完成通報囉！",
+        "project name": "嶼水相惜民眾資訊網通報",
+        "標籤": [
+          {
+            "id": "recw8dlcxNtnpz7RK",
+            "name": "環境-水環境 / 水資源 / 水質採樣 / 溪流 / 河川 / 野溪"
+          },
+          {
+            "id": "recmNjusE9u9rOH6X",
+            "name": "對策_群眾外包 Crowdsourcing"
+          },
+          {
+            "id": "reclQxnd7C3tdehlY",
+            "name": "環境-垃圾/廢棄物/海漂"
+          }
+        ],
+        "Website URL": "https://urli.ai/line/q-XM5s?muid=bot-jh9qk",
+        "補充內容筆記區": "https://www.facebook.com/share/p/1Cgtakzogr/"
       }
     }
   ]

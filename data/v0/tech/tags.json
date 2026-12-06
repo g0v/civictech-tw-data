@@ -856,6 +856,10 @@
           {
             "id": "recvND3M6MtYvrYIX",
             "name": "班級排座位工具"
+          },
+          {
+            "id": "rec86dYEe1759t75U",
+            "name": "雲林縣少子化脆弱度數位地圖決策平台"
           }
         ],
         "tag": "教育"
@@ -2357,6 +2361,22 @@
           {
             "id": "rec5q9loCFYrxDU5j",
             "name": "東港好鎮_東港生活大小事，一頁找齊。"
+          },
+          {
+            "id": "rec7lmAqGyziH9HFL",
+            "name": "台灣河溪守護網"
+          },
+          {
+            "id": "rec8tnEJcnB3jwoSO",
+            "name": "嶼水相惜民眾資訊網通報"
+          },
+          {
+            "id": "rec87svUwsErO1vZN",
+            "name": "河川異常回報"
+          },
+          {
+            "id": "rec8ntZWXOAmFXoUj",
+            "name": "臺灣熱地圖"
           }
         ],
         "tag": "對策_群眾外包 Crowdsourcing"
@@ -2519,6 +2539,10 @@
           {
             "id": "rec79XT6Had3JPVUj",
             "name": "急救站佈局挑戰"
+          },
+          {
+            "id": "rec8aDoN1ADTx6D5K",
+            "name": "排課與調代課系統"
           }
         ],
         "tag": "對策_小幫手 / 小工具"
@@ -2943,6 +2967,10 @@
           {
             "id": "recA9CGk2LlWYfyy5",
             "name": "淨零量能雷達圖"
+          },
+          {
+            "id": "rec8kn2AY3fOPjhl4",
+            "name": "減碳循證工具包_民間團體減碳效益自主估算指引"
           }
         ],
         "tag": "永續 / 淨零 / 減碳 / 低碳"
@@ -3398,6 +3426,18 @@
           {
             "id": "rec7UcERWiep1jXJP",
             "name": "DocuSky 數位人文學術研究平台"
+          },
+          {
+            "id": "recQtfKGY5gjHrrIo",
+            "name": "ReSchool 校地創生分析"
+          },
+          {
+            "id": "rec86dYEe1759t75U",
+            "name": "雲林縣少子化脆弱度數位地圖決策平台"
+          },
+          {
+            "id": "rec8ntZWXOAmFXoUj",
+            "name": "臺灣熱地圖"
           }
         ],
         "tag": "地圖 GIS"
@@ -3546,6 +3586,10 @@
           {
             "id": "recr7RAYkd9Z8o8L5",
             "name": "地方實踐指南"
+          },
+          {
+            "id": "rec8kn2AY3fOPjhl4",
+            "name": "減碳循證工具包_民間團體減碳效益自主估算指引"
           }
         ],
         "tag": "對策_指引 / 手冊 / 指南"
@@ -4248,6 +4292,10 @@
           {
             "id": "recjjrnT2ubcH466D",
             "name": "塑殺社"
+          },
+          {
+            "id": "rec87svUwsErO1vZN",
+            "name": "河川異常回報"
           }
         ],
         "tag": "生物-死亡或受傷狀態通報 / 路殺 / 毒鳥回報 / 油污鳥類回報 / 砍樹"
@@ -4318,9 +4366,13 @@
           {
             "id": "recvVkoflsbE7cIN6",
             "name": "火燒雲預測網站"
+          },
+          {
+            "id": "rec8ntZWXOAmFXoUj",
+            "name": "臺灣熱地圖"
           }
         ],
-        "tag": "氣象-觀測"
+        "tag": "氣象-觀測 / 微氣候體感 "
       }
     },
     {
@@ -4788,6 +4840,14 @@
           {
             "id": "recjjrnT2ubcH466D",
             "name": "塑殺社"
+          },
+          {
+            "id": "rec8tnEJcnB3jwoSO",
+            "name": "嶼水相惜民眾資訊網通報"
+          },
+          {
+            "id": "rec87svUwsErO1vZN",
+            "name": "河川異常回報"
           }
         ],
         "tag": "環境-垃圾/廢棄物/海漂"
@@ -5823,6 +5883,18 @@
           {
             "id": "rec6LrJsuftAmz3eu",
             "name": "追蹤野溪水泥化協作"
+          },
+          {
+            "id": "rec7lmAqGyziH9HFL",
+            "name": "台灣河溪守護網"
+          },
+          {
+            "id": "rec8tnEJcnB3jwoSO",
+            "name": "嶼水相惜民眾資訊網通報"
+          },
+          {
+            "id": "rec87svUwsErO1vZN",
+            "name": "河川異常回報"
           }
         ],
         "tag": "環境-水環境 / 水資源 / 水質採樣 / 溪流 / 河川 / 野溪"

@@ -12,7 +12,7 @@
           "slug": "projects",
           "name": "project list",
           "label": "公民科技專案",
-          "recordCount": 670,
+          "recordCount": 677,
           "path": "v0/tech/projects.json"
         },
         {
@@ -35,6 +35,13 @@
           "label": "專案發表紀錄",
           "recordCount": 666,
           "path": "v0/tech/talks.json"
+        },
+        {
+          "slug": "gifts",
+          "name": "禮品",
+          "label": "禮品與回饋品",
+          "recordCount": 29,
+          "path": "v0/tech/gifts.json"
         }
       ]
     },

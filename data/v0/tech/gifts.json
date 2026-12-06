@@ -1,0 +1,510 @@
+{
+  "version": "v0",
+  "dataset": {
+    "slug": "tech",
+    "name": "civic tech project database",
+    "label": "公民科技專案資料庫"
+  },
+  "table": {
+    "slug": "gifts",
+    "name": "禮品",
+    "label": "禮品與回饋品",
+    "id": "tbleT3fTMfEcCio3R"
+  },
+  "recordCount": 29,
+  "fields": [
+    {
+      "id": "fldWwKzhCBj4Py6Hu",
+      "name": "Name",
+      "type": "singleLineText"
+    },
+    {
+      "id": "fldAHgzI40Yj54Ngb",
+      "name": "類型",
+      "type": "multipleSelects"
+    },
+    {
+      "id": "fld2Jp00b7miWNijb",
+      "name": "Notes",
+      "type": "multilineText"
+    },
+    {
+      "id": "fldMJ8u5LxceXDQph",
+      "name": "project list",
+      "type": "multipleRecordLinks"
+    }
+  ],
+  "records": [
+    {
+      "id": "recBuA7azOcAvy8NY",
+      "createdTime": "2026-11-16T01:31:56.000Z",
+      "fields": {
+        "類型": [
+          "⚠️ 僅發想 / 待確認是否真的有此獎勵"
+        ],
+        "Name": "魚竿 / 釣魚設備"
+      }
+    },
+    {
+      "id": "recFXr35XKrx9utxN",
+      "createdTime": "2026-11-16T01:31:56.000Z",
+      "fields": {
+        "類型": [
+          "與計畫參與環節無關"
+        ],
+        "project list": [
+          {
+            "id": "rec7lmAqGyziH9HFL",
+            "name": "台灣河溪守護網"
+          }
+        ],
+        "Name": "木漿海綿"
+      }
+    },
+    {
+      "id": "recOrix8oMIoEBV0g",
+      "createdTime": "2026-11-16T01:31:56.000Z",
+      "fields": {
+        "類型": [
+          "與調查環節直接相關且可輔助的工具"
+        ],
+        "project list": [
+          {
+            "id": "rec7lmAqGyziH9HFL",
+            "name": "台灣河溪守護網"
+          }
+        ],
+        "Name": "網袋"
+      }
+    },
+    {
+      "id": "recaUBx3EnMV50vu9",
+      "createdTime": "2026-11-16T01:35:00.000Z",
+      "fields": {
+        "Notes": "https://www.facebook.com/share/p/1G4e33E2Gy/",
+        "Name": "[有明確表示送禮，品項待整理拆分]"
+      }
+    },
+    {
+      "id": "recf0wkTby1JKCs5r",
+      "createdTime": "2026-11-16T01:35:00.000Z",
+      "fields": {
+        "類型": [
+          "⚠️ 僅發想 / 待確認是否真的有此獎勵"
+        ],
+        "Name": "保險 / 平安險"
+      }
+    },
+    {
+      "id": "recir6MNuPducYV8D",
+      "createdTime": "2026-11-16T01:35:00.000Z",
+      "fields": {
+        "Notes": "日本野鳥の会提供手作雜色山雀卡片座及胸針\nhttps://www.facebook.com/share/p/1ASY1vULWn/?mibextid=wwXIfr",
+        "類型": [
+          "與計畫參與環節無關"
+        ],
+        "Name": "胸針"
+      }
+    },
+    {
+      "id": "recLPJIXe7tMGv2sa",
+      "createdTime": "2026-11-16T01:35:00.000Z",
+      "fields": {
+        "Notes": "公民科學特蒐團\nhttps://www.facebook.com/100082792937148/posts/pfbid02GAwAwWE7wstk3dQnQoVeZGuYpnEaskpucd6MmyCgYgGcuFEPCSDdne3Zz94P8oi5l/?mibextid=cr9u03\nhttps://www.facebook.com/TCYDFans/posts/pfbid0CExh7N33vbXmkzJ9m1o6eY1ofhbum54zqRDPHhsJJMbZV2sJyjPtNmy7nYvACTafl\n",
+        "類型": [
+          "與計畫參與環節無關"
+        ],
+        "Name": "服務認證時數"
+      }
+    },
+    {
+      "id": "rec9YqBXspIbOS0HA",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "https://www.facebook.com/share/p/1FetDqBW8z/?mibextid=wwXIfr",
+        "類型": [
+          "調查過程中的衣著與使用用品 (但並非調查環節工具)"
+        ],
+        "project list": [
+          {
+            "id": "recqWuSdjBtXLo4T7",
+            "name": "eBird Taiwan / 臺灣鳥類地圖 Taiwan Bird Atlas"
+          }
+        ],
+        "Name": "雨衣"
+      }
+    },
+    {
+      "id": "rec9ZSa6PBQ4pp7bq",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "鸛鳥馬拉松\nhttps://www.facebook.com/1700391184/posts/pfbid021XVtvPYAvdf6AqwSZpcqNaL1Ech6hbKihmaceKWrkdfZ8WtDEMwMpid3FibQ3SxMl/\n\nhttps://www.facebook.com/share/p/dgREWuVg2mAMmg4c/?mibextid=WC7FNe",
+        "類型": [
+          "與調查環節直接相關且可輔助的工具"
+        ],
+        "project list": [
+          {
+            "id": "recqWuSdjBtXLo4T7",
+            "name": "eBird Taiwan / 臺灣鳥類地圖 Taiwan Bird Atlas"
+          }
+        ],
+        "Name": "賞鳥望遠鏡"
+      }
+    },
+    {
+      "id": "recbH9X506uzKmhil",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "類型": [
+          "與計畫參與環節無關"
+        ],
+        "project list": [
+          {
+            "id": "recVF12n1jvek0LXP",
+            "name": "TaiCOL名錄資料協作志工"
+          }
+        ],
+        "Name": "提供參訪活動"
+      }
+    },
+    {
+      "id": "reccet8S9P5NI1M3A",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "步道\nhttps://www.facebook.com/share/p/15zCC4A1oe/",
+        "類型": [
+          "調查過程中的衣著與使用用品 (但並非調查環節工具)"
+        ],
+        "project list": [
+          {
+            "id": "recZkUakSHxBSa2Pg",
+            "name": "台灣步道守護網"
+          }
+        ],
+        "Name": "戶外用品"
+      }
+    },
+    {
+      "id": "recCFdb6fjedfGFMF",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "[蛙抵家 Identifrog] TIKKINA LED頭燈，來源：https://www.facebook.com/share/p/1EC65gcBQi/",
+        "類型": [
+          "與調查環節直接相關且可輔助的工具"
+        ],
+        "project list": [
+          {
+            "id": "recprulQiKnBR9opW",
+            "name": "蛙抵家 Identifrog"
+          }
+        ],
+        "Name": "頭燈"
+      }
+    },
+    {
+      "id": "recKq891EL26UTyK2",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "類型": [
+          "與計畫參與環節無關"
+        ],
+        "project list": [
+          {
+            "id": "recaTwrYyIN5lxvoY",
+            "name": "Tekkon"
+          }
+        ],
+        "Name": "Line Pay 回饋金"
+      }
+    },
+    {
+      "id": "recLA94srpI2yfczF",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "可以用於調查者辨識生物",
+        "類型": [
+          "與調查環節直接相關且可輔助的工具"
+        ],
+        "project list": [
+          {
+            "id": "recBtkQ855jdQl8iJ",
+            "name": "深溝釣魚大賽 / 調魚大賽"
+          },
+          {
+            "id": "recYrs8yKjzuED3vx",
+            "name": "綠島釣查計畫"
+          }
+        ],
+        "Name": "生物圖墊 / 魚尺"
+      }
+    },
+    {
+      "id": "reclizGF5seGGHgxx",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "有空在追一下新資訊",
+        "project list": [
+          {
+            "id": "recprulQiKnBR9opW",
+            "name": "蛙抵家 Identifrog"
+          },
+          {
+            "id": "recVF12n1jvek0LXP",
+            "name": "TaiCOL名錄資料協作志工"
+          },
+          {
+            "id": "recYY182vpuq1qocZ",
+            "name": "玉山國家公園建置的臺灣黑熊通報網頁"
+          }
+        ],
+        "Name": "[有明確表示送禮，但沒有說明送什麼]"
+      }
+    },
+    {
+      "id": "recLW1E2dCNHH4Xvk",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "[蛙抵家 Identifrog] 仁舟 矽密盒正方藍矽龜，來源：https://www.facebook.com/share/p/1EC65gcBQi/",
+        "類型": [
+          "與計畫參與環節無關"
+        ],
+        "project list": [
+          {
+            "id": "recprulQiKnBR9opW",
+            "name": "蛙抵家 Identifrog"
+          }
+        ],
+        "Name": "矽密盒"
+      }
+    },
+    {
+      "id": "recm3auON1tPWhczn",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "或許可以再區分額度\n\n筆記\nhttps://www.facebook.com/TCYDFans/posts/pfbid0CVmX3zsjBzHnup7cv4WTegu2svPHY8UoXMrZeHTFzTbe5FbDF4acPXSaii51bLR3l",
+        "類型": [
+          "與計畫參與環節無關"
+        ],
+        "project list": [
+          {
+            "id": "recBtkQ855jdQl8iJ",
+            "name": "深溝釣魚大賽 / 調魚大賽"
+          }
+        ],
+        "Name": "獎金 / 現金"
+      }
+    },
+    {
+      "id": "recn1KWLv7Zs4tHOA",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "類型": [
+          "與計畫參與環節無關，但平時可發揮計畫宣傳效果"
+        ],
+        "project list": [
+          {
+            "id": "recYrs8yKjzuED3vx",
+            "name": "綠島釣查計畫"
+          }
+        ],
+        "Name": "馬克杯 (印製與該計畫相關的內容)"
+      }
+    },
+    {
+      "id": "recQ1IZiuXZydiWqM",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "[蛙抵家 Identifrog] Philips 飛利浦 TAT1215 真無線藍牙耳機，來源：https://www.facebook.com/share/p/1EC65gcBQi/",
+        "類型": [
+          "與計畫參與環節無關"
+        ],
+        "project list": [
+          {
+            "id": "recprulQiKnBR9opW",
+            "name": "蛙抵家 Identifrog"
+          }
+        ],
+        "Name": "無線藍牙耳機"
+      }
+    },
+    {
+      "id": "recrSvIMjmx3lthg8",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "[蛙抵家 Identifrog] Philips 太陽能行動電源，來源：https://www.facebook.com/share/p/1EC65gcBQi/",
+        "類型": [
+          "調查過程中的衣著與使用用品 (但並非調查環節工具)"
+        ],
+        "project list": [
+          {
+            "id": "recprulQiKnBR9opW",
+            "name": "蛙抵家 Identifrog"
+          }
+        ],
+        "Name": "太陽能行動電源"
+      }
+    },
+    {
+      "id": "recSISy5Bc4H6JLyo",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "類型": [
+          "與計畫參與環節無關，但平時可發揮計畫宣傳效果"
+        ],
+        "project list": [
+          {
+            "id": "recqWuSdjBtXLo4T7",
+            "name": "eBird Taiwan / 臺灣鳥類地圖 Taiwan Bird Atlas"
+          }
+        ],
+        "Name": "掛軸且圖像內容與該計畫相關"
+      }
+    },
+    {
+      "id": "recstwmBFXHI7e8yx",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "[蛙抵家 Identifrog] 大浪聚線上課程 | 仲夏夜森林－青蛙交響曲，來源：https://www.facebook.com/share/p/1EC65gcBQi/",
+        "類型": [
+          "與計畫相關知識內容"
+        ],
+        "project list": [
+          {
+            "id": "recprulQiKnBR9opW",
+            "name": "蛙抵家 Identifrog"
+          }
+        ],
+        "Name": "線上課程"
+      }
+    },
+    {
+      "id": "rectjvCZoD2voDXXq",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "類型": [
+          "與計畫參與環節無關，但平時可發揮計畫宣傳效果"
+        ],
+        "project list": [
+          {
+            "id": "recyvJ5fNtN9OR507",
+            "name": "Cofacts 真的假的"
+          }
+        ],
+        "Name": "Line 貼圖"
+      }
+    },
+    {
+      "id": "rectr3Um2TI1aKpH0",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "棒球帽\nhttps://www.facebook.com/share/p/1GBa1ZtMkr/\n\n[蛙抵家 Identifrog] 蛙蛙帽，來源：https://www.facebook.com/share/p/1EC65gcBQi/\n",
+        "類型": [
+          "調查過程中的衣著與使用用品 (但並非調查環節工具)"
+        ],
+        "project list": [
+          {
+            "id": "reces5HIPuVthtGvb",
+            "name": "愛自然武陵地區公民科學監測活動"
+          },
+          {
+            "id": "recprulQiKnBR9opW",
+            "name": "蛙抵家 Identifrog"
+          },
+          {
+            "id": "recqWuSdjBtXLo4T7",
+            "name": "eBird Taiwan / 臺灣鳥類地圖 Taiwan Bird Atlas"
+          }
+        ],
+        "Name": "遮陽帽 / 棒球帽 / 蛙蛙帽"
+      }
+    },
+    {
+      "id": "recUkzatt4ktHuEGW",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "可以吃的",
+        "類型": [
+          "與計畫參與環節無關"
+        ],
+        "project list": [
+          {
+            "id": "recBtkQ855jdQl8iJ",
+            "name": "深溝釣魚大賽 / 調魚大賽"
+          }
+        ],
+        "Name": "農產品 / 食品"
+      }
+    },
+    {
+      "id": "recWOJidlzbF10HCE",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "類型": [
+          "調查過程中的衣著與使用用品 (但並非調查環節工具)"
+        ],
+        "project list": [
+          {
+            "id": "reces5HIPuVthtGvb",
+            "name": "愛自然武陵地區公民科學監測活動"
+          }
+        ],
+        "Name": "保冷袋"
+      }
+    },
+    {
+      "id": "recWpfXSI9TNgW5RS",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "[蛙抵家 Identifrog] 日本正版巨型蟾蜍扭蛋，來源：https://www.facebook.com/share/p/1EC65gcBQi/",
+        "類型": [
+          "與計畫參與環節無關，但平時可發揮計畫宣傳效果"
+        ],
+        "project list": [
+          {
+            "id": "recBtkQ855jdQl8iJ",
+            "name": "深溝釣魚大賽 / 調魚大賽"
+          },
+          {
+            "id": "recprulQiKnBR9opW",
+            "name": "蛙抵家 Identifrog"
+          }
+        ],
+        "Name": "文創商品 / 扭蛋 / 玩具"
+      }
+    },
+    {
+      "id": "recXzt7Eezb4OH4Z4",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "https://www.facebook.com/share/p/1FnkZGEtZd/\n\n[蛙抵家 Identifrog] 蛙蛙襪，來源：https://www.facebook.com/share/p/1EC65gcBQi/",
+        "類型": [
+          "調查過程中的衣著與使用用品 (但並非調查環節工具)"
+        ],
+        "project list": [
+          {
+            "id": "recjrHTMA8IBY3w4u",
+            "name": "燕巢調查"
+          }
+        ],
+        "Name": "襪子 / 蛙蛙襪"
+      }
+    },
+    {
+      "id": "recZKr4AnScAdywOK",
+      "createdTime": "2026-11-16T02:07:14.000Z",
+      "fields": {
+        "Notes": "[蛙抵家 Identifrog] 台灣蛙類及蝌蚪圖鑑，來源：https://www.facebook.com/share/p/1EC65gcBQi/\n\n[蛙抵家 Identifrog] 雨蛙生態旅行團全集：地下探險之旅、雪地冒險之旅、空中驚險之旅、池塘冒險之旅，來源：https://www.facebook.com/share/p/1EC65gcBQi/",
+        "類型": [
+          "與計畫相關知識內容"
+        ],
+        "project list": [
+          {
+            "id": "recprulQiKnBR9opW",
+            "name": "蛙抵家 Identifrog"
+          }
+        ],
+        "Name": "圖鑑書籍"
+      }
+    }
+  ]
+}
