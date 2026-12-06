@@ -26,6 +26,7 @@ https://data.civictech.tw/v0/{資料集}/{表}.json
 | [`/v0/tech/categories.json`](https://data.civictech.tw/v0/tech/categories.json) | 影響力類別（SDGs） | 20 |
 | [`/v0/tech/tags.json`](https://data.civictech.tw/v0/tech/tags.json) | 標籤 | 58 |
 | [`/v0/tech/talks.json`](https://data.civictech.tw/v0/tech/talks.json) | 專案發表紀錄 | 666 |
+| [`/v0/tech/gifts.json`](https://data.civictech.tw/v0/tech/gifts.json) | 禮品與回饋品 | — |
 
 ### 公民科學與群眾參與計畫 `/v0/science/`
 
