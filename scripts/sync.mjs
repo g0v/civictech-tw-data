@@ -54,8 +54,8 @@ const DATASETS = [
   {
     id: 'app2R1DOrrO9iysOr',
     slug: 'tech',
-    // 每週一才抓（2026-12-01 起）。每天抓要用掉約 32 次 API，一個月 960 次，貼著免費方案的 1,000 次，
-    // 留不出額度給 AI insight 寫回。下游（civictech.tw 的資料更新、insight 排程）也都是週一跑，
+    // 每週一才抓（2026-12 起）。公民科學的表併進來之後，每抓一次要用掉約 81 次 API，
+    // 每天抓一個月約 2,400 次，遠超過免費方案的 1,000 次；每週一次約 350 次，還留得出額度給 AI insight 寫回。下游（civictech.tw 的資料更新、insight 排程）也都是週一跑，
     // 資料晚幾天上線可以接受；急的時候用 SYNC_ALL=1 手動跑一次
     weekly: true,
     name: 'civic tech project database',
