@@ -1,6 +1,6 @@
 # civictech-tw-data
 
-台灣公民科技資料庫（[civictech.tw](https://civictech.tw)）的開放資料出口。每日從 Airtable 匯出成靜態 JSON，提供公開、免 token、免 rate limit 的唯讀取用。
+台灣公民科技資料庫（[civictech.tw](https://civictech.tw)）的開放資料出口。每週一從 Airtable 匯出成靜態 JSON，提供公開、免 token、免 rate limit 的唯讀取用。
 
 Open data export for the Taiwan Civic Tech Database ([civictech.tw](https://civictech.tw)). Synced daily from Airtable into static JSON — publicly readable, no token, no rate limit.
 
@@ -162,7 +162,7 @@ CORS 全開（`Access-Control-Allow-Origin: *`），瀏覽器可直接 fetch。
 
 ## 更新方式 Update
 
-`scripts/sync.mjs` 每天執行一次（台灣時間 04:00）。它結尾會接著跑 `scripts/sync-aimonday.mjs`（Google Sheet，免 token），最後用 `scripts/build-index.mjs` 依 `data/v0/` 實際有的檔案重建 `index.json`。
+`scripts/sync.mjs` 每天執行一次（台灣時間 04:00），但兩份 Airtable 資料集（tech、science）只在台北時間週一抓，其他天跳過、維持上一版；Airtable 免費方案每月只有 1,000 次 API 額度。要立刻更新，帶 `SYNC_ALL=1` 手動執行。它結尾會接著跑 `scripts/sync-aimonday.mjs`（Google Sheet，免 token），最後用 `scripts/build-index.mjs` 依 `data/v0/` 實際有的檔案重建 `index.json`。
 
 各資料集**只清自己的目錄**。aimonday 同步失敗時，`/v0/aimonday/` 停在上一版，不影響 Airtable 那兩個資料集的更新；失敗原因寫在 `reports/aimonday.json`。
 
