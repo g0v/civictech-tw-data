@@ -61,6 +61,8 @@ const DATASETS = [
       影響力類別: { slug: 'categories', label: '影響力類別（SDGs）' },
       標籤: { slug: 'tags', label: '標籤' },
       presentation: { slug: 'talks', label: '專案發表紀錄' },
+      // 2026-12 新增，專案的「製作過哪些禮品與回饋品」連到這裡，2026-12-06 決定公開
+      禮品: { slug: 'gifts', label: '禮品與回饋品' },
     },
     // 2026-11-16 公民科學計畫併進這個 base 時一起帶進來的支援表。要不要公開、用什麼 slug
     // 還沒決定，先不匯出；被專案連結到的照樣會抓來展開名稱。Table 15–21 是還沒命名的整理中表格
