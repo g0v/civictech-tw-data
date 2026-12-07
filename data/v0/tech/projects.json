@@ -5643,13 +5643,16 @@
       "id": "recGu6sS4t2JYIWYt",
       "createdTime": "2026-05-02T21:00:05.000Z",
       "fields": {
+        "AI insight sources": "https://data.openfun.tw/",
         "影響力類別": [
           {
             "id": "rec56rkC5crJWGGdh",
             "name": "20-開放資料與開源社群基礎建設"
           }
         ],
+        "AI insight": "做什麼：把台灣政府公開資料整理好並附說明書的資料庫\n給誰、解決什麼：想查政府資料的人；公開資料難用，AI 沒資料時只能用猜的\n怎麼運作：把網站給的一段話貼給會自己寫程式的 AI，授權後用講的提問\n討論在哪裡：不明",
         "Intro": "我們把每份台灣政府公開資料整理好、附上 AI 說明書，涵蓋政治、經濟到社會大小事——你不用讀（我們也知道沒人會讀）。你只要讓 Claude、Codex 或任何 AI Agent 認識歐噴資料庫，它就會變得更聰明、更好用。",
+        "AI insight generated": "2026-12-07",
         "project name": "歐噴資料庫— 讓AI 讀懂台灣",
         "標籤": [
           {
@@ -5807,6 +5810,7 @@
       "id": "recQ6KWDyUyKTc1xc",
       "createdTime": "2026-05-02T21:00:05.000Z",
       "fields": {
+        "AI insight sources": "https://twwlab.com/acctw/",
         "影響力類別": [
           {
             "id": "recSzTednNMwt2hpM",
@@ -5817,7 +5821,9 @@
             "name": "15-SDGS-陸域生態"
           }
         ],
+        "AI insight": "做什麼：點地圖就算出溪流上游集水面積的工具\n給誰、解決什麼：溯溪、划船、溪邊紮營的人；評估溪水暴漲的風險\n怎麼運作：點選營地或下水點，看集水面積，再查附近雨量站、水位站數據\n討論在哪裡：不明",
         "Intro": "利用內政部 20m DTM 數值高程模型，快速推估任意出水口的上游集水區面積，免去紙本數格子的不便。同時整合鄰近水位站、雨量站、流量站及地質敏感區資訊，是溪流戶外活動風險評估的利器。",
+        "AI insight generated": "2026-12-07",
         "project name": "集水區觀察員_地表逕流累積集水面積與水文風險評估工具",
         "標籤": [
           {
@@ -5937,6 +5943,7 @@
       "id": "recQsV1Uri0LqmhZ9",
       "createdTime": "2026-05-02T21:00:05.000Z",
       "fields": {
+        "AI insight sources": "https://www.threads.com/share/GcscuzWDo/",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
@@ -5947,7 +5954,9 @@
             "name": "3-SDGS-健全生活品質"
           }
         ],
+        "AI insight": "做什麼：整理單親家庭權益與官方窗口的導覽網站\n給誰、解決什麼：獨自照顧孩子的人；遇到生活費、租屋、托育時不知該先問誰\n怎麼運作：免登入，從眼前要處理的事找權益與窗口，再向承辦單位確認\n討論在哪裡：作者在 Threads 發表作品的貼文",
         "Intro": "如果你正一個人照顧孩子，遇到生活費、租屋、托育或扶養費的問題，有時第一個卡住的不是要不要申請，而是：「我該先問誰？」我整理了「有個方向｜單親家庭權益快速導覽」，把相關權益和官方窗口放在一起，想找資源時，可以先從眼前最需要處理的一件事開始。免費、不用登入，也不用輸入個人資料或上傳證件。選縣市可以略過；不確定也沒關係，先看看有哪些官方窗口，再向承辦單位確認。目前整理的是中央制度和部分新北窗口，不是全臺完整清單。這個工具只幫忙找方向，不代辦，也不能判定是否符合資格；實際條件仍由承辦單位依個案確認。若想先問福利資訊，也可以打 1957 福利諮詢專線（每日 08:00–22:00）。希望它能讓正在找資料的人少花一點力氣。\nhttps://www.threads.com/share/GcscuzWDo/",
+        "AI insight generated": "2026-12-07",
         "project name": "有個方向｜單親家庭權益快速導覽",
         "標籤": [
           {
@@ -5973,13 +5982,16 @@
       "id": "recQvte3PddkyyOQ5",
       "createdTime": "2026-05-02T21:00:05.000Z",
       "fields": {
+        "AI insight sources": "https://api.github.com/repos/thc1006/sch001-108platform\nhttps://raw.githubusercontent.com/thc1006/sch001-108platform/main/README.md\nhttps://thc1006.github.io/sch001-108platform/",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
+        "AI insight": "做什麼：給高中生的 108 課綱學習資源網站\n給誰、解決什麼：高中生，尤其偏鄉學生；升學與學習資源散在各處難找\n怎麼運作：分自主學習、學習歷程、生涯探索等區整理資源，部分功能可問 AI\n討論在哪裡：GitHub Issues",
         "Intro": "在 108 課綱的迷霧中，為你點亮一盞燈。我們知道你的迷惘與焦慮。這個網站，由一群走過這條路的學長姐打造，匯集了所有你需要的方法、資源與靈感，陪你走好高中這段探索之旅。",
+        "AI insight generated": "2026-12-01",
         "project name": "高中生 108 課綱教育資源整合平台",
         "github": "https://github.com/thc1006/sch001-108platform",
         "標籤": [
@@ -17730,13 +17742,16 @@
       "id": "recA9CGk2LlWYfyy5",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
+        "AI insight sources": "https://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recSzTednNMwt2hpM",
             "name": "11-SDGS-永續城鄉"
           }
         ],
+        "AI insight": "做什麼：把淨零量能評分畫成雷達圖的小工具\n給誰、解決什麼：不明\n怎麼運作：填寫六大面向的分數、說明與總評，右側即時產生雷達圖\n討論在哪裡：不明",
         "Intro": "填寫六大面向分數、說明與總評，右側即時產生雷達圖。",
+        "AI insight generated": "2026-12-07",
         "project name": "淨零量能雷達圖",
         "標籤": [
           {
@@ -17756,12 +17771,15 @@
       "id": "recAevREZPKyZIcPF",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
+        "AI insight sources": "https://taipeitreeway.web.app/\nhttps://www.facebook.com/share/1DwC9h8Pfc/",
         "影響力類別": [
           {
             "id": "recSzTednNMwt2hpM",
             "name": "11-SDGS-永續城鄉"
           }
         ],
+        "AI insight": "做什麼：找出沿途綠意較多路線的導航網站\n給誰、解決什麼：想在日常步行時，不只走最快最短、也想多看到樹的人\n怎麼運作：在臺北市大安、中正、萬華設起終點，比較省時、高綠暴露、高綠視率路線後導航\n討論在哪裡：作者在 Facebook 發表試用版的貼文",
+        "AI insight generated": "2026-12-01",
         "project name": "樹導航 Treeway",
         "標籤": [
           {
@@ -17781,7 +17799,10 @@
       "id": "recAH8q1iYOcOUIuC",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
+        "AI insight sources": "https://yoshihuang.github.io/geomap-workbench/?\nhttps://www.facebook.com/share/1TRrFKSzh5/\nhttps://data.civictech.tw/v0/tech/projects.json",
+        "AI insight": "做什麼：在地質圖上畫剖面線就產生剖面圖的網頁\n給誰、解決什麼：學構造地質的人；不必徒手畫剖面，也能看懂地下立體構造\n怎麼運作：用內建範例或匯入 QGIS 圖資，畫剖面線看地質剖面與 3D 模型\n討論在哪裡：作者在 Facebook 發表作品的貼文",
         "Intro": "構造地質判釋與作圖：地質圖判釋、任意剖面、3D 地質模型",
+        "AI insight generated": "2026-12-01",
         "project name": "地質圖判釋工作台",
         "標籤": [
           {
@@ -17849,13 +17870,16 @@
       "id": "recB7fFAxffZXdSaw",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
+        "AI insight sources": "https://taigicubes.com/sponsor\nhttps://taigicubes.com/\nhttps://www.threads.com/@taigicubes",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
+        "AI insight": "做什麼：把台語做成會出聲牌仔的學台語工具\n給誰、解決什麼：台語完全不會、會聽不會講到台語老師，想學歌或用台語說故事的人\n怎麼運作：輸入想講的台語，做成會出聲的方塊；也能查一個詞的不同講法\n討論在哪裡：Threads 帳號「taigicubes」",
         "Intro": "逐家做伙學台語",
+        "AI insight generated": "2026-12-07",
         "project name": "TaigiCubes",
         "標籤": [
           {
@@ -21437,7 +21461,7 @@
       "id": "recmlxk1Xm9f3eMRd",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://g0v.hackmd.io/mfKBUtjQQeq2iFdLyB315g\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://g0v.hackmd.io/mfKBUtjQQeq2iFdLyB315g\nhttps://data.civictech.tw/v0/tech/projects.json",
         "slack channel": "ly",
         "影響力類別": [
           {
@@ -21449,7 +21473,7 @@
             "name": "20-開放資料與開源社群基礎建設"
           }
         ],
-        "AI insight": "做什麼：g0v 社群以國會與立法院資料為主題的系列活動\n 給誰、解決什麼：關心立法院運作的人；整理國會資料與開放國會相關專案\n 怎麼運作：報名參加歷次國會松，共筆記錄，也有直播錄影與國會資料入門文件\n 討論在哪裡：g0v Slack #ly 頻道",
+        "AI insight": "做什麼：g0v 社群以國會與立法院資料為主題的系列活動\n給誰、解決什麼：關心立法院運作的人；整理國會資料與開放國會相關專案\n怎麼運作：報名參加歷次國會松，共筆記錄，也有直播錄影與國會資料入門文件\n討論在哪裡：g0v Slack #ly 頻道",
         "AI insight generated": "2026-12-01",
         "project name": "g0v 國會松",
         "標籤": [
@@ -21476,7 +21500,7 @@
             "name": "20-開放資料與開源社群基礎建設"
           }
         ],
-        "AI insight": "做什麼：g0v 社群以斷網情境為主題的黑客松\n 給誰、解決什麼：寫程式、設計、文件、無線電、社區組織者；斷網時如何傳遞訊息\n 怎麼運作：分離線通訊、資料備援等主題軌一起動手做，並提供離線手冊\n 討論在哪裡：g0v Slack、活動大全共筆",
+        "AI insight": "做什麼：g0v 社群以斷網情境為主題的黑客松\n給誰、解決什麼：寫程式、設計、文件、無線電、社區組織者；斷網時如何傳遞訊息\n怎麼運作：分離線通訊、資料備援等主題軌一起動手做，並提供離線手冊\n討論在哪裡：g0v Slack、活動大全共筆",
         "Intro": "數位韌性松是 g0v 社群發起的黑客松：假設海纜斷了、基地台倒了， 我們還能用什麼傳遞訊息？一起動手做斷網也能用的工具—— 鏈網、離線資料、紙本，什麼撐得住就用什麼。",
         "AI insight generated": "2026-12-01",
         "project name": "g0v 數位韌性松",
@@ -21517,9 +21541,9 @@
       "id": "recnaSDsI2zxzMZzY",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://g0v.hackmd.io/@jothon/ai\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://g0v.hackmd.io/@jothon/ai\nhttps://data.civictech.tw/v0/tech/projects.json",
         "slack channel": "ai_monday_籌備工作頻道",
-        "AI insight": "做什麼：每月第一個週一晚上的線上 AI 與公民科技分享\n 給誰、解決什麼：想學會把 AI 用在公民科技、沒有技術背景的「麻瓜」\n 怎麼運作：每月線上分享，另辦 AI 培力課程、提案工作坊與專題實作共學\n 討論在哪裡：g0v Slack #ai_monday_籌備工作頻道",
+        "AI insight": "做什麼：每月第一個週一晚上的線上 AI 與公民科技分享\n給誰、解決什麼：想學會把 AI 用在公民科技、沒有技術背景的「麻瓜」\n怎麼運作：每月線上分享，另辦 AI 培力課程、提案工作坊與專題實作共學\n討論在哪裡：g0v Slack #ai_monday_籌備工作頻道",
         "AI insight generated": "2026-12-01",
         "project name": "AI Monday",
         "標籤": [
@@ -21569,15 +21593,15 @@
       "id": "recnhM1FqYYHmOOHS",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://dadadadadada0517-commits.github.io/mosquito-master/\n https://dadadadadada0517-commits.github.io/mosquito-master/game.js",
+        "AI insight sources": "https://dadadadadada0517-commits.github.io/mosquito-master/\nhttps://dadadadadada0517-commits.github.io/mosquito-master/game.js",
         "影響力類別": [
           {
             "id": "recOjCFAJLMF0vXek",
             "name": "3-SDGS-健全生活品質"
           }
         ],
-        "AI insight": "做什麼：宣導「巡倒清刷」的登革熱防治像素網頁小遊戲\n 給誰、解決什麼：用遊戲學會清除積水容器、認識斑蚊，預防登革熱\n 怎麼運作：用巡、倒、清、刷四招處理積水容器，答題認識斑蚊，最後打倒蚊子魔王\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：宣導「巡倒清刷」的登革熱防治像素網頁小遊戲\n給誰、解決什麼：用遊戲學會清除積水容器、認識斑蚊，預防登革熱\n怎麼運作：用巡、倒、清、刷四招處理積水容器，答題認識斑蚊，最後打倒蚊子魔王\n討論在哪裡：不明",
+        "AI insight generated": "2026-12-07",
         "project name": "滅蚊達人_網頁遊戲",
         "標籤": [
           {
@@ -21608,8 +21632,8 @@
             "name": "9-SDGS-工業化、創新及基礎建設"
           }
         ],
-        "AI insight": "做什麼：幫人規劃去馬祖交通的網站\n 給誰、解決什麼：要去馬祖的旅客；天氣影響船班航班，不知搭船或搭機\n 怎麼運作：輸入出發日期、回答 4 個問題，得到去回程建議並連到官方訂票\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：幫人規劃去馬祖交通的網站\n給誰、解決什麼：要去馬祖的旅客；天氣影響船班航班，不知搭船或搭機\n怎麼運作：輸入出發日期、回答 4 個問題，得到去回程建議並連到官方訂票\n討論在哪裡：不明",
+        "AI insight generated": "2026-12-07",
         "縣市": [
           {
             "id": "recsAGR78qikxqyUU",
@@ -21711,15 +21735,15 @@
       "id": "recnoyGWvwhxDCBwj",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://www.mabow.com.tw/product_goodhood.html",
+        "AI insight sources": "https://www.mabow.com.tw/product_goodhood.html\nhttps://www.facebook.com/mabowgate",
         "影響力類別": [
           {
             "id": "recOjCFAJLMF0vXek",
             "name": "3-SDGS-健全生活品質"
           }
         ],
-        "AI insight": "做什麼：用手機找附近廁所的工具\n 給誰、解決什麼：出門在外需要找廁所的人\n 怎麼運作：用手機一鍵導航到附近廁所，也整理熱門景點的廁所\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：用手機找附近廁所的工具\n給誰、解決什麼：出門在外需要找廁所的人\n怎麼運作：用手機一鍵導航到附近廁所，也整理熱門景點的廁所\n討論在哪裡：開發公司瑪帛科技的 Facebook 粉絲專頁",
+        "AI insight generated": "2026-12-07",
         "project name": "917厝邊 - 廁所地圖",
         "標籤": [
           {
@@ -22022,9 +22046,9 @@
             "name": "4-SDGS-優質教育"
           }
         ],
-        "AI insight": "做什麼：老師出題、學生用手機加入的課堂互動平台\n 給誰、解決什麼：想讓學生在課堂上參與、課後能複習的老師與學生\n 怎麼運作：老師從範本建題開課，學生掃碼加入作答、投票、提問，課後看報表重做\n 討論在哪裡：不明",
+        "AI insight": "做什麼：老師出題、學生用手機加入的課堂互動平台\n給誰、解決什麼：想讓學生在課堂上參與、課後能複習的老師與學生\n怎麼運作：老師從範本建題開課，學生掃碼加入作答、投票、提問，課後看報表重做\n討論在哪裡：不明",
         "Intro": "讓好問題，帶動一整堂課。老師輕鬆出題，學生用手機就能加入。從課堂互動到課後複習，把準備好的教材變成一起思考的起點。老師免登入也能建題、開課與看報表，學生免註冊。免費登入可儲存個人課程，跨裝置管理。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "ClassLido",
         "標籤": [
           {
@@ -22043,7 +22067,7 @@
       "id": "recoAAtC9UCND8vJX",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://popolab-tw.github.io/next-gen/map/\n https://www.threads.com/share/BBNLsrP3wm",
+        "AI insight sources": "https://popolab-tw.github.io/next-gen/map/\nhttps://www.threads.com/share/BBNLsrP3wm",
         "影響力類別": [
           {
             "id": "recOjCFAJLMF0vXek",
@@ -22054,7 +22078,7 @@
             "name": "4-SDGS-優質教育"
           }
         ],
-        "AI insight": "做什麼：呈現各縣市養孩子所需收入門檻的地圖\n 給誰、解決什麼：想了解在台灣養大孩子需要多少收入的人\n 怎麼運作：玩家做完生育門檻測驗後匿名分享，結果畫成立體台灣地圖上的點，可按條件切片\n 討論在哪裡：作者在 Threads 帳號「popolab_tw」發表作品的貼文",
+        "AI insight": "做什麼：呈現各縣市養孩子所需收入門檻的地圖\n給誰、解決什麼：想了解在台灣養大孩子需要多少收入的人\n怎麼運作：玩家做完生育門檻測驗後匿名分享，結果畫成立體台灣地圖上的點，可按條件切片\n討論在哪裡：作者在 Threads 帳號「popolab_tw」發表作品的貼文",
         "AI insight generated": "2026-12-01",
         "project name": "NEXT GEN 生育門檻可視化",
         "標籤": [
@@ -22079,10 +22103,10 @@
       "id": "recoFyb7G1RQcGBG7",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://nianfo.app/sutras\n https://nianfo.app/",
-        "AI insight": "做什麼：念佛計數 App「天天念佛」的佛號、咒語與經文庫\n 給誰、解決什麼：想每天持誦佛號、經文與咒語的人\n 怎麼運作：點選經文閱讀全文與持誦說明；App 可設每日功課並自動計次\n 討論在哪裡：不明",
+        "AI insight sources": "https://nianfo.app/sutras\nhttps://nianfo.app/",
+        "AI insight": "做什麼：念佛計數 App「天天念佛」的佛號、咒語與經文庫\n給誰、解決什麼：想每天持誦佛號、經文與咒語的人\n怎麼運作：點選經文閱讀全文與持誦說明；App 可設每日功課並自動計次\n討論在哪裡：不明",
         "Intro": "佛號・咒語・經文 21 種佛號、咒語與經文，附完整經文與持誦說明，點選即可閱讀全文",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "完整經文庫_佛號・咒語・經文",
         "標籤": [
           {
@@ -22135,10 +22159,10 @@
       "id": "recohWej6xMDwDtxw",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://api.github.com/repos/notoriouslab/doc-cleaner\n https://raw.githubusercontent.com/notoriouslab/doc-cleaner/main/README.md",
-        "AI insight": "做什麼：把日常文件轉成 Markdown 文字檔的工具\n 給誰、解決什麼：要把 PDF、Office、電子書等文件轉成文字，又不想上傳雲端的人\n 怎麼運作：下載桌面版拖放檔案轉換，或用指令列批次處理，全程在自己電腦上執行\n 討論在哪裡：不明",
+        "AI insight sources": "https://api.github.com/repos/notoriouslab/doc-cleaner\nhttps://raw.githubusercontent.com/notoriouslab/doc-cleaner/main/README.md",
+        "AI insight": "做什麼：把日常文件轉成 Markdown 文字檔的工具\n給誰、解決什麼：要把 PDF、Office、電子書等文件轉成文字，又不想上傳雲端的人\n怎麼運作：下載桌面版拖放檔案轉換，或用指令列批次處理，全程在自己電腦上執行\n討論在哪裡：作者在 Facebook 發表作品的貼文",
         "Intro": "日常文件轉 Markdown —— 涵蓋 PDF、Office、Apple Keynote／Numbers、EPUB 電子書等 16 種格式。中文友好、表格保留、隱私優先、全程本地。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "doc-cleaner",
         "github": "https://github.com/notoriouslab/doc-cleaner",
         "標籤": [
@@ -22154,16 +22178,16 @@
       "id": "recoptoX3DWMdb2Z8",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://raw.githubusercontent.com/mihozip/google-workspace-admin-project-workflow/main/README.md",
+        "AI insight sources": "https://raw.githubusercontent.com/mihozip/google-workspace-admin-project-workflow/main/README.md\nhttps://www.facebook.com/albert.peng.56/posts/pfbid025EPpRAjJMrAWNcwdEHY5CYh8K8sZnH7gxDT9MQqKtZ53yR7SPPKyz2BVjTxcLL33l",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
-        "AI insight": "做什麼：學校用 AI 與 Google 工具做行政的教材\n 給誰、解決什麼：學校行政承辦人；公文、期限與成果資料散落各處\n 怎麼運作：填 Google 表單建立行政專案，自動建資料夾、待辦表與行事曆提醒\n 討論在哪裡：不明",
+        "AI insight": "做什麼：學校用 AI 與 Google 工具做行政的教材\n給誰、解決什麼：學校行政承辦人；公文、期限與成果資料散落各處\n怎麼運作：填 Google 表單建立行政專案，自動建資料夾、待辦表與行事曆提醒\n討論在哪裡：作者在 Facebook 發表作品的貼文",
         "Intro": "這個 repo 是一套「課程 + 工具 + 可部署範本」：前半段從一般教師使用 NotebookLM 與 Gemini 整理資料、產出教學與行政文件開始；後半段延伸到學校行政承辦情境，使用 Google Forms、Sheets、Drive、Docs、Calendar、Gmail 與 Apps Script 建立可追蹤的行政專案工作流。它可以作為研習講義、校內工作坊教材，也可以作為回校後建置第一版 Google Workspace 行政流程的實作基礎。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "NotebookLM / Gemini 到 Google Workspace 行政專案工作流",
         "github": "https://github.com/mihozip/google-workspace-admin-project-workflow",
         "標籤": [
@@ -22208,16 +22232,16 @@
       "id": "recouMPjmiJZLGE4I",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://retire-lab.pages.dev/target/",
+        "AI insight sources": "https://retire-lab.pages.dev/target/\nhttps://potawang.substack.com/p/how-much-money-do-you-need-to-retire-in-taiwan",
         "影響力類別": [
           {
             "id": "recOjCFAJLMF0vXek",
             "name": "3-SDGS-健全生活品質"
           }
         ],
-        "AI insight": "做什麼：試算退休需要存多少錢的網頁工具\n 給誰、解決什麼：想知道自己退休要準備多少錢的人\n 怎麼運作：選保守、中間或樂觀情境，再調整生活費、勞保、長照等數字算出金額\n 討論在哪裡：不明",
+        "AI insight": "做什麼：試算退休需要存多少錢的網頁工具\n給誰、解決什麼：想知道自己退休要準備多少錢的人\n怎麼運作：選保守、中間或樂觀情境，再調整生活費、勞保、長照等數字算出金額\n討論在哪裡：作者在 Substack「退休研究室」發表作品的文章",
         "Intro": "退休要存多少，沒有單一答案——它取決於你怎麼看勞保、長照、生活品質這幾件事。下面選一選、調一調，看屬於你的數字。\n\n",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "我需要存多少退休金？",
         "標籤": [
           {
@@ -22233,14 +22257,14 @@
       "id": "recovGGCM1idUzpUe",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://www.threads.com/@yui.uiuxrookie/post/DYo2x_zke1V\n https://zhuyin-learning.vercel.app/\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://www.threads.com/@yui.uiuxrookie/post/DYo2x_zke1V\nhttps://zhuyin-learning.vercel.app/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
-        "AI insight": "做什麼：為外國人設計的注音符號學習網頁\n 給誰、解決什麼：想學注音的在台外國人，或要複習注音的小孩\n 怎麼運作：在網頁上聽發音、看筆畫順序動畫，並做聽力測驗練習\n 討論在哪裡：發起人在 Threads 貼文徵求錯誤回報與建議",
+        "AI insight": "做什麼：為外國人設計的注音符號學習網頁\n給誰、解決什麼：想學注音的在台外國人，或要複習注音的小孩\n怎麼運作：在網頁上聽發音、看筆畫順序動畫，並做聽力測驗練習\n討論在哪裡：發起人在 Threads 貼文徵求錯誤回報與建議",
         "Intro": "為外國人設計的注音符號學習網頁",
         "AI insight generated": "2026-12-01",
         "project name": "BopoBear _ 為外國人設計的注音符號學習網頁",
@@ -22275,15 +22299,15 @@
       "id": "recoyVW9LC6P87M71",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://thyan-arch.github.io/guess-taiwan-pisa/\n https://api.github.com/repos/thyan-arch/guess-taiwan-pisa\n https://raw.githubusercontent.com/thyan-arch/guess-taiwan-pisa/main/README.md",
+        "AI insight sources": "https://thyan-arch.github.io/guess-taiwan-pisa/\nhttps://api.github.com/repos/thyan-arch/guess-taiwan-pisa\nhttps://raw.githubusercontent.com/thyan-arch/guess-taiwan-pisa/main/README.md\nhttps://www.facebook.com/Learningissharing",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
-        "AI insight": "做什麼：用 PISA 國際評比資料看臺灣科學教育的互動網頁\n 給誰、解決什麼：想知道臺灣學生的科學成績、自信與動機在各國中落在哪的人\n 怎麼運作：點開分類問題卡片，看各國由低到高的分布與臺灣的位置；LIS 情境科學教材製作\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：用 PISA 國際評比資料看臺灣科學教育的互動網頁\n給誰、解決什麼：想知道臺灣學生的科學成績、自信與動機在各國中落在哪的人\n怎麼運作：點開分類問題卡片，看各國由低到高的分布與臺灣的位置；LIS 情境科學教材製作\n討論在哪裡：製作單位 LIS 情境科學教材的 Facebook 粉專",
+        "AI insight generated": "2026-12-07",
         "project name": "PISA 臺灣科學教育調查視覺化網頁",
         "標籤": [
           {
@@ -22299,8 +22323,8 @@
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
         "1-liner": "用於衛星 TLE 載入、軌道視覺化、地面站通聯範圍與 pass 預測展示。",
-        "AI insight sources": "https://sat.xionglala.space/\n https://www.facebook.com/share/p/1GkdbyRMfg/\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：在地圖上追蹤衛星並預測過境時間的網頁\n 給誰、解決什麼：需要追蹤衛星、預測衛星何時通過地面站的人\n 怎麼運作：載入衛星軌道資料、選衛星並設地面站，查看軌跡與過境時刻\n 討論在哪裡：作者發表在 Facebook 社團「太空知識及太空趨勢網」的貼文",
+        "AI insight sources": "https://sat.xionglala.space/\nhttps://www.facebook.com/share/p/1GkdbyRMfg/\nhttps://data.civictech.tw/v0/tech/projects.json",
+        "AI insight": "做什麼：在地圖上追蹤衛星並預測過境時間的網頁\n給誰、解決什麼：需要追蹤衛星、預測衛星何時通過地面站的人\n怎麼運作：載入衛星軌道資料、選衛星並設地面站，查看軌跡與過境時刻\n討論在哪裡：作者發表在 Facebook 社團「太空知識及太空趨勢網」的貼文",
         "Intro": "用於衛星 TLE 載入、軌道視覺化、地面站通聯範圍與 pass 預測展示。",
         "AI insight generated": "2026-12-01",
         "project name": "Satellite Tracker / Ground Station Pass Visualization",
@@ -22312,16 +22336,16 @@
       "id": "recpbYloIWAzN1c6k",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://heatgreenmap.netlify.app/\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://heatgreenmap.netlify.app/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recSzTednNMwt2hpM",
             "name": "11-SDGS-永續城鄉"
           }
         ],
-        "AI insight": "做什麼：呈現社區熱風險與綠化程度的互動地圖\n 給誰、解決什麼：想知道社區公共空間哪裡較熱、哪裡能改善降溫的人\n 怎麼運作：用熱像儀與街景分析收集測點，在地圖上按溫度、綠化與改善優先度篩選\n 討論在哪裡：不明",
+        "AI insight": "做什麼：呈現社區熱風險與綠化程度的互動地圖\n給誰、解決什麼：想知道社區公共空間哪裡較熱、哪裡能改善降溫的人\n怎麼運作：用熱像儀與街景分析收集測點，在地圖上按溫度、綠化與改善優先度篩選\n討論在哪裡：不明",
         "Intro": "網站結合「熱像儀」與「街景環境組成分析（LaDeco 軟體）」收集的資料做成互動式地圖，以觀察社區公共空間的熱風險與降溫潛力。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "微氣候與環境綠化互動地圖",
         "標籤": [
           {
@@ -22337,10 +22361,10 @@
       "id": "recpCxDzwgAnWQwHC",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://raw.githubusercontent.com/JiuJingLab/ios/main/README.md\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：開源、永久免費的 iPhone 反偷拍工具\n 給誰、解決什麼：住旅館、上公廁、去診所時，擔心角落藏有鏡頭的人\n 怎麼運作：掃描同 Wi-Fi 裝置與藍牙訊號，再用相機放大補光確認可疑處\n 討論在哪裡：不明",
+        "AI insight sources": "https://raw.githubusercontent.com/JiuJingLab/ios/main/README.md\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://jiujinglab.github.io/docs/support/",
+        "AI insight": "做什麼：開源、永久免費的 iPhone 反偷拍工具\n給誰、解決什麼：住旅館、上公廁、去診所時，擔心角落藏有鏡頭的人\n怎麼運作：掃描同 Wi-Fi 裝置與藍牙訊號，再用相機放大補光確認可疑處\n討論在哪裡：揪鏡在 GitHub 的 Issues，使用支援頁請大家到這裡回報問題",
         "Intro": "不應該只有偷拍工具。這世界也應該有免費、可信任的公益反偷拍工具。住進旅館、走進公廁，或到診所接受治療時，我們本來只想好好休息、安心生活，卻還得擔心有沒有鏡頭藏在角落。台北醫美診所接連爆出偷拍案件，讓我們更想為這份不安做點事。揪鏡相信，保護自己不該是付費才能擁有的能力。我們打造永久免費、開源的公益反偷拍工具，透過同 Wi-Fi 服務探索、BLE 廣播掃描，以及相機放大與補光，陪使用者多看一眼、確認可疑線索。現階段資料留在手機，不上傳掃描結果或相機畫面；方法與限制公開，讓信任有據可循。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "揪鏡 - 開源永久免費反偷拍工具",
         "github": "https://github.com/JiuJingLab/ios",
         "標籤": [
@@ -22355,16 +22379,16 @@
       "id": "recpfERTzdMtEPK3Z",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://xinyi-water-map-theta.vercel.app/\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://xinyi-water-map-theta.vercel.app/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recSzTednNMwt2hpM",
             "name": "11-SDGS-永續城鄉"
           }
         ],
-        "AI insight": "做什麼：走讀社區歷史、水文與微氣候的互動地圖\n 給誰、解決什麼：社區居民；一起觀察社區環境，記錄街道的熱舒適感受\n 怎麼運作：沿水文路線與站點走讀，在地圖上標記與回饋；與信義社區大學等合作\n 討論在哪裡：不明",
+        "AI insight": "做什麼：走讀社區歷史、水文與微氣候的互動地圖\n給誰、解決什麼：社區居民；一起觀察社區環境，記錄街道的熱舒適感受\n怎麼運作：沿水文路線與站點走讀，在地圖上標記與回饋；與信義社區大學等合作\n討論在哪裡：不明",
         "Intro": "用地圖走讀社區的歷史與環境，邀請居民一起觀察、標記與回饋。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "社區文史與環境感知互動地圖",
         "標籤": [
           {
@@ -22379,16 +22403,16 @@
       "id": "recpJXHJo5ppIQGNw",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://raw.githubusercontent.com/romanticamaj/promptasy/main/README.md\n https://www.facebook.com/reel/1043309405336645\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://raw.githubusercontent.com/romanticamaj/promptasy/main/README.md\nhttps://www.facebook.com/reel/1043309405336645\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
-        "AI insight": "做什麼：邊玩邊學怎麼對 AI 下指令的網頁遊戲\n 給誰、解決什麼：不知道怎麼跟 AI 下指令、不想讀厚重官方文件的人\n 怎麼運作：在遊戲世界挑句子片段組出提示詞過關，每個技巧附官方文件出處\n 討論在哪裡：不明",
+        "AI insight": "做什麼：邊玩邊學怎麼對 AI 下指令的網頁遊戲\n給誰、解決什麼：不知道怎麼跟 AI 下指令、不想讀厚重官方文件的人\n怎麼運作：在遊戲世界挑句子片段組出提示詞過關，每個技巧附官方文件出處\n討論在哪裡：作者在 Facebook 發表作品的影片貼文",
         "Intro": "不知道怎麼跟 AI 下指令嗎？我做了一個小遊戲，邊玩邊學怎麼跟 AI 對話。A browser game to learn prompt engineering by playing — explore a world and solve challenges by writing prompts. Techniques from OpenAI, Anthropic, Google & xAI, each cited.",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "Promptasy",
         "github": "https://github.com/romanticamaj/promptasy",
         "標籤": [
@@ -22455,14 +22479,14 @@
       "id": "recpRhQioDIfvhJXE",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://osh-wiki-knowledge.alanleetw.chatgpt.site/\n https://www.facebook.com/groups/753980442028763/permalink/2263569381069854/",
+        "AI insight sources": "https://osh-wiki-knowledge.alanleetw.chatgpt.site/\nhttps://www.facebook.com/groups/753980442028763/permalink/2263569381069854/",
         "影響力類別": [
           {
             "id": "recDx2rCzsNcaRbyQ",
             "name": "9-SDGS-工業化、創新及基礎建設"
           }
         ],
-        "AI insight": "做什麼：營造業職業安全衛生法規與管理的知識圖譜\n 給誰、解決什麼：關心營造業職安衛的人；把相關法規與管理概念串起來查\n 怎麼運作：依承攬、施工、源頭管理等分類瀏覽條目，點節點循連結看相關條目\n 討論在哪裡：作者分享在 Facebook 社團「營造業職安衛科技應用筆記」的貼文",
+        "AI insight": "做什麼：營造業職業安全衛生法規與管理的知識圖譜\n給誰、解決什麼：關心營造業職安衛的人；把相關法規與管理概念串起來查\n怎麼運作：依承攬、施工、源頭管理等分類瀏覽條目，點節點循連結看相關條目\n討論在哪裡：作者分享在 Facebook 社團「營造業職安衛科技應用筆記」的貼文",
         "AI insight generated": "2026-12-01",
         "project name": "OSH Knowledge Graph 職安衛知識圖譜",
         "標籤": [
@@ -22479,16 +22503,16 @@
       "id": "recpRrOZZEsVXp1QF",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://call-in.mashbean.net/\n https://raw.githubusercontent.com/mashbean/call-in/main/README.md\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://call-in.mashbean.net/\nhttps://raw.githubusercontent.com/mashbean/call-in/main/README.md\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
-        "AI insight": "做什麼：讓觀眾即時回應簡報的線上互動工具\n 給誰、解決什麼：做分享的講者；觀眾沉默、講者難以即時知道聽眾反應\n 怎麼運作：上傳 PDF 或貼簡報網址，觀眾用手機掃 QR Code 回報難度、提問\n 討論在哪裡：不明",
+        "AI insight": "做什麼：讓觀眾即時回應簡報的線上互動工具\n給誰、解決什麼：做分享的講者；觀眾沉默、講者難以即時知道聽眾反應\n怎麼運作：上傳 PDF 或貼簡報網址，觀眾用手機掃 QR Code 回報難度、提問\n討論在哪裡：GitHub 專案 mashbean/call-in 的 Issues",
         "Intro": "讓你的分享，可以即時叩應。把觀眾從沉默的方格帶回現場。上傳 PDF 或貼上簡報網址，一分鐘得到講者畫面、觀眾 QR Code 與主持連結。不用學新的簡報軟體。Call-in 把簡報與理解難度、問題池和即時反應放進同一個講者畫面。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "Call-in 簡單叩應",
         "github": "https://github.com/mashbean/call-in",
         "標籤": [
@@ -22505,16 +22529,16 @@
       "id": "recpTkQg9uZjBU4p4",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://raw.githubusercontent.com/Legendream/TimeTracker/main/README.md\n https://www.facebook.com/tingyu.cheng.71/posts/pfbid0CDtiEtxeq3ZG3PgAtcBrioCu15JtnVVCiMLVPy7rAsA3x5TPNV8FRQk6iyAYWuJ2l\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://raw.githubusercontent.com/Legendream/TimeTracker/main/README.md\nhttps://www.facebook.com/tingyu.cheng.71/posts/pfbid0CDtiEtxeq3ZG3PgAtcBrioCu15JtnVVCiMLVPy7rAsA3x5TPNV8FRQk6iyAYWuJ2l\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recWJ1usIU4lvdOlk",
             "name": "8-SDGS-良好就業和經濟成長"
           }
         ],
-        "AI insight": "做什麼：接案者在自己電腦上記工時與營收的工具\n 給誰、解決什麼：自由工作者與獨立顧問；不知道怎麼報價、難掌握時間分配與請款\n 怎麼運作：計時或補登工時，按月份與客戶整理請款文字，資料只存在本機\n 討論在哪裡：不明",
+        "AI insight": "做什麼：接案者在自己電腦上記工時與營收的工具\n給誰、解決什麼：自由工作者與獨立顧問；不知道怎麼報價、難掌握時間分配與請款\n怎麼運作：計時或補登工時，按月份與客戶整理請款文字，資料只存在本機\n討論在哪裡：作者在 Facebook 發表作品的貼文",
         "Intro": "一款專為自由工作者（Freelancers）、獨立顧問（Consultants）與外包接案者打造的本機優先（Local-First）工時記錄、客戶對帳請款與年度財務管理工具。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "WorkTime Pro | 自由工作者與接案顧問的本地工時與營收追蹤系統",
         "github": "https://github.com/Legendream/TimeTracker",
         "標籤": [
@@ -22923,10 +22947,10 @@
       "id": "recr7RAYkd9Z8o8L5",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://guide.mountcounty.com/\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：整理補助申請、經費核銷與組織經營的線上手冊\n 給誰、解決什麼：地方工作者；處理提案、經費、組織與行政上的難題\n 怎麼運作：依問題或學習路徑查詢詞條，也能玩行政技能情境闖關測驗\n 討論在哪裡：不明",
+        "AI insight sources": "https://guide.mountcounty.com/\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://guide.mountcounty.com/about/\nhttps://guide.mountcounty.com/feedback/\nhttps://www.facebook.com/mountcounty",
+        "AI insight": "做什麼：整理補助申請、經費核銷與組織經營的線上手冊\n給誰、解決什麼：地方工作者；處理提案、經費、組織與行政上的難題\n怎麼運作：依問題或學習路徑查詢詞條，也能玩行政技能情境闖關測驗\n討論在哪裡：網站的「讀者留言與建議」頁；牛犁協會的 Facebook 粉專「山下線」",
         "Intro": "從想做一件事，到真正把事情做好。地方實踐從來不只有理念。那些提案、經費、組織與行政上的難題，我們試著整理成你隨時都能使用的知識與方法。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "地方實踐指南",
         "標籤": [
           {
@@ -23070,9 +23094,9 @@
       "id": "recrV2h6dTRvIwytc",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://www.amr-alliance.org/amra-300/\n https://www.facebook.com/share/v/1FTSzYGEZC/",
-        "AI insight": "做什麼：導入移動機器人時，場域環境要注意事項的指引\n 給誰、解決什麼：導入移動機器人的場域使用者與廠商；減少部署時的障礙\n 怎麼運作：免費下載英文版 PDF，照建築空間等檢核點與廠商討論導入事項\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight sources": "https://www.amr-alliance.org/amra-300/\nhttps://www.facebook.com/share/v/1FTSzYGEZC/\nhttps://www.facebook.com/AMRAlliance.TW/",
+        "AI insight": "做什麼：導入移動機器人時，場域環境要注意事項的指引\n給誰、解決什麼：導入移動機器人的場域使用者與廠商；減少部署時的障礙\n怎麼運作：免費下載英文版 PDF，照建築空間等檢核點與廠商討論導入事項\n討論在哪裡：AMRA 自主移動機器人聯盟的 Facebook 粉專",
+        "AI insight generated": "2026-12-07",
         "project name": "機器人友善環境指引 Guidelines for Robot-Friendly Environments (RFE) in Mobile Robot Applications",
         "標籤": [
           {
@@ -23241,14 +23265,14 @@
       "id": "recsCya3zKCzK8KyJ",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://linuxodyssey.xyz/\n https://hackmd.io/@linux-odyssey/project-intro\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://linuxodyssey.xyz/\nhttps://hackmd.io/@linux-odyssey/project-intro\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
-        "AI insight": "做什麼：在瀏覽器裡用遊戲關卡學 Linux 指令的網站\n 給誰、解決什麼：程式初學者；設定開發環境、使用終端機指令時常遇到挫折\n 怎麼運作：不用安裝軟體，連上真實 Linux 環境，一邊解謎闖關一邊下指令\n 討論在哪裡：g0v Slack #linux-odyssey 與 Matrix 頻道",
+        "AI insight": "做什麼：在瀏覽器裡用遊戲關卡學 Linux 指令的網站\n給誰、解決什麼：程式初學者；設定開發環境、使用終端機指令時常遇到挫折\n怎麼運作：不用安裝軟體，連上真實 Linux 環境，一邊解謎闖關一邊下指令\n討論在哪裡：g0v Slack #linux-odyssey 與 Matrix 頻道",
         "Intro": "程式設計不僅僅是寫程式碼，還涉及到如何有效地與你的電腦互動。程式教育卻往往忽略背後「開發環境」的重要性，使得許多學生在過程中充滿挫折。「開發環境」是寫程式、執行程式過程所需要的一切工具。而這些工具需要在終端機輸入指令來使用。大部分的程式要用來運行的環境，並非 Windows 或 Mac OS，而是 Linux 作業系統。 Linux Odyssey 即是為此設計的線上 Linux 互動教學網站。",
         "AI insight generated": "2026-12-01",
         "project name": "Linux Odyssey",
@@ -23265,10 +23289,10 @@
       "id": "recshk0XgKj500UDL",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://couponshare.lazybearlife.com/\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：把用不到的優惠券分享給需要的人的平台\n 給誰、解決什麼：手邊有用不到的兌換券，或正需要優惠券的人\n 怎麼運作：拍照上架票券，想要的人留言申請，也能雙方確認後交換\n 討論在哪裡：不明",
+        "AI insight sources": "https://couponshare.lazybearlife.com/\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://www.dcard.tw/@lazybear/post/261758297",
+        "AI insight": "做什麼：把用不到的優惠券分享給需要的人的平台\n給誰、解決什麼：手邊有用不到的兌換券，或正需要優惠券的人\n怎麼運作：拍照上架票券，想要的人留言申請，也能雙方確認後交換\n討論在哪裡：作者在 Dcard 發表作品的貼文",
         "Intro": "把用不到的優惠券，和需要的人分享。一張你還沒時間用的券，剛好是別人正需要的小確幸。把「我用不到」交給「我需要」，不花一毛錢，也能讓世界溫暖一點。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "CouponShare 優惠券分享平台",
         "標籤": [
           {
@@ -23342,9 +23366,9 @@
       "id": "recsMU9zBiX5pBD2A",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://youth-news.pts.org.tw/onlinedating/\n https://kikinote.net/162794",
-        "AI insight": "做什麼：公視推出的網路交友情境互動遊戲\n 給誰、解決什麼：12 歲以上的青少年；體驗網路交友的風險，學會保護自己\n 怎麼運作：扮演剛失戀的高中生用交友軟體聊天，依選擇走向不同結局\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight sources": "https://youth-news.pts.org.tw/onlinedating/\nhttps://kikinote.net/162794\nhttps://www.facebook.com/ptsyouthnews",
+        "AI insight": "做什麼：公視推出的網路交友情境互動遊戲\n給誰、解決什麼：12 歲以上的青少年；體驗網路交友的風險，學會保護自己\n怎麼運作：扮演剛失戀的高中生用交友軟體聊天，依選擇走向不同結局\n討論在哪裡：公視《青春發言人》的 Facebook 粉絲專頁",
+        "AI insight generated": "2026-12-07",
         "project name": "青春網戀模擬器",
         "標籤": [
           {
@@ -23363,15 +23387,15 @@
       "id": "recsy39nzo0KtZnof",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://badge.g0v.tw/\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://badge.g0v.tw/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "rec56rkC5crJWGGdh",
             "name": "20-開放資料與開源社群基礎建設"
           }
         ],
-        "AI insight": "做什麼：記錄 g0v 參與者成就與貢獻歷程的網站\n 給誰、解決什麼：g0v 社群的參與者；留下各自的參與與貢獻紀錄\n 怎麼運作：參與者建立個人頁，寫下自我介紹與關注領域，首頁列出最新使用者\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：記錄 g0v 參與者成就與貢獻歷程的網站\n給誰、解決什麼：g0v 社群的參與者；留下各自的參與與貢獻紀錄\n怎麼運作：參與者建立個人頁，寫下自我介紹與關注領域，首頁列出最新使用者\n討論在哪裡：不明",
+        "AI insight generated": "2026-12-07",
         "project name": "g0v 成就系統",
         "標籤": [
           {
@@ -23386,10 +23410,10 @@
       "id": "rectBHEPnM9IfYbhX",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://3d.brade-hu.workers.dev/game/\n https://www.facebook.com/share/p/1BH48tDDSC/\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：操作黑冠麻鷺走回地瓜宮的網頁遊戲\n 給誰、解決什麼：一般玩家；認識黑冠麻鷺面對遊蕩犬貓、人類干擾與路殺的困境\n 怎麼運作：踩鼓點操作，吃蚯蚓、召集同伴、裝成樹枝，闖過三關\n 討論在哪裡：不明",
+        "AI insight sources": "https://3d.brade-hu.workers.dev/game/\nhttps://www.facebook.com/share/p/1BH48tDDSC/\nhttps://data.civictech.tw/v0/tech/projects.json",
+        "AI insight": "做什麼：操作黑冠麻鷺走回地瓜宮的網頁遊戲\n給誰、解決什麼：一般玩家；認識黑冠麻鷺面對遊蕩犬貓、人類干擾與路殺的困境\n怎麼運作：踩鼓點操作，吃蚯蚓、召集同伴、裝成樹枝，闖過三關\n討論在哪裡：作者在 Facebook 發表作品的貼文",
         "Intro": "黑冠麻鷺會自己往前走。幫牠找蚯蚓、召集同伴，下課鐘響時裝成樹枝，走到操場盡頭的地瓜宮。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "地瓜宮 _都市鳥類生存環境體驗網頁遊戲",
         "標籤": [
           {
@@ -23416,9 +23440,9 @@
             "name": "9-SDGS-工業化、創新及基礎建設"
           }
         ],
-        "AI insight": "做什麼：用 AI 產出產品前期設計策略報告的工具\n 給誰、解決什麼：設計者；把繁雜的策略思考流程整理成結構化的分析報告\n 怎麼運作：套用環境分析、競品對照、方案發想與人物誌旅程圖四模組，可修改匯出\n 討論在哪裡：不明",
+        "AI insight": "做什麼：用 AI 產出產品前期設計策略報告的工具\n給誰、解決什麼：設計者；把繁雜的策略思考流程整理成結構化的分析報告\n怎麼運作：套用環境分析、競品對照、方案發想與人物誌旅程圖四模組，可修改匯出\n討論在哪裡：不明",
         "Intro": "使用AI為產品產生強大的分析模型，透過整合設計策略模板至四大研究模組，將繁雜的策略思考流程，轉化為一目了然的結構化分析報告，協助設計者效率提出產品前期設計策略。串聯市場與使用者研究四大模組：PESTEL 分析、競品對照、創新方案發想與人物誌旅程圖，讓策略產出流程更聚焦、有架構。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "AI 設計策略生成工具",
         "標籤": [
           {
@@ -23437,10 +23461,10 @@
       "id": "rectJsPMfwJ3IWAt5",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://siteforesight.app/games/oops/\n https://data.civictech.tw/v0/tech/projects.json\n https://siteforesight.app/",
-        "AI insight": "做什麼：建築基地分析工具「基地先覺」推出的空間規劃遊戲\n 給誰、解決什麼：練習從業主的生活片段整理出合理的空間\n 怎麼運作：免登入試玩四關，先畫空間再看生活怎麼發生，進度只存本機\n 討論在哪裡：不明",
+        "AI insight sources": "https://siteforesight.app/games/oops/\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://siteforesight.app/",
+        "AI insight": "做什麼：建築基地分析工具「基地先覺」推出的空間規劃遊戲\n給誰、解決什麼：練習從業主的生活片段整理出合理的空間\n怎麼運作：免登入試玩四關，先畫空間再看生活怎麼發生，進度只存本機\n討論在哪裡：不明",
         "Intro": "先畫空間，再看生活怎麼發生。從四份生活委託，開始你的泡泡規劃。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "空間泡泡",
         "標籤": [
           {
@@ -23537,10 +23561,10 @@
       "id": "rectoZTTWHitheez6",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://siteforesight.app/\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：建築基地前期可行性分析與量體規劃工具\n 給誰、解決什麼：評估建築基地的人；推敲量體前先核對道路、退縮與高度條件\n 怎麼運作：在圖面畫出基地範圍，逐項核對分區與法規條件，再比較量體方案\n 討論在哪裡：不明",
+        "AI insight sources": "https://siteforesight.app/\nhttps://data.civictech.tw/v0/tech/projects.json",
+        "AI insight": "做什麼：建築基地前期可行性分析與量體規劃工具\n給誰、解決什麼：評估建築基地的人；推敲量體前先核對道路、退縮與高度條件\n怎麼運作：在圖面畫出基地範圍，逐項核對分區與法規條件，再比較量體方案\n討論在哪裡：不明",
         "Intro": "基地前期可行性，從一塊基地開始，先找到位置，再確認基地範圍，逐項核對道路、退縮與高度條件。從不同圖層，理解基地。先看基地與周邊的關係，再開始量體與配置的推敲。基地邊界一旦確認，後續所有數值與 2D／3D 幾何都沿同一條計算鏈更新。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "基地先覺",
         "標籤": [
           {
@@ -23580,8 +23604,8 @@
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
         "AI insight sources": "https://hssai-concourt.phys.nthu.edu.tw/",
-        "AI insight": "做什麼：收錄大法官解釋與憲法法庭判決的檢索資料庫\n 給誰、解決什麼：查找憲法案件的人；把散在官網網頁與 PDF 的資料整理成可查可比\n 怎麼運作：依憲法條文、關鍵字、大法官檢索，對照各大法官在爭點上的見解\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：收錄大法官解釋與憲法法庭判決的檢索資料庫\n給誰、解決什麼：查找憲法案件的人；把散在官網網頁與 PDF 的資料整理成可查可比\n怎麼運作：依憲法條文、關鍵字、大法官檢索，對照各大法官在爭點上的見解\n討論在哪裡：不明",
+        "AI insight generated": "2026-12-07",
         "project name": "釋字及憲法法庭資料庫",
         "標籤": [
           {
@@ -23602,9 +23626,9 @@
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
         "AI insight sources": "https://hssai-sentencing.phys.nthu.edu.tw/",
-        "AI insight": "做什麼：依加重減輕事由預測刑事案件刑期的系統\n 給誰、解決什麼：想參考類似案件量刑的人；用歷年地方法院判決估計可能刑期\n 怎麼運作：選罪名法條、勾選加重減輕事由，看預測刑期與相似判決，可請 AI 整理\n 討論在哪裡：不明",
+        "AI insight": "做什麼：依加重減輕事由預測刑事案件刑期的系統\n給誰、解決什麼：想參考類似案件量刑的人；用歷年地方法院判決估計可能刑期\n怎麼運作：選罪名法條、勾選加重減輕事由，看預測刑期與相似判決，可請 AI 整理\n討論在哪裡：不明",
         "Intro": "\n",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "AI 量刑預測系統",
         "標籤": [
           {
@@ -23621,8 +23645,8 @@
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
         "AI insight sources": "https://hssai-textgrading.phys.nthu.edu.tw/",
-        "AI insight": "做什麼：依老師擬答與配分批改法律申論題的 AI 工具\n 給誰、解決什麼：教法律課程的老師；讓學生平時多練申論，老師不必多扛批改量\n 怎麼運作：設定題目與評分表、上傳學生答案，AI 逐爭點給分寫評語，再匯出 Excel\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：依老師擬答與配分批改法律申論題的 AI 工具\n給誰、解決什麼：教法律課程的老師；讓學生平時多練申論，老師不必多扛批改量\n怎麼運作：設定題目與評分表、上傳學生答案，AI 逐爭點給分寫評語，再匯出 Excel\n討論在哪裡：不明",
+        "AI insight generated": "2026-12-07",
         "project name": "申論題批改小幫手",
         "標籤": [
           {
@@ -23638,9 +23662,9 @@
       "id": "rectXZL8aTwLcYDKt",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://hssai-verdictstudy.phys.nthu.edu.tw",
-        "AI insight": "做什麼：用 AI 整理歷年各級法院裁判書的研究平台\n 給誰、解決什麼：法學研究者與實務工作者；快速找到所需判決、做量化實證研究\n 怎麼運作：用統計圖表篩選案件，以關鍵字或案情描述找相似判決，並做標註筆記\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight sources": "https://hssai-verdictstudy.phys.nthu.edu.tw\nhttps://blog.udn.com/dawweiwang/192800996",
+        "AI insight": "做什麼：用 AI 整理歷年各級法院裁判書的研究平台\n給誰、解決什麼：法學研究者與實務工作者；快速找到所需判決、做量化實證研究\n怎麼運作：用統計圖表篩選案件，以關鍵字或案情描述找相似判決，並做標註筆記\n討論在哪裡：作者在 udn 部落格發表作品的文章",
+        "AI insight generated": "2026-12-07",
         "project name": "裁判書實證研究平台",
         "標籤": [
           {
@@ -23766,9 +23790,9 @@
       "id": "recuKmxyQCLK0hPWm",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://hiking.aimingdata.com/\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：在網頁上走一趟山路、學登山保命觀念的遊戲\n 給誰、解決什麼：明天要上山的人；行前決定會影響山上安全\n 怎麼運作：選山與角色上山，沿路互動答題，最後看本趟保命觀念總結\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight sources": "https://hiking.aimingdata.com/\nhttps://data.civictech.tw/v0/tech/projects.json",
+        "AI insight": "做什麼：在網頁上走一趟山路、學登山保命觀念的遊戲\n給誰、解決什麼：明天要上山的人；行前決定會影響山上安全\n怎麼運作：選山與角色上山，沿路互動答題，最後看本趟保命觀念總結\n討論在哪裡：不明",
+        "AI insight generated": "2026-12-07",
         "project name": "數位登山",
         "標籤": [
           {
@@ -23787,15 +23811,15 @@
       "id": "recuto6IT6WqThe1o",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "http://211.22.241.17/dsmon/landslide.html\n https://www.facebook.com/GeoHarvester/posts/pfbid02pD1Jz6SVJs1motxVgr89G5D4deLUL4rqLb5qEkmb8JQJx3aZfrwoXh5XnVDirNVvl\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "http://211.22.241.17/dsmon/landslide.html\nhttps://www.facebook.com/GeoHarvester/posts/pfbid02pD1Jz6SVJs1motxVgr89G5D4deLUL4rqLb5qEkmb8JQJx3aZfrwoXh5XnVDirNVvl\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recSzTednNMwt2hpM",
             "name": "11-SDGS-永續城鄉"
           }
         ],
-        "AI insight": "做什麼：模擬邊坡是否穩定、會不會崩塌的網頁工具\n 給誰、解決什麼：關心防災與邊坡崩塌風險的人；判斷邊坡安全程度\n 怎麼運作：上傳地質剖面與地下水面檔，調整降雨、水位、地震力，看安全係數燈號\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：模擬邊坡是否穩定、會不會崩塌的網頁工具\n給誰、解決什麼：關心防災與邊坡崩塌風險的人；判斷邊坡安全程度\n怎麼運作：上傳地質剖面與地下水面檔，調整降雨、水位、地震力，看安全係數燈號\n討論在哪裡：作者發表在 Facebook 粉專「聚禾工程顧問有限公司」的貼文",
+        "AI insight generated": "2026-12-07",
         "project name": "邊坡穩定風險模擬系統",
         "標籤": [
           {
@@ -23812,8 +23836,8 @@
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
         "AI insight sources": "https://peakit.tw/",
-        "AI insight": "做什麼：台灣登山用的離線地圖 App 與行程規劃工具\n 給誰、解決什麼：山友與留守家人；山上沒訊號時要定位、記錄位置\n 怎麼運作：先下載全台離線地圖，上山開追蹤回報，家人點連結就能看到位置\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：台灣登山用的離線地圖 App 與行程規劃工具\n給誰、解決什麼：山友與留守家人；山上沒訊號時要定位、記錄位置\n怎麼運作：先下載全台離線地圖，上山開追蹤回報，家人點連結就能看到位置\n討論在哪裡：不明",
+        "AI insight generated": "2026-12-07",
         "project name": "山盒 PeaKit",
         "標籤": [
           {
@@ -23828,10 +23852,10 @@
       "id": "recv0n2WjdSRlw9P9",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://ranger.suann.net/\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：集中山區路況、水源、營地資訊的地圖\n 給誰、解決什麼：準備上山的山友；散在各社群的山況分享容易被淹沒、難搜集\n 怎麼運作：山友在點位回報水源、崩塌、封鎖等狀況；網頁行前查，App 可離線回報\n 討論在哪裡：不明",
+        "AI insight sources": "https://ranger.suann.net/\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://www.facebook.com/suann.net",
+        "AI insight": "做什麼：集中山區路況、水源、營地資訊的地圖\n給誰、解決什麼：準備上山的山友；散在各社群的山況分享容易被淹沒、難搜集\n怎麼運作：山友在點位回報水源、崩塌、封鎖等狀況；網頁行前查，App 可離線回報\n討論在哪裡：Facebook 粉專「山閲」",
         "Intro": "巡山員地圖的主要目的是希望地圖上的點位資料能夠變成動態更新，仰賴於每位山友在山上或下山後能在點位提供最新資訊。包含水源的水量、水質，路況是否有崩塌、公務封鎖、虎頭蜂出沒，營地狀況、通訊點等。不少山友下山後都會在不同社群、網站上分享這些資訊，但是對於資訊爆炸時代，這些訊息容易被淹沒且搜集不易。因此藉由巡山員地圖這個平台能夠集中山上的資訊並且將資訊價值最大化。進而幫助即將上山的山友能夠有更精準的準備。Web 主要用於行前準備、App 用於山上可離線操作與回報。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "巡山員地圖",
         "標籤": [
           {
@@ -24131,14 +24155,14 @@
       "id": "recvND3M6MtYvrYIX",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://aweilab.com/teachers/seat-planner\n https://aweilab.com/teachers/seat-planner-sim\n https://www.facebook.com/share/v/1FAJJ3ZQ6p/\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://aweilab.com/teachers/seat-planner\nhttps://aweilab.com/teachers/seat-planner-sim\nhttps://www.facebook.com/share/v/1FAJJ3ZQ6p/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
-        "AI insight": "做什麼：能設定隱藏條件的班級隨機排座位網頁\n 給誰、解決什麼：導師；某些學生不宜相鄰或需避開後排，純亂數抽選難兼顧\n 怎麼運作：教師先設名單與限制，再用不顯示規則的展示頁公開抽座位，下載 PDF 或 Word\n 討論在哪裡：作者的 Facebook 粉專「阿偉的物理 x AI實驗室」",
+        "AI insight": "做什麼：能設定隱藏條件的班級隨機排座位網頁\n給誰、解決什麼：導師；某些學生不宜相鄰或需避開後排，純亂數抽選難兼顧\n怎麼運作：教師先設名單與限制，再用不顯示規則的展示頁公開抽座位，下載 PDF 或 Word\n討論在哪裡：作者的 Facebook 粉專「阿偉的物理 x AI實驗室」",
         "AI insight generated": "2026-12-01",
         "project name": "班級排座位工具",
         "標籤": [
@@ -24160,8 +24184,8 @@
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
         "AI insight sources": "https://fc.nekolens.tw/",
-        "AI insight": "做什麼：預測台灣各地日出日落火燒雲機率的網站\n 給誰、解決什麼：想看火燒雲的人；事先知道哪裡、何時可能出現\n 怎麼運作：依地區查看當天與未來幾天的分數與最濃時段，看完可回報實況幫忙校正\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：預測台灣各地日出日落火燒雲機率的網站\n給誰、解決什麼：想看火燒雲的人；事先知道哪裡、何時可能出現\n怎麼運作：依地區查看當天與未來幾天的分數與最濃時段，看完可回報實況幫忙校正\n討論在哪裡：不明",
+        "AI insight generated": "2026-12-07",
         "project name": "火燒雲預測網站",
         "標籤": [
           {
@@ -24284,10 +24308,10 @@
       "id": "recwHZT8o0zVnLocv",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://sweet-app-portal.lovable.app/\n https://www.facebook.com/share/v/1Gocjn3oHe/\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：批次計算大眾運輸通勤路線與交通費的網頁\n 給誰、解決什麼：要計算替代役等人員交通費的單位；手算數百筆地址費時\n 怎麼運作：上傳編號、姓名、地址的表格，自動找最省時路線與票價，匯出 CSV 或 Excel\n 討論在哪裡：不明",
+        "AI insight sources": "https://sweet-app-portal.lovable.app/\nhttps://www.facebook.com/share/v/1Gocjn3oHe/\nhttps://data.civictech.tw/v0/tech/projects.json",
+        "AI insight": "做什麼：批次計算大眾運輸通勤路線與交通費的網頁\n給誰、解決什麼：要計算替代役等人員交通費的單位；手算數百筆地址費時\n怎麼運作：上傳編號、姓名、地址的表格，自動找最省時路線與票價，匯出 CSV 或 Excel\n討論在哪裡：作者在 Facebook 發表作品的影片貼文",
         "Intro": "最佳路徑交通費計算工具，台鐵精準票價 × 捷運 × 公車　智慧路線規劃引擎。通勤成本，交給演算法算到最精準，整合 Google Maps 即時路網、台鐵／捷運／公車三大運具最新票價， 以通勤時間最短為核心指標，一鍵批次規劃數百筆地址的最佳通勤路徑與費用。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "最佳路徑交通費計算工具",
         "標籤": [
           {
@@ -24315,10 +24339,10 @@
       "id": "recwigJuoaWU1hth4",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://share.utiltech.tw/cadastral_launch\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：查詢地籍、地號與使用分區的手機 App\n 給誰、解決什麼：需要查地籍界線、土地使用分區與周邊設施的人\n 怎麼運作：用門牌或地號定位，套疊地籍圖與圖層，也能用街景 AR 看界線\n 討論在哪裡：不明",
+        "AI insight sources": "https://share.utiltech.tw/cadastral_launch\nhttps://data.civictech.tw/v0/tech/projects.json",
+        "AI insight": "做什麼：查詢地籍、地號與使用分區的手機 App\n給誰、解決什麼：需要查地籍界線、土地使用分區與周邊設施的人\n怎麼運作：用門牌或地號定位，套疊地籍圖與圖層，也能用街景 AR 看界線\n討論在哪裡：不明",
         "Intro": "整合地政查詢、圖資分析、專業繪製與專案管理功能，一套工具即可完成查詢、判讀、測量、繪圖與分享。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "地籍查詢 APP",
         "標籤": [
           {
@@ -24382,10 +24406,10 @@
       "id": "recwPlLS1Gs5Op0UL",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://lawbot.tw/\n https://lawbot.tw/blog/OUHYNr8WnDzkXB03LERy\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：用 AI 查判決、整理爭點、草擬書狀的法律助理\n 給誰、解決什麼：法律系學生、法務與律師；找判決與寫書狀費時\n 怎麼運作：用白話提問，AI 搜尋法規判決並附引用；有免費版與付費方案\n 討論在哪裡：不明",
+        "AI insight sources": "https://lawbot.tw/\nhttps://lawbot.tw/blog/OUHYNr8WnDzkXB03LERy\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://www.facebook.com/profile.php?id=61570407727700",
+        "AI insight": "做什麼：用 AI 查判決、整理爭點、草擬書狀的法律助理\n給誰、解決什麼：法律系學生、法務與律師；找判決與寫書狀費時\n怎麼運作：用白話提問，AI 搜尋法規判決並附引用；有免費版與付費方案\n討論在哪裡：Facebook 粉專「Lawbot AI 法律人的智能助理」",
         "Intro": "一站式 AI 法律助理：搜尋、分析到撰寫書狀，告別繁雜關鍵字，直接以自然語言提問，讓 AI 自動摘要、分析，草擬書狀，一次到位。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "法律書狀撰寫輔助工具",
         "標籤": [
           {
@@ -24520,10 +24544,10 @@
       "id": "recxAOkpBirrH9HGt",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://patent9.manus.space/\n https://data.civictech.tw/v0/tech/projects.json",
-        "AI insight": "做什麼：整理專利法條文、判決與 AI 問答的網站\n 給誰、解決什麼：想查專利法條文與相關判決的人\n 怎麼運作：依章節瀏覽 168 條條文，搜尋判決，或向 AI 提問並看引用條號\n 討論在哪裡：不明",
+        "AI insight sources": "https://patent9.manus.space/\nhttps://data.civictech.tw/v0/tech/projects.json",
+        "AI insight": "做什麼：整理專利法條文、判決與 AI 問答的網站\n給誰、解決什麼：想查專利法條文與相關判決的人\n怎麼運作：依章節瀏覽 168 條條文，搜尋判決，或向 AI 提問並看引用條號\n討論在哪裡：不明",
         "Intro": "收錄專利法 168 條官方條文，並提供 DJS 文本整理、逐筆核實狀態與裁判家二代候選查找；各條的來源、修復與法律覆核範圍以條文頁標示為準。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "專利法知識平台AI",
         "標籤": [
           {
@@ -24582,16 +24606,16 @@
       "id": "recxJwIMYjYuE6VE2",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://paulchen01.github.io/goodasocialworker/\n https://www.facebook.com/swbao/posts/pfbid031oQtuvLsHBBUdk9qtunad8qLWnABR4R6kymUB9qc5EaoVtGRxYiYieGjWqSRx7Lnl",
+        "AI insight sources": "https://paulchen01.github.io/goodasocialworker/\nhttps://www.facebook.com/swbao/posts/pfbid031oQtuvLsHBBUdk9qtunad8qLWnABR4R6kymUB9qc5EaoVtGRxYiYieGjWqSRx7Lnl",
         "影響力類別": [
           {
             "id": "recWJ1usIU4lvdOlk",
             "name": "8-SDGS-良好就業和經濟成長"
           }
         ],
-        "AI insight": "做什麼：準備社工師國考的免費網頁練習工具\n 給誰、解決什麼：準備社工師國考的人，用零碎時間刷考古題、補弱點\n 怎麼運作：手機瀏覽器開啟後加到主畫面，練歷屆考題、模擬考，錯題自動留下\n 討論在哪裡：不明",
+        "AI insight": "做什麼：準備社工師國考的免費網頁練習工具\n給誰、解決什麼：準備社工師國考的人，用零碎時間刷考古題、補弱點\n怎麼運作：手機瀏覽器開啟後加到主畫面，練歷屆考題、模擬考，錯題自動留下\n討論在哪裡：作者發表在 Facebook 粉專「飽螺的社工甘苦便條紙」的貼文",
         "Intro": "《考上社工師》目的是給正在準備社工師國考的人使用。這是一個網頁式 App，不用下載，用手機自己的瀏覽器打開後，可以加入主畫面，這部分在點進去網頁的下方有教學，我在本片文章留言處也有教學。之後就像 App 一樣每天練習。它可以做幾件事：✅ 快速練習 ✅ 歷屆題庫 ✅ 模擬考 ✅ 錯題與弱點整理。",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "考上社工師",
         "標籤": [
           {
@@ -24667,7 +24691,7 @@
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
         "AI insight sources": "https://archi-prompt.com/",
-        "AI insight": "做什麼：分享建築、景觀、室內設計 AI 生圖提示詞的網站\n 給誰、解決什麼：用 AI 生圖做設計的建築人，互相學習提示詞的寫法\n 怎麼運作：瀏覽、複製提示詞，上傳成果圖投稿；登入後可用線上繪圖工具\n 討論在哪裡：網站上的「提示詞討論區」與各提示詞的留言",
+        "AI insight": "做什麼：分享建築、景觀、室內設計 AI 生圖提示詞的網站\n給誰、解決什麼：用 AI 生圖做設計的建築人，互相學習提示詞的寫法\n怎麼運作：瀏覽、複製提示詞，上傳成果圖投稿；登入後可用線上繪圖工具\n討論在哪裡：網站上的「提示詞討論區」與各提示詞的留言",
         "Intro": "探索、複製、分享 —— 建築外觀・景觀設計・室內設計的文生圖與修圖提示詞。",
         "AI insight generated": "2026-12-01",
         "project name": "建築人的 AI 提示詞社群",
@@ -24689,9 +24713,9 @@
       "id": "recy2oNFD9FX5RlN6",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://sel.keedle.org/\n https://keedle.org/",
-        "AI insight": "做什麼：籽樂教育的兒童社會情緒學習（SEL）服務\n 給誰、解決什麼：家長與老師；理解孩子情緒行為背後的原因，陪孩子適性成長\n 怎麼運作：用數位檢測了解孩子情緒與能力，搭配日常教案、學習單與情緒日記\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight sources": "https://sel.keedle.org/\nhttps://keedle.org/\nhttps://www.facebook.com/keedle.edu",
+        "AI insight": "做什麼：籽樂教育的兒童社會情緒學習（SEL）服務\n給誰、解決什麼：家長與老師；理解孩子情緒行為背後的原因，陪孩子適性成長\n怎麼運作：用數位檢測了解孩子情緒與能力，搭配日常教案、學習單與情緒日記\n討論在哪裡：籽樂教育的 Facebook 粉絲專頁",
+        "AI insight generated": "2026-12-07",
         "project name": "籽樂教育SEL服務",
         "標籤": [
           {
@@ -25113,10 +25137,10 @@
       "id": "reczCKNCPqWft8fzU",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://mag.nfa.gov.tw/article.php?id=4168\n https://www.facebook.com/story.php?story_fbid=pfbid0RuQuhUs6Mz7RVN8UjKQjuw2kdLhYWyvRCTDn9t6oBfy7JYepXXBbZiyzn7yxa5Wql&id=100000026299571&post_id=100000026299571_pfbid0RuQuhUs6Mz7RVN8UjKQjuw2kdLhYWyvRCTDn9t6oBfy7JYepXXBbZiyzn7yxa5Wql&mibextid=NOb6eG",
-        "AI insight": "做什麼：用約 500 元修好 QCPR 安妮斷腿的方法\n 給誰、解決什麼：救護訓練單位；安妮的海綿下肢容易爛，原廠維修昂貴\n 怎麼運作：用 PVC 管、隔熱橡膠棉、束帶重做下肢，做法刊在《消防月刊》\n 討論在哪裡：不明",
+        "AI insight sources": "https://mag.nfa.gov.tw/article.php?id=4168\nhttps://www.facebook.com/story.php?story_fbid=pfbid0RuQuhUs6Mz7RVN8UjKQjuw2kdLhYWyvRCTDn9t6oBfy7JYepXXBbZiyzn7yxa5Wql&id=100000026299571&post_id=100000026299571_pfbid0RuQuhUs6Mz7RVN8UjKQjuw2kdLhYWyvRCTDn9t6oBfy7JYepXXBbZiyzn7yxa5Wql&mibextid=NOb6eG",
+        "AI insight": "做什麼：用約 500 元修好 QCPR 安妮斷腿的方法\n給誰、解決什麼：救護訓練單位；安妮的海綿下肢容易爛，原廠維修昂貴\n怎麼運作：用 PVC 管、隔熱橡膠棉、束帶重做下肢，做法刊在《消防月刊》\n討論在哪裡：作者在 Facebook 發表作品的貼文",
         "Intro": "全身式 QCPR 安妮一套超過 10 萬元，偏偏海綿下肢最容易老化爛掉，送修報價不菲；我們團隊研發出低成本永續修繕法，並刊登在《消防月刊》供大家免費參考：🔸 材料簡單：2 吋 PVC 管 ＋ 隔熱橡膠棉 ＋ 高強度束帶（總花費約 400～500 元）🔸 功能升級：結構耐操不易壞，還可以直接打止血帶做創傷訓練！",
-        "AI insight generated": "2026-12-01",
+        "AI insight generated": "2026-12-07",
         "project name": "救護教具省錢術｜讓「斷腿」QCPR 安妮重生",
         "標籤": [
           {
@@ -25132,15 +25156,15 @@
       "id": "reczDKMXXsKIwPCFd",
       "createdTime": "2026-05-02T21:00:35.000Z",
       "fields": {
-        "AI insight sources": "https://equallove.tw/\n https://data.civictech.tw/v0/tech/projects.json",
+        "AI insight sources": "https://equallove.tw/\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://www.facebook.com/equallovetw",
         "影響力類別": [
           {
             "id": "rec6YJn6rQ3Ktk9as",
             "name": "5-SDGS-性別平權"
           }
         ],
-        "AI insight": "做什麼：推動多元性別平權的協會，發布彩虹選民投票指南\n 給誰、解決什麼：關心性別平權的選民；想知道哪些候選人支持性別友善\n 怎麼運作：在 PrideWatch 頁面查看表態支持性別友善的候選人\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：推動多元性別平權的協會，發布彩虹選民投票指南\n給誰、解決什麼：關心性別平權的選民；想知道哪些候選人支持性別友善\n怎麼運作：在 PrideWatch 頁面查看表態支持性別友善的候選人\n討論在哪裡：彩虹平權大平台的 Facebook 粉專",
+        "AI insight generated": "2026-12-07",
         "project name": "彩虹平權大平台",
         "標籤": [
           {
@@ -25222,8 +25246,8 @@
             "name": "20-開放資料與開源社群基礎建設"
           }
         ],
-        "AI insight": "做什麼：整理各縣市議會議員、議案、會議資料的平台\n 給誰、解決什麼：想監督地方議會的人；各縣市議會資料分散、用語不一\n 怎麼運作：用關鍵字查議員發言與議案，也提供說明檔讓 AI 存取資料\n 討論在哪裡：不明",
-        "AI insight generated": "2026-12-01",
+        "AI insight": "做什麼：整理各縣市議會議員、議案、會議資料的平台\n給誰、解決什麼：想監督地方議會的人；各縣市議會資料分散、用語不一\n怎麼運作：用關鍵字查議員發言與議案，也提供說明檔讓 AI 存取資料\n討論在哪裡：不明",
+        "AI insight generated": "2026-12-07",
         "project name": "CCAPI 議會資訊平台",
         "標籤": [
           {
@@ -25323,13 +25347,16 @@
       "id": "rec2kIjDr3z8ZAARn",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://data.civictech.tw/v0/tech/projects.json\nhttps://www.facebook.com/share/p/1JNEUhNFoG/",
         "影響力類別": [
           {
             "id": "recWJ1usIU4lvdOlk",
             "name": "8-SDGS-良好就業和經濟成長"
           }
         ],
+        "AI insight": "做什麼：補貼拒絕低價稿約的藝評寫作者的罷工基金\n給誰、解決什麼：藝評寫作者；部分稿約每字不到 2 元，稿酬過低\n怎麼運作：拒絕每字不到 2 元的稿約，寄上稿約與拒絕證明，計畫以每字 2 元補給你\n討論在哪裡：作者在 Facebook 發表計畫的貼文",
         "Intro": "藝評稿約如果每字不到 2 元，請向邀稿方說明稿酬過低，然後拒絕。把稿約和拒絕證明寄給本計畫，我們以每字 2 元補給你。這是一筆罷工基金，支持敢說不的寫作者。",
+        "AI insight generated": "2026-12-01",
         "project name": "文字勞動者（藝評）支持計畫",
         "標籤": [
           {
@@ -25349,13 +25376,16 @@
       "id": "rec3li57sPE5g5IK7",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://lihi.marketing/lihiGrading\nhttps://www.facebook.com/share/r/1EWsgh2ux2/",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
+        "AI insight": "做什麼：用手機或電腦鏡頭掃答案卡改考卷的網頁\n給誰、解決什麼：老師；學校讀卡機不夠要排隊，還得手動登分、核對\n怎麼運作：建名單與試卷、印出答案卡，學生作答後用鏡頭掃描就有分數\n討論在哪裡：共同開發者在 Facebook 發表作品的貼文",
         "Intro": "秒批把名單、試卷、答案卡與掃描放在同一個流程裡。",
+        "AI insight generated": "2026-12-01",
         "project name": "秒批 _ 鏡頭掃過，分數與作答結果一次完成",
         "標籤": [
           {
@@ -25375,12 +25405,16 @@
       "id": "rec3wuqxqjEvrSi9w",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://g0v.hackmd.io/@Dong/CommuTag\nhttps://raw.githubusercontent.com/cooldongdong/CommuTag/master/README.md",
+        "slack channel": "gis_commutag_群眾標註地圖工具",
         "影響力類別": [
           {
             "id": "rec56rkC5crJWGGdh",
             "name": "20-開放資料與開源社群基礎建設"
           }
         ],
+        "AI insight": "做什麼：重新改版開源群眾影像標註工具的計畫\n給誰、解決什麼：公民科學社群；為生態調查、汙染回報等影像議題收集分析資料\n怎麼運作：上傳照片後由社群標註、投票驗證，資料集可打包下載訓練 AI\n討論在哪裡：g0v Slack #gis_commutag_群眾標註地圖工具",
+        "AI insight generated": "2026-12-07",
         "project name": "CommuTag 2.0 開源群眾標記專案復活計劃",
         "github": "https://github.com/cooldongdong/CommuTag",
         "標籤": [
@@ -25409,7 +25443,10 @@
       "id": "rec4eiilvrGg6RxfQ",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://dcash.ddio.io/?\nhttps://www.facebook.com/share/154unf7xR9t/",
+        "AI insight": "做什麼：手機隨手記現金支出，再寫進 GnuCash 帳本\n給誰、解決什麼：GnuCash 只在電腦上，現金付完就忘，月底帳對不起來\n怎麼運作：手機記帳先存在自己的雲端帳號，開 GnuCash 時再寫入帳本\n討論在哪裡：作者在 Facebook 發表作品的貼文",
         "Intro": "GnuCash 的手機隨手記，在外面花的現金，當下用手機記下來；回到電腦打開 GnuCash，它已經在帳本裡了。",
+        "AI insight generated": "2026-12-01",
         "project name": "GnuCash 的手機隨手記",
         "Website URL": "https://dcash.ddio.io/?",
         "補充內容筆記區": "https://www.facebook.com/share/154unf7xR9t/"
@@ -25419,13 +25456,16 @@
       "id": "rec4K1jss8poQV4ME",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://crcolab.art/pub/net-resil-report-2026/\nhttps://www.facebook.com/permalink.php?story_fbid=pfbid02wAsL5mRdLY7iEbsfuc92vHRmXnvjKqQqHZNx6mgBVZstuqoH9Qf2Etr8yVLYg6Pgl&id=61587673071547\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recDx2rCzsNcaRbyQ",
             "name": "9-SDGS-工業化、創新及基礎建設"
           }
         ],
+        "AI insight": "做什麼：台灣斷網時數位服務能否運作的情境與備援劇本\n給誰、解決什麼：服務放在台灣，名稱解析、憑證等仍仰賴國外，海纜斷了就可能掛\n怎麼運作：分三級斷網情境，點選故障樹地圖看共同依賴，再照備援做法自行演練\n討論在哪裡：CRC 賽伯格韌性實驗室的 Facebook 粉專",
         "Intro": "《強化台灣數位服務的網路韌性》的情境和方案劇本，正式對外公開：▍分三級斷網情境：對外頻寬減半、國際全斷、島內南北分斷 ▍拆出 26 項服務背後的共同依賴，做成可點選的故障樹地圖 ▍逐項整理備援做法，並提供團隊自己做斷網演練的方式。",
+        "AI insight generated": "2026-12-01",
         "project name": "強化台灣數位服務的網路韌性 How does your digital service’s internet resilience stand in Taiwan?",
         "標籤": [
           {
@@ -25445,13 +25485,16 @@
       "id": "rec4tvO6Bk286oDjP",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://karamome.com/\nhttps://www.facebook.com/share/1CPtE9mFj8/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
+        "AI insight": "做什麼：跟著台語歌詞唱歌、學台語的網站\n給誰、解決什麼：想用唱歌練台語的人，看得到正字歌詞與羅馬字\n怎麼運作：搜尋歌名或歌手，歌詞可切換漢字、台羅、白話字，點句子就跳到那句\n討論在哪裡：作者在 Facebook 發表作品的貼文",
         "Intro": "karamome 是台語歌曲跟唱網站，名稱結合 Kamome（海鷗）與 Karaoke。本站收錄 12,574 首台語歌曲，歌詞參照教育部《臺灣台語常用詞辭典》的用字（下稱正字）書寫，並附上台羅與白話字兩種羅馬字，三種文字可以自由切換。每首歌都有逐句時間軸，播放時會自動標示目前唱到的歌詞，點選任一句也能直接跳到那個位置",
+        "AI insight generated": "2026-12-01",
         "project name": "karamome 唱歌學台語",
         "標籤": [
           {
@@ -25471,13 +25514,16 @@
       "id": "rec4w2gO2HPMtw6KN",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://taigireadassist.naer.site/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
+        "AI insight": "做什麼：貼上台語文章，邊讀邊看臺羅、查解釋、聽發音\n給誰、解決什麼：讀台語文章時不知道怎麼唸、意思是什麼\n怎麼運作：貼文章按開始閱讀，自動標臺羅與詞性，點詞看教育部辭典釋義、聽發音\n討論在哪裡：不明",
         "Intro": "貼上台語文章，一邊讀一邊看臺羅讀音、查解釋、聽發音。貼上台語文章，按「開始閱讀」，系統會自動標出臺羅讀音與詞性（可用上面的開關顯示或隱藏），並視情況附上教育部辭⁠典解釋。",
+        "AI insight generated": "2026-12-07",
         "project name": "台語文閱讀輔助系統",
         "標籤": [
           {
@@ -25493,6 +25539,7 @@
       "id": "rec4ymUjI3SKlHGg5",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://taiwan-address.data.openfun.app/\nhttps://www.facebook.com/share/p/1EWRNjhtTY/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "rec56rkC5crJWGGdh",
@@ -25503,7 +25550,9 @@
             "name": "9-SDGS-工業化、創新及基礎建設"
           }
         ],
+        "AI insight": "做什麼：把台灣門牌地址轉成經緯度的查詢工具\n給誰、解決什麼：需要地址座標的人，資料來自 18 縣市公開的門牌資料\n怎麼運作：輸入地址查座標、給座標找最近門牌，或貼上地址清單批次比對\n討論在哪裡：歐噴 OpenFun 的 Facebook 粉專",
         "Intro": "提供四種功能：門牌查經緯度、經緯度查門牌、批次比對、程式介接；將台灣門牌地址轉換為 WGS84 經緯度，資料來自 18 個有公開門牌 open data 的縣市政府現行門牌位置資料（約 1,000 萬筆門牌點），每筆結果附原始資料來源與行政區代碼，可單筆或一次最多 200 筆批次查詢。宜蘭縣、南投縣、嘉義市、連江縣無公開資料，查詢會回 county_not_available。不提供座標反查與鄰近門號。",
+        "AI insight generated": "2026-12-01",
         "project name": "台灣門牌經緯度查詢 / 台灣門牌地址轉經緯度 API（taiwan-address）",
         "標籤": [
           {
@@ -25527,13 +25576,16 @@
       "id": "rec57vWAV4mM3KPvP",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://smc.peering.tw/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recDx2rCzsNcaRbyQ",
             "name": "9-SDGS-工業化、創新及基礎建設"
           }
         ],
+        "AI insight": "做什麼：顯示台灣海底電纜狀態的動態地圖\n給誰、解決什麼：想知道台灣對外海纜哪條斷線、何時修復\n怎麼運作：地圖用顏色標示海纜正常或中斷，並列出事件時間軸與預計修復日\n討論在哪裡：不明",
         "Intro": "本網站為海纜動態地圖，致力於提供台灣海纜最即時的狀態資訊。網站所呈現之資料是以公開情資搜集，與多個第三方監測系統所收集之資料（包含但不僅限於路由資訊、封包延遲、掉包率）經推算與分析，產出最終可能發生障礙的海底通訊電纜。故此，網站可能無法反映最新與最正確的狀態，所提供與顯示資訊僅供參考，需以各海纜官方為主。",
+        "AI insight generated": "2026-12-07",
         "project name": "台灣海纜動態地圖",
         "標籤": [
           {
@@ -25552,13 +25604,16 @@
       "id": "rec59fjJcZem8rAwO",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://blindvote.app/about\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recly22S88GEA06AM",
             "name": "18-行政制度變革與民主治理"
           }
         ],
+        "AI insight": "做什麼：遮住候選人身分、只看政見內容來選的小遊戲\n給誰、解決什麼：2026 縣市長選舉，蓋掉名字後只憑政見內容比較候選人\n怎麼運作：每輪一個議題，選完才翻牌；另列 2022 當選者政見與官方紀錄\n討論在哪裡：作者的 Threads 帳號，新城市與資料更新會發在那裡",
         "Intro": "留白投票所是 2026 台灣縣市長選舉的政見盲測小遊戲：把候選人的政見遮住姓名、黨派與長相，打亂順序讓你只看內容選，全部選完才翻牌。把名字蓋起來，你還會選同一個人嗎？每一輪一個議題，政見逐字取自候選人本人的公開來源，每段都附出處。各縣市資料各自更新，最新至 2026-11-27。另一條線是政見兌現所：2022 當選的縣市長，選舉公報政見逐條列出，底下只放官方紀錄，不判定兌現或跳票。老師、社團或讀書會想帶大家一起玩，可以看課堂與社團怎麼用：15 到 20 分鐘的活動流程、討論題與投影用 QR code。",
+        "AI insight generated": "2026-12-01",
         "project name": "留白投票所 / 政見兌現所",
         "標籤": [
           {
@@ -25577,13 +25632,16 @@
       "id": "rec5Cz0BdrNT0kdtj",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://hao0321.gumroad.com/l/Kindwide\nhttps://www.facebook.com/lo.jain.hao/posts/pfbid02z9K4QFRxv1dWSaCc9EE2VTRXemV3dGsEEH4Uw88mRqmfTq7xfEvwfgLKixcWcwXxl?locale=zh_TW\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recWJ1usIU4lvdOlk",
             "name": "8-SDGS-良好就業和經濟成長"
           }
         ],
+        "AI insight": "做什麼：免費的商家營運管理系統\n給誰、解決什麼：個人創業者與小店家；不再因昂貴的系統費用提高創業門檻\n怎麼運作：在 Gumroad 免費取得，整合收銀、庫存、客戶、訂單與營運數據管理\n討論在哪裡：作者在 Facebook 發表作品的貼文",
         "Intro": "Kindwide 是一套為各種規模的商家與經營者打造的商業營運管理系統。我們希望不論是個人創業、小型店家、餐飲業、零售業，還是中小企業，都能使用免費且容易上手的數位營運工具，不再因為昂貴的系統費用而提高創業門檻。",
+        "AI insight generated": "2026-12-01",
         "project name": "Kindwide 開闊 _ 營運工具",
         "標籤": [
           {
@@ -25599,13 +25657,16 @@
       "id": "rec5g41rl4sQusKs1",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://aic368.com/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recly22S88GEA06AM",
             "name": "18-行政制度變革與民主治理"
           }
         ],
+        "AI insight": "做什麼：查詢選區候選人登記資料與政見的網站\n給誰、解決什麼：選民；查到自己選區每位候選人的官方登記資料與政見\n怎麼運作：用定位或選縣市、區、里找到選區，看候選人名單與選舉公報政見\n討論在哪裡：不明",
         "Intro": "Formosa Bulletin — 認識你的候選人，掌握每一份政見，查詢你的選區，查看每位候選人的政府官方登記資料與政見；資訊中立、公開、透明。",
+        "AI insight generated": "2026-12-07",
         "project name": "Formosa Bulletin 認識你的候選人，掌握每一份政見",
         "標籤": [
           {
@@ -25620,7 +25681,10 @@
       "id": "rec5JJDPTEBOOAWlx",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://ownvoice.chroniclecore.com\nhttps://raw.githubusercontent.com/Zaious/ownvoice-meet/main/README.md\nhttps://www.facebook.com/groups/1224997379198346/permalink/1454662506231831/?ref=s\nhttps://data.civictech.tw/v0/tech/projects.json",
+        "AI insight": "做什麼：開會用的即時字幕與英文回覆提詞桌面程式\n給誰、解決什麼：英文看得懂、開會時卻一下子想不出怎麼說的人\n怎麼運作：對方的話即時出中文字幕；用中文打想說的話，變成英文短句自己唸\n討論在哪裡：GitHub；作者發表在臉書社團「Claude Taiwan」的貼文",
         "Intro": "給英文看得懂、開會時卻一下子想不出怎麼說的人。對方說的英文即時變成字幕和中文；你用中文打想說的話，它變成好唸的英文短句，由你自己說出口。免費、開源。",
+        "AI insight generated": "2026-12-01",
         "project name": "OwnVoice Meet",
         "github": "https://github.com/Zaious/ownvoice-meet",
         "標籤": [
@@ -25651,12 +25715,14 @@
       "id": "rec5q9loCFYrxDU5j",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://donggang.ai/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recOjCFAJLMF0vXek",
             "name": "3-SDGS-健全生活品質"
           }
         ],
+        "AI insight": "做什麼：把屏東東港生活資訊整理在一頁的網站\n給誰、解決什麼：東港居民；一頁查停水、垃圾車、公所公告與東琉線船班\n怎麼運作：選里看停水公告、查垃圾車時段；拍照通報道路坑洞與綠鬣蜥\n討論在哪裡：不明",
         "Intro": "東港好鎮，東港生活大小事，一頁找齊。包含停水通知 (選你住的里，看台水停水、降壓公告。)、垃圾車 (幾點到、今天有沒有來、定點時段。)、東港日曆 (繳稅、申請截止、在地活動，一鍵加進行事曆。)、公告訊息 (東港鎮公所最新公告，整理成一份清單。)、道路品質通報 (坑洞、號誌壞了、路面積水，拍照通報、看處理進度。)、東琉線船班 (今天開不開？航行燈號)、綠鬣蜥通報 (看足跡地圖、拍照通報)。",
         "鄉鎮市區": [
           {
@@ -25664,6 +25730,7 @@
             "name": "屏東縣東港鎮"
           }
         ],
+        "AI insight generated": "2026-12-07",
         "縣市": [
           {
             "id": "recniIBPrPi4VS1wn",
@@ -25700,13 +25767,16 @@
       "id": "rec6jNhVrkpdjuHCv",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://yb75.serveirc.com/quiet-radar/plaza?user=%F0%9F%93%A1%E5%85%AD%E5%BC%B5%E7%8A%81%E7%94%9F%E6%B4%BB%E9%9B%B7%E9%81%94&category=&search=&f\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recOjCFAJLMF0vXek",
             "name": "3-SDGS-健全生活品質"
           }
         ],
+        "AI insight": "做什麼：推送六張犁附近生活消息的通知服務\n給誰、解決什麼：只接收想知道的六張犁在地消息，有消息才通知\n怎麼運作：挑 YouBike、施工交通、停水停電等主題訂閱，用 LINE 接收通知\n討論在哪裡：不明",
         "Intro": "六張犁生活雷達，免費接收六張犁附近的重要生活消息，新店開幕、YouBike 異動、施工交通、停水停電等，只接收你想知道的，有消息才通知。",
+        "AI insight generated": "2026-12-07",
         "project name": "六張犁生活雷達",
         "標籤": [
           {
@@ -25721,13 +25791,16 @@
       "id": "rec6pLvj1zZLNo4JY",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://politicsdesign.tw/gallery\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://www.facebook.com/PoliticsDesign.tw/",
         "影響力類別": [
           {
             "id": "recly22S88GEA06AM",
             "name": "18-行政制度變革與民主治理"
           }
         ],
+        "AI insight": "做什麼：版塊設計建立、蒐集台灣競選設計與民眾政策的平台\n給誰、解決什麼：公眾；整理民眾的問題與期待，讓候選人與執政者看見\n怎麼運作：依地區、年份、職稱瀏覽競選設計並投票；也能提出問題、分享政策\n討論在哪裡：政治設計 Politics Design 的 Facebook 粉專",
         "Intro": "「政治設計」由版塊設計 Block Studio 於2019年建立。最初，我們希望蒐集台灣選舉中，視覺脈絡清晰、資訊表達完整的競選設計，提供公眾欣賞與檢視。我們期待設計不只是包裝，而是幫助參選人釐清思維，將複雜的理念轉化為清楚、真誠且能觸動人心的訊息。「政治設計」從競選視覺的展示平台，進一步成為貼近民眾的政策分享與推薦平台。每個人都可以提出生活中遇到的問題、分享值得支持的政策，或說出對城市與未來的期待。我們希望讓民眾的聲音被整理、被看見，也讓候選人與執政者知道：大家真正關心的是什麼。從看見好的設計，到一起提出好的改變，這就是「政治設計」一直想做的事。",
+        "AI insight generated": "2026-12-07",
         "project name": "政治設計",
         "標籤": [
           {
@@ -25742,12 +25815,15 @@
       "id": "rec79XT6Had3JPVUj",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://u101001702.github.io/medical-station-game/game/\nhttps://www.facebook.com/share/1A8FshmmKh/",
         "影響力類別": [
           {
             "id": "recOjCFAJLMF0vXek",
             "name": "3-SDGS-健全生活品質"
           }
         ],
+        "AI insight": "做什麼：規劃急救站場地配置的模擬網頁遊戲\n給誰、解決什麼：急救站搬重症患者很耗人力，動線一交錯，檢傷、處置、後送就會卡住\n怎麼運作：在平面圖上擺功能區、配設備與人力，抽事件卡，看患者預計動線\n討論在哪裡：作者在 Facebook 發表作品的貼文",
+        "AI insight generated": "2026-12-07",
         "project name": "急救站佈局挑戰",
         "標籤": [
           {
@@ -25779,6 +25855,7 @@
       "id": "rec7lmAqGyziH9HFL",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://iriver.tw/\nhttps://www.facebook.com/share/p/19ptGTx3We/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "rec1wxbekqwY7Sfgw",
@@ -25793,8 +25870,10 @@
             "name": "15-SDGS-陸域生態"
           }
         ],
+        "AI insight": "做什麼：公民記錄台灣溪流現況的地圖平台\n給誰、解決什麼：關心溪流的公民；溪流受水泥工程與開發影響，生態劣化\n怎麼運作：走訪溪流時用照片與文字記錄工程、阻隔與污染，標在地圖上\n討論在哪裡：河溪守護夥伴的社群聚會與議題聚會",
         "Intro": "「台灣河溪守護網」集結台灣各地關心溪流環境的公民，一同組成「河溪守護網絡」，推動 🔎環境記錄，邀請公民在走訪關心的溪流時，以影像搭配文字記錄溪流環境現況，包括工程治理前後的棲地樣貌、溪流受構造物阻隔的情形，以及水質混濁與污染事件等等。📢揪眾參與，是在地圖上標註各個河溪守護夥伴的所在位置，顯示他們關懷的溪流及關注議題，並向河川管理單位傳達：「如有關於該溪流的治理與管理討論及公民參與，請來找我！」🫶社群連結，是組成河溪守護夥伴的共學社群，藉由社群聚會及議題聚會，彼此分享觀看溪流的觀點及經驗、共同學習河溪相關新知，與其他夥伴們在溪流守護道路上一同成長。",
         "禮品與回饋品_相關內容描述": "https://www.facebook.com/TaiwanRiversNetwork/posts/pfbid0vaULtGLgtfRaevuotBeJucbD9YtS5cvj72KJAo7vjZGfQPXvUQseM3Gi5pdPsTbal",
+        "AI insight generated": "2026-12-07",
         "project name": "台灣河溪守護網",
         "製作過哪些禮品與回饋品": [
           {
@@ -25824,13 +25903,16 @@
       "id": "rec7UcERWiep1jXJP",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://docusky.org.tw/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
+        "AI insight": "做什麼：臺大數位人文研究中心規劃的人文研究平台\n給誰、解決什麼：人文學者；建置個人雲端資料庫，整理、使用與分析研究材料\n怎麼運作：把個人文本做格式轉換、標記建庫、探勘分析，並做視覺化與地圖整合\n討論在哪裡：不明",
         "Intro": "DocuSky 數位人文學術研究平台是一個符合人文學者研究需要，進行個人化材料整理、使用與分析的網路平台。",
+        "AI insight generated": "2026-12-07",
         "project name": "DocuSky 數位人文學術研究平台",
         "標籤": [
           {
@@ -25877,13 +25959,16 @@
       "id": "rec86dYEe1759t75U",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://schoolmap.tw/",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
+        "AI insight": "做什麼：雲林縣國小少子化脆弱度的決策地圖\n給誰、解決什麼：雲林縣府與學校；面對少子化，一起討論學校的下一步\n怎麼運作：在地圖選一所學校，看脆弱度分級、學生數趨勢、轉型路徑與校長經驗\n討論在哪裡：不明",
         "Intro": "從風險辨識，到學校續航，以公開資料、校長經驗與地方創生脈絡，協助縣府與學校共同展開下一步。",
+        "AI insight generated": "2026-12-07",
         "縣市": [
           {
             "id": "recfIbOKKQHDHMNvu",
@@ -25908,13 +25993,16 @@
       "id": "rec87svUwsErO1vZN",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://doriver.com.tw/riverwatch/\nhttps://www.facebook.com/permalink.php?story_fbid=pfbid02PV5sAPW7Hn43vs9ioTxzz33RcJVdKKAU3CvQ4azq8ziPdrVAsCR422dnTcLFKZHRl&id=100064190973605",
         "影響力類別": [
           {
             "id": "recA06noUkZx5JfI9",
             "name": "15-SDGS-陸域生態"
           }
         ],
+        "AI insight": "做什麼：民眾拍照回報河川異常的平台\n給誰、解決什麼：死魚、水變色、斷流常只有路人看得到，單次目擊容易被當成偶發\n怎麼運作：手機拍照、標位置、選類型送出；檢核後公開在地圖，每年整理成報告\n討論在哪裡：主辦單位「川流之島流域學校」的 Facebook 粉專",
         "Intro": "河川不對勁，拍一張就好，死魚、水變色、怪味、斷流、排水口冒出不明液體，常常只有路過的人看得到。用手機拍照、標位置，一分鐘留下紀錄；看到一切正常，也請回報。📷 怎麼回報：1. 拍照：一張看得出是哪段河，一張近照 2. 標位置：用目前位置，把大頭針拖到異常的地方 3. 選類型、送出：拿到回報編號。巡查一切正常也請回報，那是河川的健康紀錄。🔍 回報之後：團隊檢核後，紀錄公開在事件地圖，位置只到約 100 公尺、不顯示回報人；每年整理成「河川異常年度報告」，提供主管機關參考。⚠️ 正在發生的污染，請先撥 0800-066-666（環保報案專線，全國免付費）。川流之島流域學校不處理個案、也不代為報案。🦺 安全第一：不下水、不碰不明物、不進私人土地、不與人起衝突。",
+        "AI insight generated": "2026-12-07",
         "project name": "河川異常回報",
         "標籤": [
           {
@@ -25942,13 +26030,16 @@
       "id": "rec8aDoN1ADTx6D5K",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://raw.githubusercontent.com/begin0808/Course_Scheduling_System/main/README.md\nhttps://begin0808.github.io/Course_Scheduling_System/\nhttps://www.facebook.com/begin.li.1/posts/pfbid0sNvcNQKoGU1JH5PoGS4uSExSBSozz9gpaSz2pDJ5MyAg1qdjCteoAAiMVENpw7Kol",
         "影響力類別": [
           {
             "id": "rec2Tb3wIdxoRKePG",
             "name": "4-SDGS-優質教育"
           }
         ],
+        "AI insight": "做什麼：中小學單校自架的免費開源排課與調代課系統\n給誰、解決什麼：教學組長；用 Excel 手工排課、用紙本或 LINE 處理調代課容易出錯\n怎麼運作：裝在學校自己的主機，匯入教師與班級資料後排課，處理請假與代課\n討論在哪裡：作者在 Facebook 發表作品的貼文",
         "Intro": "開源免費、單校自架的中小學排課與調代課系統(國小/國中/高中職)。Free, self-hosted course-scheduling & teacher-substitution system for Taiwan K–12 schools.",
+        "AI insight generated": "2026-12-07",
         "project name": "排課與調代課系統",
         "github": "https://github.com/begin0808/Course_Scheduling_System",
         "標籤": [
@@ -25965,13 +26056,16 @@
       "id": "rec8kn2AY3fOPjhl4",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://drive.google.com/drive/folders/1NVpcrYOmhX9jnLmO547h2FFO8cKsiNHR\nhttps://www.facebook.com/DENDoENergy/posts/pfbid02yE2B5EEkauFMtcHKxsNcgUL1ke8ZeX5Vtiu3LmNHrhLfyFnUVSHNioGgXw5ojSZjl?locale=zh_TW\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recSzTednNMwt2hpM",
             "name": "11-SDGS-永續城鄉"
           }
         ],
+        "AI insight": "做什麼：民間團體自行估算減碳效益的指引\n給誰、解決什麼：民間團體；自己估算行動帶來多少減碳效益\n怎麼運作：照目的、標的、邊界、活動清單、數據、係數、計算、揭露八步估算\n討論在哪裡：主辦單位工研院「懂能源」的 Facebook 粉專",
         "Intro": "民間團體減碳效益自主估算指引，分為 (1) 目的 (2) 標的 (3) 功能單位與邊界 (4) 活動清單 (5) 數據與佐證 (6) 係數 (7) 計算與比較 (8) 揭露",
+        "AI insight generated": "2026-12-07",
         "project name": "減碳循證工具包_民間團體減碳效益自主估算指引",
         "標籤": [
           {
@@ -25991,6 +26085,7 @@
       "id": "rec8ntZWXOAmFXoUj",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://www.bigswelldata.com.tw/heatmap/\nhttps://www.facebook.com/share/p/1Kgmy27vCK/",
         "影響力類別": [
           {
             "id": "recSzTednNMwt2hpM",
@@ -26001,7 +26096,9 @@
             "name": "13-SDGS-氣候變遷對策"
           }
         ],
+        "AI insight": "做什麼：民眾回報身邊冷熱體感的地圖\n給誰、解決什麼：氣象站量不到人在路口、公車站的體感，難找出最需要降溫的地方\n怎麼運作：標位置、從 −3 到 +3 選體感與場所類型；回報以網格顯示在地圖上\n討論在哪裡：主辦單位「大浪據文化」的 Facebook 粉專",
         "Intro": "一起回報身邊的冷熱點，你身邊哪裡最熱？哪裡最舒服？氣象站量得到氣溫，量不到你站在沒有遮蔭的路口、等不到公車的那幾分鐘。把你的體感標在地圖上，我們一起找出臺灣最需要降溫的地方。",
+        "AI insight generated": "2026-12-07",
         "project name": "臺灣熱地圖",
         "標籤": [
           {
@@ -26025,6 +26122,7 @@
       "id": "rec8tnEJcnB3jwoSO",
       "createdTime": "2026-05-02T21:00:43.000Z",
       "fields": {
+        "AI insight sources": "https://www.facebook.com/share/p/1Cgtakzogr/\nhttps://data.civictech.tw/v0/tech/projects.json",
         "影響力類別": [
           {
             "id": "recSzTednNMwt2hpM",
@@ -26039,7 +26137,9 @@
             "name": "15-SDGS-陸域生態"
           }
         ],
+        "AI insight": "做什麼：環境部 LINE 官方帳號的河川廢棄物通報\n給誰、解決什麼：經過河邊或河川步道，看到岸邊或水面堆積廢棄物的民眾\n怎麼運作：拍照後在環境部 LINE 官方帳號的便民服務點選，分享定位、上傳照片\n討論在哪裡：主辦單位「環境部」的 Facebook 粉專",
         "Intro": "【一網打盡廢棄物 指尖通報護河川👆💧】散步、騎腳踏車經過河邊或河川景觀步道，看見岸邊或水面上堆積不該出現的廢棄物，是不是覺得非常煞風景？別讓美麗的河川被髒亂淹沒！環境部 LINE OA 一鍵通報超便利：先拍照記錄河川狀況，打開環境部LINE OA 的便民服務，點選「嶼水相惜民眾資訊網通報」，分享當下定位，並上傳河川照片就完成通報囉！",
+        "AI insight generated": "2026-12-07",
         "project name": "嶼水相惜民眾資訊網通報",
         "標籤": [
           {
