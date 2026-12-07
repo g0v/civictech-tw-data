@@ -1,0 +1,85 @@
+name: 新增專案
+description: 推薦一個還沒收錄的公民科技專案。自己的或別人的都可以。
+title: "新增："
+labels: ["新增專案"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        送出後會自動開一個 PR，管理員看過、補上 AI 介紹後合併；資料每週一同步，下次同步後就會出現在 civictech.tw。
+        送出前可以先到 [civictech.tw](https://civictech.tw) 搜尋一下，確認還沒有收錄。
+  - type: input
+    id: name
+    attributes:
+      label: 專案名稱
+    validations:
+      required: true
+  - type: input
+    id: name_en
+    attributes:
+      label: 英文名稱
+  - type: textarea
+    id: intro
+    attributes:
+      label: 簡介
+      description: 這個專案在做什麼、解決誰的什麼問題。兩三句就好
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: 官方網站
+      placeholder: "https://…"
+  - type: input
+    id: github
+    attributes:
+      label: 原始碼
+      placeholder: "https://github.com/…"
+  - type: input
+    id: document
+    attributes:
+      label: 專案文件
+      placeholder: "共筆、簡報或說明文件的網址"
+  - type: input
+    id: facebook
+    attributes:
+      label: Facebook
+      placeholder: "https://www.facebook.com/…"
+  - type: input
+    id: slack
+    attributes:
+      label: g0v Slack 頻道
+      description: 有在 g0v Slack 討論的話，填頻道名稱
+      placeholder: "#頻道名稱"
+  - type: dropdown
+    id: categories
+    attributes:
+      label: 影響力類別
+      description: 可以複選，不確定就留空，管理員會補
+      multiple: true
+      options:
+        - 1-SDGS-終結貧窮
+        - 2-SDGS-終結飢餓
+        - 3-SDGS-健全生活品質
+        - 4-SDGS-優質教育
+        - 5-SDGS-性別平權
+        - 6-SDGS-乾淨飲用水
+        - 7-SDGS-人人可負擔的乾淨能源
+        - 8-SDGS-良好就業和經濟成長
+        - 9-SDGS-工業化、創新及基礎建設
+        - 10-SDGS-消弭不平等
+        - 11-SDGS-永續城鄉
+        - 12-SDGS-負責任生產消費循環
+        - 13-SDGS-氣候變遷對策
+        - 14-SDGS-海洋生態
+        - 15-SDGS-陸域生態
+        - 16-SDGS-和平、正義和公平的制度
+        - 17-SDGS-全球夥伴關係
+        - 18-行政制度變革與民主治理
+        - 19-新聞訊息與媒體識讀
+        - 20-開放資料與開源社群基礎建設
+  - type: textarea
+    id: note
+    attributes:
+      label: 補充說明
+      description: 例如你跟這個專案的關係、還有哪些相關連結。這一格不會寫進資料庫

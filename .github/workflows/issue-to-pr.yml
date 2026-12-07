@@ -1,8 +1,9 @@
-name: 修改專案的 issue 轉成 PR
+name: 修改／新增專案的 issue 轉成 PR
 
 # civictech.tw 專案頁的「建議修改」會開一張帶表單的 issue（.github/ISSUE_TEMPLATE/edit-project.yml），
 # 這裡把它轉成一份修改申請 edits/issue-{編號}.json、開 PR，並在 issue 留言附上 PR。
 # 管理員合併 PR 後，apply-edits.yml 寫回 Airtable。issue 被修改時重跑一次，PR 跟著更新。
+# 「新增專案」（new-project.yml）走同一條路，寫回時填進專案表的空白列。
 #
 # 安全：issue 的內容是任何人都能寫的。它只會被 scripts/issue-to-edit.mjs 當資料讀（白名單欄位、驗證格式），
 # 不會被拼進任何 shell 指令；PR 的標題與內文都從檔案讀。這一步不碰 Airtable，也不需要 Airtable token。
@@ -21,7 +22,7 @@ concurrency:
 
 jobs:
   to-pr:
-    if: contains(github.event.issue.labels.*.name, '修改專案')
+    if: contains(github.event.issue.labels.*.name, '修改專案') || contains(github.event.issue.labels.*.name, '新增專案')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
