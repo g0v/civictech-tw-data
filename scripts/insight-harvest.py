@@ -463,18 +463,45 @@ def relevance_guard(pack):
         elif "可信度" not in m and not any(t in str(m.get("正文前 3000 字", "")).lower() for t in terms):
             m["可信度"] = "待確認：正文裡找不到專案名稱的任何字，引用前先確認講的是同一件事"
 
-    repo = pack["素材"].get("repo")
-    if not repo or repo.get("可信度") != "待驗證":
-        return pack
-    hay = f"{repo.get('來源','')} {repo.get('描述','') or ''} {' '.join(repo.get('主題標籤') or [])}".lower()
-    hit = sorted(t for t in terms if t and t in hay)
-    if hit:
-        repo["可信度"] = f"名稱或描述對得上專案（命中：{'、'.join(hit[:5])}）"
-    else:
-        repo["可信度"] = "⚠️ 對不上專案名稱或標籤——很可能不是這個專案，產生 insight 時不得引用"
-        if "readme" in pack["素材"]:
-            pack["素材"]["readme"]["可信度"] = "⚠️ 同上，來源 repo 的歸屬未能確認"
+    # 一個專案可能有好幾個 repo（見 merge_github），每個都要各自判斷
+    for key in [k for k in pack["素材"] if k == "repo" or k.startswith("repo:")]:
+        repo = pack["素材"][key]
+        if repo.get("可信度") != "待驗證":
+            continue
+        hay = f"{repo.get('來源','')} {repo.get('描述','') or ''} {' '.join(repo.get('主題標籤') or [])}".lower()
+        hit = sorted(t for t in terms if t and t in hay)
+        if hit:
+            repo["可信度"] = f"名稱或描述對得上專案（命中：{'、'.join(hit[:5])}）"
+        else:
+            repo["可信度"] = "⚠️ 對不上專案名稱或標籤——很可能不是這個專案，產生 insight 時不得引用"
+            readme = pack["素材"].get("readme" + key[len("repo"):])
+            if readme:
+                readme["可信度"] = "⚠️ 同上，來源 repo 的歸屬未能確認"
     return pack
+
+
+def merge_github(pack, got):
+    """把 GitHub 採集結果併進素材包，不蓋掉先前抓到的 repo。
+
+    實證（2026-12-07）：vTaiwan 事實查核 API 的 github 欄位是 fact-check-api，
+    Intro 又貼了 fact-check-core。兩個都叫 repo／readme，後抓的把先抓的蓋掉，
+    素材包只剩下核心元件的 README，資料庫指定的那個 repo 反而不見了。
+
+    第一個照舊叫 repo／readme（舊的整理腳本只認這兩個名字），
+    之後的加上「:擁有者/名稱」，例如 repo:g0v/fact-check-core。
+    """
+    m = pack["素材"]
+    # 同一個 repo 的 releases 頁、檔案連結也會被認成 repo（大台北交通流量模擬 Intro 裡貼了三個），抓過就不再收
+    src_of = lambda d: (d.get("repo") or {}).get("來源")
+    if src_of(got) and any(isinstance(v, dict) and v.get("來源") == src_of(got) for v in m.values()):
+        return
+    if not any(k in m for k in got):
+        m.update(got)
+        return
+    src = (got.get("repo") or got.get("user_repos") or {}).get("來源", "")
+    label = re.sub(r"^https://api\.github\.com/(repos|users)/", "", src).split("/repos?")[0]
+    for k, v in got.items():
+        m[f"{k}:{label}"] = v
 
 
 def fetch_into(pack, url, field, name, f):
@@ -482,7 +509,7 @@ def fetch_into(pack, url, field, name, f):
     try:
         if kind == "github_repo":
             got = harvest_github_repo(url)
-            pack["素材"].update(got)
+            merge_github(pack, got)
             # README 只有一句「詳見某某共筆」的（例如 g0v/cchelper），跟著連結讀一層，最多兩個。
             # hackpad.com 已關站，g0v 的共筆在 g0v.hackpad.tw 有鏡像。
             readme = (got.get("readme") or {}).get("內容", "")
@@ -498,7 +525,7 @@ def fetch_into(pack, url, field, name, f):
                     except Exception as e:
                         pack["抓不到"].append(f"{u}（README 連到的共筆，{type(e).__name__}: {e}）")
         elif kind == "github_user":
-            pack["素材"].update(harvest_github_user(url))
+            merge_github(pack, harvest_github_user(url))
         elif kind in ("hackmd", "gdoc"):
             text = doc_text(url)
             pack["素材"][f"網頁:{url}"] = {"來源": url, "正文前 3000 字": text[:3000], "全文長度": len(text)}
