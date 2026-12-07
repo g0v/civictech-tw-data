@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recoFyb7G1RQcGBG7",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：念佛計數 App「天天念佛」的佛號、咒語與經文庫\n 給誰、解決什麼：想每天持誦佛號、經文與咒語的人\n 怎麼運作：點選經文閱讀全文與持誦說明；App 可設每日功課並自動計次\n 討論在哪裡：不明",
+      "to": "做什麼：念佛計數 App「天天念佛」的佛號、咒語與經文庫\n給誰、解決什麼：想每天持誦佛號、經文與咒語的人\n怎麼運作：點選經文閱讀全文與持誦說明；App 可設每日功課並自動計次\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://nianfo.app/sutras\n https://nianfo.app/",
+      "to": "https://nianfo.app/sutras\nhttps://nianfo.app/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

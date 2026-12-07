@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recnhM1FqYYHmOOHS",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：宣導「巡倒清刷」的登革熱防治像素網頁小遊戲\n 給誰、解決什麼：用遊戲學會清除積水容器、認識斑蚊，預防登革熱\n 怎麼運作：用巡、倒、清、刷四招處理積水容器，答題認識斑蚊，最後打倒蚊子魔王\n 討論在哪裡：不明",
+      "to": "做什麼：宣導「巡倒清刷」的登革熱防治像素網頁小遊戲\n給誰、解決什麼：用遊戲學會清除積水容器、認識斑蚊，預防登革熱\n怎麼運作：用巡、倒、清、刷四招處理積水容器，答題認識斑蚊，最後打倒蚊子魔王\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://dadadadadada0517-commits.github.io/mosquito-master/\n https://dadadadadada0517-commits.github.io/mosquito-master/game.js",
+      "to": "https://dadadadadada0517-commits.github.io/mosquito-master/\nhttps://dadadadadada0517-commits.github.io/mosquito-master/game.js"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

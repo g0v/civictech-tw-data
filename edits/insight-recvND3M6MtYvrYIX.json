@@ -1,0 +1,17 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recvND3M6MtYvrYIX",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：能設定隱藏條件的班級隨機排座位網頁\n 給誰、解決什麼：導師；某些學生不宜相鄰或需避開後排，純亂數抽選難兼顧\n 怎麼運作：教師先設名單與限制，再用不顯示規則的展示頁公開抽座位，下載 PDF 或 Word\n 討論在哪裡：作者的 Facebook 粉專「阿偉的物理 x AI實驗室」",
+      "to": "做什麼：能設定隱藏條件的班級隨機排座位網頁\n給誰、解決什麼：導師；某些學生不宜相鄰或需避開後排，純亂數抽選難兼顧\n怎麼運作：教師先設名單與限制，再用不顯示規則的展示頁公開抽座位，下載 PDF 或 Word\n討論在哪裡：作者的 Facebook 粉專「阿偉的物理 x AI實驗室」"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://aweilab.com/teachers/seat-planner\n https://aweilab.com/teachers/seat-planner-sim\n https://www.facebook.com/share/v/1FAJJ3ZQ6p/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://aweilab.com/teachers/seat-planner\nhttps://aweilab.com/teachers/seat-planner-sim\nhttps://www.facebook.com/share/v/1FAJJ3ZQ6p/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    }
+  ]
+}

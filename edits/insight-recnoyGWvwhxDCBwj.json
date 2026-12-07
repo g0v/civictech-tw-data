@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recnoyGWvwhxDCBwj",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：用手機找附近廁所的工具\n 給誰、解決什麼：出門在外需要找廁所的人\n 怎麼運作：用手機一鍵導航到附近廁所，也整理熱門景點的廁所\n 討論在哪裡：不明",
+      "to": "做什麼：用手機找附近廁所的工具\n給誰、解決什麼：出門在外需要找廁所的人\n怎麼運作：用手機一鍵導航到附近廁所，也整理熱門景點的廁所\n討論在哪裡：開發公司瑪帛科技的 Facebook 粉絲專頁"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://www.mabow.com.tw/product_goodhood.html",
+      "to": "https://www.mabow.com.tw/product_goodhood.html\nhttps://www.facebook.com/mabowgate"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

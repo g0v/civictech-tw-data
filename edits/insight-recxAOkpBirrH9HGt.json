@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recxAOkpBirrH9HGt",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：整理專利法條文、判決與 AI 問答的網站\n 給誰、解決什麼：想查專利法條文與相關判決的人\n 怎麼運作：依章節瀏覽 168 條條文，搜尋判決，或向 AI 提問並看引用條號\n 討論在哪裡：不明",
+      "to": "做什麼：整理專利法條文、判決與 AI 問答的網站\n給誰、解決什麼：想查專利法條文與相關判決的人\n怎麼運作：依章節瀏覽 168 條條文，搜尋判決，或向 AI 提問並看引用條號\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://patent9.manus.space/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://patent9.manus.space/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

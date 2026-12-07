@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recuto6IT6WqThe1o",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：模擬邊坡是否穩定、會不會崩塌的網頁工具\n 給誰、解決什麼：關心防災與邊坡崩塌風險的人；判斷邊坡安全程度\n 怎麼運作：上傳地質剖面與地下水面檔，調整降雨、水位、地震力，看安全係數燈號\n 討論在哪裡：不明",
+      "to": "做什麼：模擬邊坡是否穩定、會不會崩塌的網頁工具\n給誰、解決什麼：關心防災與邊坡崩塌風險的人；判斷邊坡安全程度\n怎麼運作：上傳地質剖面與地下水面檔，調整降雨、水位、地震力，看安全係數燈號\n討論在哪裡：作者發表在 Facebook 粉專「聚禾工程顧問有限公司」的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "http://211.22.241.17/dsmon/landslide.html\n https://www.facebook.com/GeoHarvester/posts/pfbid02pD1Jz6SVJs1motxVgr89G5D4deLUL4rqLb5qEkmb8JQJx3aZfrwoXh5XnVDirNVvl\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "http://211.22.241.17/dsmon/landslide.html\nhttps://www.facebook.com/GeoHarvester/posts/pfbid02pD1Jz6SVJs1motxVgr89G5D4deLUL4rqLb5qEkmb8JQJx3aZfrwoXh5XnVDirNVvl\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

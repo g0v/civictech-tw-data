@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rectJsPMfwJ3IWAt5",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：建築基地分析工具「基地先覺」推出的空間規劃遊戲\n 給誰、解決什麼：練習從業主的生活片段整理出合理的空間\n 怎麼運作：免登入試玩四關，先畫空間再看生活怎麼發生，進度只存本機\n 討論在哪裡：不明",
+      "to": "做什麼：建築基地分析工具「基地先覺」推出的空間規劃遊戲\n給誰、解決什麼：練習從業主的生活片段整理出合理的空間\n怎麼運作：免登入試玩四關，先畫空間再看生活怎麼發生，進度只存本機\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://siteforesight.app/games/oops/\n https://data.civictech.tw/v0/tech/projects.json\n https://siteforesight.app/",
+      "to": "https://siteforesight.app/games/oops/\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://siteforesight.app/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

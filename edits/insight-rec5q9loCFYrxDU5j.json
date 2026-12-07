@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec5q9loCFYrxDU5j",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：把屏東東港生活資訊整理在一頁的網站\n給誰、解決什麼：東港居民；一頁查停水、垃圾車、公所公告與東琉線船班\n怎麼運作：選里看停水公告、查垃圾車時段；拍照通報道路坑洞與綠鬣蜥\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://donggang.ai/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

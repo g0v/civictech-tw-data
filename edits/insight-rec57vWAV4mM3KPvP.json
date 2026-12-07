@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec57vWAV4mM3KPvP",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：顯示台灣海底電纜狀態的動態地圖\n給誰、解決什麼：想知道台灣對外海纜哪條斷線、何時修復\n怎麼運作：地圖用顏色標示海纜正常或中斷，並列出事件時間軸與預計修復日\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://smc.peering.tw/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

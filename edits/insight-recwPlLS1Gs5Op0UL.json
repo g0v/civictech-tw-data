@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recwPlLS1Gs5Op0UL",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：用 AI 查判決、整理爭點、草擬書狀的法律助理\n 給誰、解決什麼：法律系學生、法務與律師；找判決與寫書狀費時\n 怎麼運作：用白話提問，AI 搜尋法規判決並附引用；有免費版與付費方案\n 討論在哪裡：不明",
+      "to": "做什麼：用 AI 查判決、整理爭點、草擬書狀的法律助理\n給誰、解決什麼：法律系學生、法務與律師；找判決與寫書狀費時\n怎麼運作：用白話提問，AI 搜尋法規判決並附引用；有免費版與付費方案\n討論在哪裡：Facebook 粉專「Lawbot AI 法律人的智能助理」"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://lawbot.tw/\n https://lawbot.tw/blog/OUHYNr8WnDzkXB03LERy\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://lawbot.tw/\nhttps://lawbot.tw/blog/OUHYNr8WnDzkXB03LERy\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://www.facebook.com/profile.php?id=61570407727700"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recwigJuoaWU1hth4",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：查詢地籍、地號與使用分區的手機 App\n 給誰、解決什麼：需要查地籍界線、土地使用分區與周邊設施的人\n 怎麼運作：用門牌或地號定位，套疊地籍圖與圖層，也能用街景 AR 看界線\n 討論在哪裡：不明",
+      "to": "做什麼：查詢地籍、地號與使用分區的手機 App\n給誰、解決什麼：需要查地籍界線、土地使用分區與周邊設施的人\n怎麼運作：用門牌或地號定位，套疊地籍圖與圖層，也能用街景 AR 看界線\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://share.utiltech.tw/cadastral_launch\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://share.utiltech.tw/cadastral_launch\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

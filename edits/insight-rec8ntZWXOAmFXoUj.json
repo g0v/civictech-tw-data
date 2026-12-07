@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec8ntZWXOAmFXoUj",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：民眾回報身邊冷熱體感的地圖\n給誰、解決什麼：氣象站量不到人在路口、公車站的體感，難找出最需要降溫的地方\n怎麼運作：標位置、從 −3 到 +3 選體感與場所類型；回報以網格顯示在地圖上\n討論在哪裡：主辦單位「大浪據文化」的 Facebook 粉專"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://www.bigswelldata.com.tw/heatmap/\nhttps://www.facebook.com/share/p/1Kgmy27vCK/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

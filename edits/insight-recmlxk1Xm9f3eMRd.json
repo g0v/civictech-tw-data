@@ -1,0 +1,17 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recmlxk1Xm9f3eMRd",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：g0v 社群以國會與立法院資料為主題的系列活動\n 給誰、解決什麼：關心立法院運作的人；整理國會資料與開放國會相關專案\n 怎麼運作：報名參加歷次國會松，共筆記錄，也有直播錄影與國會資料入門文件\n 討論在哪裡：g0v Slack #ly 頻道",
+      "to": "做什麼：g0v 社群以國會與立法院資料為主題的系列活動\n給誰、解決什麼：關心立法院運作的人；整理國會資料與開放國會相關專案\n怎麼運作：報名參加歷次國會松，共筆記錄，也有直播錄影與國會資料入門文件\n討論在哪裡：g0v Slack #ly 頻道"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://g0v.hackmd.io/mfKBUtjQQeq2iFdLyB315g\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://g0v.hackmd.io/mfKBUtjQQeq2iFdLyB315g\nhttps://data.civictech.tw/v0/tech/projects.json"
+    }
+  ]
+}

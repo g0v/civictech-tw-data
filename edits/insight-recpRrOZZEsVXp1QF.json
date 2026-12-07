@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recpRrOZZEsVXp1QF",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：讓觀眾即時回應簡報的線上互動工具\n 給誰、解決什麼：做分享的講者；觀眾沉默、講者難以即時知道聽眾反應\n 怎麼運作：上傳 PDF 或貼簡報網址，觀眾用手機掃 QR Code 回報難度、提問\n 討論在哪裡：不明",
+      "to": "做什麼：讓觀眾即時回應簡報的線上互動工具\n給誰、解決什麼：做分享的講者；觀眾沉默、講者難以即時知道聽眾反應\n怎麼運作：上傳 PDF 或貼簡報網址，觀眾用手機掃 QR Code 回報難度、提問\n討論在哪裡：GitHub 專案 mashbean/call-in 的 Issues"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://call-in.mashbean.net/\n https://raw.githubusercontent.com/mashbean/call-in/main/README.md\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://call-in.mashbean.net/\nhttps://raw.githubusercontent.com/mashbean/call-in/main/README.md\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

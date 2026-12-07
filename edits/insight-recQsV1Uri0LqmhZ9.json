@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recQsV1Uri0LqmhZ9",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：整理單親家庭權益與官方窗口的導覽網站\n給誰、解決什麼：獨自照顧孩子的人；遇到生活費、租屋、托育時不知該先問誰\n怎麼運作：免登入，從眼前要處理的事找權益與窗口，再向承辦單位確認\n討論在哪裡：作者在 Threads 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://www.threads.com/share/GcscuzWDo/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

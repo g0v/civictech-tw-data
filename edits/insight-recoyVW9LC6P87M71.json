@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recoyVW9LC6P87M71",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：用 PISA 國際評比資料看臺灣科學教育的互動網頁\n 給誰、解決什麼：想知道臺灣學生的科學成績、自信與動機在各國中落在哪的人\n 怎麼運作：點開分類問題卡片，看各國由低到高的分布與臺灣的位置；LIS 情境科學教材製作\n 討論在哪裡：不明",
+      "to": "做什麼：用 PISA 國際評比資料看臺灣科學教育的互動網頁\n給誰、解決什麼：想知道臺灣學生的科學成績、自信與動機在各國中落在哪的人\n怎麼運作：點開分類問題卡片，看各國由低到高的分布與臺灣的位置；LIS 情境科學教材製作\n討論在哪裡：製作單位 LIS 情境科學教材的 Facebook 粉專"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://thyan-arch.github.io/guess-taiwan-pisa/\n https://api.github.com/repos/thyan-arch/guess-taiwan-pisa\n https://raw.githubusercontent.com/thyan-arch/guess-taiwan-pisa/main/README.md",
+      "to": "https://thyan-arch.github.io/guess-taiwan-pisa/\nhttps://api.github.com/repos/thyan-arch/guess-taiwan-pisa\nhttps://raw.githubusercontent.com/thyan-arch/guess-taiwan-pisa/main/README.md\nhttps://www.facebook.com/Learningissharing"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

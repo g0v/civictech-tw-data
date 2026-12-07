@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec8aDoN1ADTx6D5K",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：中小學單校自架的免費開源排課與調代課系統\n給誰、解決什麼：教學組長；用 Excel 手工排課、用紙本或 LINE 處理調代課容易出錯\n怎麼運作：裝在學校自己的主機，匯入教師與班級資料後排課，處理請假與代課\n討論在哪裡：作者在 Facebook 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://raw.githubusercontent.com/begin0808/Course_Scheduling_System/main/README.md\nhttps://begin0808.github.io/Course_Scheduling_System/\nhttps://www.facebook.com/begin.li.1/posts/pfbid0sNvcNQKoGU1JH5PoGS4uSExSBSozz9gpaSz2pDJ5MyAg1qdjCteoAAiMVENpw7Kol"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

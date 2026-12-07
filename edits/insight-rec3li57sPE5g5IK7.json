@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec3li57sPE5g5IK7",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：用手機或電腦鏡頭掃答案卡改考卷的網頁\n給誰、解決什麼：老師；學校讀卡機不夠要排隊，還得手動登分、核對\n怎麼運作：建名單與試卷、印出答案卡，學生作答後用鏡頭掃描就有分數\n討論在哪裡：共同開發者在 Facebook 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://lihi.marketing/lihiGrading\nhttps://www.facebook.com/share/r/1EWsgh2ux2/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

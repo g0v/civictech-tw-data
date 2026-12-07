@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recohWej6xMDwDtxw",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：把日常文件轉成 Markdown 文字檔的工具\n 給誰、解決什麼：要把 PDF、Office、電子書等文件轉成文字，又不想上傳雲端的人\n 怎麼運作：下載桌面版拖放檔案轉換，或用指令列批次處理，全程在自己電腦上執行\n 討論在哪裡：不明",
+      "to": "做什麼：把日常文件轉成 Markdown 文字檔的工具\n給誰、解決什麼：要把 PDF、Office、電子書等文件轉成文字，又不想上傳雲端的人\n怎麼運作：下載桌面版拖放檔案轉換，或用指令列批次處理，全程在自己電腦上執行\n討論在哪裡：作者在 Facebook 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://api.github.com/repos/notoriouslab/doc-cleaner\n https://raw.githubusercontent.com/notoriouslab/doc-cleaner/main/README.md",
+      "to": "https://api.github.com/repos/notoriouslab/doc-cleaner\nhttps://raw.githubusercontent.com/notoriouslab/doc-cleaner/main/README.md"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

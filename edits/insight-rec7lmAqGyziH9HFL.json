@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec7lmAqGyziH9HFL",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：公民記錄台灣溪流現況的地圖平台\n給誰、解決什麼：關心溪流的公民；溪流受水泥工程與開發影響，生態劣化\n怎麼運作：走訪溪流時用照片與文字記錄工程、阻隔與污染，標在地圖上\n討論在哪裡：河溪守護夥伴的社群聚會與議題聚會"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://iriver.tw/\nhttps://www.facebook.com/share/p/19ptGTx3We/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

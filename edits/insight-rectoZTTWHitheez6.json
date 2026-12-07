@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rectoZTTWHitheez6",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：建築基地前期可行性分析與量體規劃工具\n 給誰、解決什麼：評估建築基地的人；推敲量體前先核對道路、退縮與高度條件\n 怎麼運作：在圖面畫出基地範圍，逐項核對分區與法規條件，再比較量體方案\n 討論在哪裡：不明",
+      "to": "做什麼：建築基地前期可行性分析與量體規劃工具\n給誰、解決什麼：評估建築基地的人；推敲量體前先核對道路、退縮與高度條件\n怎麼運作：在圖面畫出基地範圍，逐項核對分區與法規條件，再比較量體方案\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://siteforesight.app/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://siteforesight.app/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

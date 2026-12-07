@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec79XT6Had3JPVUj",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：規劃急救站場地配置的模擬網頁遊戲\n給誰、解決什麼：急救站搬重症患者很耗人力，動線一交錯，檢傷、處置、後送就會卡住\n怎麼運作：在平面圖上擺功能區、配設備與人力，抽事件卡，看患者預計動線\n討論在哪裡：作者在 Facebook 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://u101001702.github.io/medical-station-game/game/\nhttps://www.facebook.com/share/1A8FshmmKh/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

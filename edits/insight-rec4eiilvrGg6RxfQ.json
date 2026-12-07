@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec4eiilvrGg6RxfQ",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：手機隨手記現金支出，再寫進 GnuCash 帳本\n給誰、解決什麼：GnuCash 只在電腦上，現金付完就忘，月底帳對不起來\n怎麼運作：手機記帳先存在自己的雲端帳號，開 GnuCash 時再寫入帳本\n討論在哪裡：作者在 Facebook 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://dcash.ddio.io/?\nhttps://www.facebook.com/share/154unf7xR9t/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

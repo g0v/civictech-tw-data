@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recAevREZPKyZIcPF",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：找出沿途綠意較多路線的導航網站\n給誰、解決什麼：想在日常步行時，不只走最快最短、也想多看到樹的人\n怎麼運作：在臺北市大安、中正、萬華設起終點，比較省時、高綠暴露、高綠視率路線後導航\n討論在哪裡：作者在 Facebook 發表試用版的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://taipeitreeway.web.app/\nhttps://www.facebook.com/share/1DwC9h8Pfc/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

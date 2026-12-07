@@ -1,0 +1,17 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recnaSDsI2zxzMZzY",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：每月第一個週一晚上的線上 AI 與公民科技分享\n 給誰、解決什麼：想學會把 AI 用在公民科技、沒有技術背景的「麻瓜」\n 怎麼運作：每月線上分享，另辦 AI 培力課程、提案工作坊與專題實作共學\n 討論在哪裡：g0v Slack #ai_monday_籌備工作頻道",
+      "to": "做什麼：每月第一個週一晚上的線上 AI 與公民科技分享\n給誰、解決什麼：想學會把 AI 用在公民科技、沒有技術背景的「麻瓜」\n怎麼運作：每月線上分享，另辦 AI 培力課程、提案工作坊與專題實作共學\n討論在哪裡：g0v Slack #ai_monday_籌備工作頻道"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://g0v.hackmd.io/@jothon/ai\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://g0v.hackmd.io/@jothon/ai\nhttps://data.civictech.tw/v0/tech/projects.json"
+    }
+  ]
+}

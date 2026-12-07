@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recQ6KWDyUyKTc1xc",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：點地圖就算出溪流上游集水面積的工具\n給誰、解決什麼：溯溪、划船、溪邊紮營的人；評估溪水暴漲的風險\n怎麼運作：點選營地或下水點，看集水面積，再查附近雨量站、水位站數據\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://twwlab.com/acctw/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

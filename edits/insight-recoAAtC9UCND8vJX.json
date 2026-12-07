@@ -1,0 +1,17 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recoAAtC9UCND8vJX",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：呈現各縣市養孩子所需收入門檻的地圖\n 給誰、解決什麼：想了解在台灣養大孩子需要多少收入的人\n 怎麼運作：玩家做完生育門檻測驗後匿名分享，結果畫成立體台灣地圖上的點，可按條件切片\n 討論在哪裡：作者在 Threads 帳號「popolab_tw」發表作品的貼文",
+      "to": "做什麼：呈現各縣市養孩子所需收入門檻的地圖\n給誰、解決什麼：想了解在台灣養大孩子需要多少收入的人\n怎麼運作：玩家做完生育門檻測驗後匿名分享，結果畫成立體台灣地圖上的點，可按條件切片\n討論在哪裡：作者在 Threads 帳號「popolab_tw」發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://popolab-tw.github.io/next-gen/map/\n https://www.threads.com/share/BBNLsrP3wm",
+      "to": "https://popolab-tw.github.io/next-gen/map/\nhttps://www.threads.com/share/BBNLsrP3wm"
+    }
+  ]
+}

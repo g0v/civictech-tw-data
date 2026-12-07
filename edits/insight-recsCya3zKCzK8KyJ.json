@@ -1,0 +1,17 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recsCya3zKCzK8KyJ",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：在瀏覽器裡用遊戲關卡學 Linux 指令的網站\n 給誰、解決什麼：程式初學者；設定開發環境、使用終端機指令時常遇到挫折\n 怎麼運作：不用安裝軟體，連上真實 Linux 環境，一邊解謎闖關一邊下指令\n 討論在哪裡：g0v Slack #linux-odyssey 與 Matrix 頻道",
+      "to": "做什麼：在瀏覽器裡用遊戲關卡學 Linux 指令的網站\n給誰、解決什麼：程式初學者；設定開發環境、使用終端機指令時常遇到挫折\n怎麼運作：不用安裝軟體，連上真實 Linux 環境，一邊解謎闖關一邊下指令\n討論在哪裡：g0v Slack #linux-odyssey 與 Matrix 頻道"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://linuxodyssey.xyz/\n https://hackmd.io/@linux-odyssey/project-intro\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://linuxodyssey.xyz/\nhttps://hackmd.io/@linux-odyssey/project-intro\nhttps://data.civictech.tw/v0/tech/projects.json"
+    }
+  ]
+}

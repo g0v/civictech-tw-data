@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec2kIjDr3z8ZAARn",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：補貼拒絕低價稿約的藝評寫作者的罷工基金\n給誰、解決什麼：藝評寫作者；部分稿約每字不到 2 元，稿酬過低\n怎麼運作：拒絕每字不到 2 元的稿約，寄上稿約與拒絕證明，計畫以每字 2 元補給你\n討論在哪裡：作者在 Facebook 發表計畫的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://data.civictech.tw/v0/tech/projects.json\nhttps://www.facebook.com/share/p/1JNEUhNFoG/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

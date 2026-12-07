@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recshk0XgKj500UDL",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：把用不到的優惠券分享給需要的人的平台\n 給誰、解決什麼：手邊有用不到的兌換券，或正需要優惠券的人\n 怎麼運作：拍照上架票券，想要的人留言申請，也能雙方確認後交換\n 討論在哪裡：不明",
+      "to": "做什麼：把用不到的優惠券分享給需要的人的平台\n給誰、解決什麼：手邊有用不到的兌換券，或正需要優惠券的人\n怎麼運作：拍照上架票券，想要的人留言申請，也能雙方確認後交換\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://couponshare.lazybearlife.com/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://couponshare.lazybearlife.com/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

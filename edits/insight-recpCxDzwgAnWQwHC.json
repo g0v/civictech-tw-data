@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recpCxDzwgAnWQwHC",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：開源、永久免費的 iPhone 反偷拍工具\n 給誰、解決什麼：住旅館、上公廁、去診所時，擔心角落藏有鏡頭的人\n 怎麼運作：掃描同 Wi-Fi 裝置與藍牙訊號，再用相機放大補光確認可疑處\n 討論在哪裡：不明",
+      "to": "做什麼：開源、永久免費的 iPhone 反偷拍工具\n給誰、解決什麼：住旅館、上公廁、去診所時，擔心角落藏有鏡頭的人\n怎麼運作：掃描同 Wi-Fi 裝置與藍牙訊號，再用相機放大補光確認可疑處\n討論在哪裡：揪鏡在 GitHub 的 Issues，使用支援頁請大家到這裡回報問題"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://raw.githubusercontent.com/JiuJingLab/ios/main/README.md\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://raw.githubusercontent.com/JiuJingLab/ios/main/README.md\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://jiujinglab.github.io/docs/support/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

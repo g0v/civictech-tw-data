@@ -1,0 +1,17 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recoZah72YdkFXchl",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：在地圖上追蹤衛星並預測過境時間的網頁\n 給誰、解決什麼：需要追蹤衛星、預測衛星何時通過地面站的人\n 怎麼運作：載入衛星軌道資料、選衛星並設地面站，查看軌跡與過境時刻\n 討論在哪裡：作者發表在 Facebook 社團「太空知識及太空趨勢網」的貼文",
+      "to": "做什麼：在地圖上追蹤衛星並預測過境時間的網頁\n給誰、解決什麼：需要追蹤衛星、預測衛星何時通過地面站的人\n怎麼運作：載入衛星軌道資料、選衛星並設地面站，查看軌跡與過境時刻\n討論在哪裡：作者發表在 Facebook 社團「太空知識及太空趨勢網」的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://sat.xionglala.space/\n https://www.facebook.com/share/p/1GkdbyRMfg/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://sat.xionglala.space/\nhttps://www.facebook.com/share/p/1GkdbyRMfg/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    }
+  ]
+}

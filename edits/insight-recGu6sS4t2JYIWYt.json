@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recGu6sS4t2JYIWYt",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：把台灣政府公開資料整理好並附說明書的資料庫\n給誰、解決什麼：想查政府資料的人；公開資料難用，AI 沒資料時只能用猜的\n怎麼運作：把網站給的一段話貼給會自己寫程式的 AI，授權後用講的提問\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://data.openfun.tw/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}
