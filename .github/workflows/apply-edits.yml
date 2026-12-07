@@ -1,7 +1,7 @@
 name: 修改申請寫回 Airtable
 
 # 修改申請（edits/issue-*.json：社群從 issue 送來的；edits/insight-*.json：AI insight 批次）合併進 main 之後，用 scripts/apply-edit.mjs 寫回 Airtable，
-# 結果留言在原本的 PR 上。Airtable 是正本；data/ 由每日同步帶回，這裡不動它。
+# 結果留言在原本的 PR 上。Airtable 是正本；data/ 由每週一的同步帶回，這裡不動它。
 #
 # 寫回前會比對 Airtable 現值是否還是申請時的值，不是就整份不寫（exit 2）。
 # 同一份申請重跑是安全的：已經是新值的欄位會被認出來、跳過。
@@ -69,7 +69,7 @@ jobs:
           done
           if [ -n "$pr" ]; then
             {
-              echo "寫回 Airtable：成功 $ok 份，隔天同步後出現在 civictech.tw。"
+              echo "寫回 Airtable：成功 $ok 份，下週一同步後出現在 civictech.tw（急的話可手動同步）。"
               echo
               cat comment.md
               [ -s ok.md ] && { echo "<details><summary>成功的 $ok 份</summary>"; echo; cat ok.md; echo; echo "</details>"; }

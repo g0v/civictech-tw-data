@@ -7,6 +7,6 @@ AI insight 的批次寫回也走這裡，一個專案一個檔案（`insight-{re
 
 這裡**不是資料**：Airtable 才是正本，`data/` 是每天從 Airtable 重寫的鏡像。
 申請合併進 main 之後，`.github/workflows/apply-edits.yml` 會用 `scripts/apply-edit.mjs` 寫回 Airtable，
-隔天的同步再把結果帶回 `data/`。
+下一次週一的同步再把結果帶回 `data/`。
 
 寫回之前會比對 Airtable 現在的值是否還是申請時的值（`from`）；不是的話整份不寫，在 PR 上留言。

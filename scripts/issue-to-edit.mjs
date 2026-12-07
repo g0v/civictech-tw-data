@@ -132,15 +132,15 @@ export async function handle(issue, projects) {
   if (changes.some((c) => SLUG_FIELDS.has(c.key))) {
     warn.push('改到名稱、英文名稱或原始碼網址，**civictech.tw 上這個專案頁的網址可能會跟著變**，舊連結會失效。');
   }
-  // 跟 sync.mjs 的個資掃描同一組規則：那邊掃到沒審過的會讓整個每日同步失敗，所以合併前就要知道
+  // 跟 sync.mjs 的個資掃描同一組規則：那邊掃到沒審過的會讓整個同步失敗，所以合併前就要知道
   const pii = changes.filter((c) => c.to.split(/\s+/).some((t) => !/https?:\/\//.test(t) && (EMAIL_RE.test(t) || PHONE_RE.test(t))));
   if (pii.length) {
-    warn.push(`「${pii.map((c) => FIELD_NAME[c.key]).join('、')}」裡有像 email 或電話的字串。**合併後每日同步的個資掃描會擋下整個匯出**，除非先把它加進 sync.mjs 的 PII_REVIEWED。`);
+    warn.push(`「${pii.map((c) => FIELD_NAME[c.key]).join('、')}」裡有像 email 或電話的字串。**合併後同步的個資掃描會擋下整個匯出**，除非先把它加進 sync.mjs 的 PII_REVIEWED。`);
   }
   if (warn.length) lines.push('### 合併前請注意', '', ...warn.map((w) => `- ${w}`), '');
   lines.push(
     `**理由**：${(f.reason ?? '').replace(/\n+/g, ' ').slice(0, 1000)}`, '', '---',
-    '合併後會寫回 Airtable，結果留言在這個 PR 上；隔天同步後出現在 civictech.tw。',
+    '合併後會寫回 Airtable，結果留言在這個 PR 上；下週一同步後出現在 civictech.tw。',
     '「現在」是申請送出時鏡像上的值。如果期間有人直接在 Airtable 改過，寫回時會偵測到、整份不寫。',
     '不採用的話直接關掉這個 PR。', '', `Closes #${issue.number}`,
   );
