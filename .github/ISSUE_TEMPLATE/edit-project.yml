@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **只要填你要改的欄位**，沒有要改的留空。送出後會自動開一個 PR，管理員看過後合併，隔天就會出現在 civictech.tw。
+        **只要填你要改的欄位**，沒有要改的留空。送出後會自動開一個 PR，管理員看過後合併；資料每週一同步，下次同步後就會出現在 civictech.tw。
   - type: input
     id: project_id
     attributes:

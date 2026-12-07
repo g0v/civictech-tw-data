@@ -57,5 +57,5 @@ jobs:
             gh issue comment "$NUMBER" --body "內容有更新，PR #$existing 已跟著更新。"
           else
             url=$(gh pr create --head "$branch" --base main --title "$(jq -r .title issue-result.json)" --body-file body.md)
-            gh issue comment "$NUMBER" --body "已經開好 PR：$url 。管理員看過後合併，隔天就會出現在 civictech.tw。"
+            gh issue comment "$NUMBER" --body "已經開好 PR：$url 。管理員看過後合併；資料每週一同步，下次同步後就會出現在 civictech.tw。"
           fi
