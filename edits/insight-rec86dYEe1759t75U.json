@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec86dYEe1759t75U",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：雲林縣國小少子化脆弱度的決策地圖\n給誰、解決什麼：雲林縣府與學校；面對少子化，一起討論學校的下一步\n怎麼運作：在地圖選一所學校，看脆弱度分級、學生數趨勢、轉型路徑與校長經驗\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://schoolmap.tw/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

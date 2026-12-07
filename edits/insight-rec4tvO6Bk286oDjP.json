@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec4tvO6Bk286oDjP",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：跟著台語歌詞唱歌、學台語的網站\n給誰、解決什麼：想用唱歌練台語的人，看得到正字歌詞與羅馬字\n怎麼運作：搜尋歌名或歌手，歌詞可切換漢字、台羅、白話字，點句子就跳到那句\n討論在哪裡：作者在 Facebook 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://karamome.com/\nhttps://www.facebook.com/share/1CPtE9mFj8/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

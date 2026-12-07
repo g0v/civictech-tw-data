@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recpJXHJo5ppIQGNw",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：邊玩邊學怎麼對 AI 下指令的網頁遊戲\n 給誰、解決什麼：不知道怎麼跟 AI 下指令、不想讀厚重官方文件的人\n 怎麼運作：在遊戲世界挑句子片段組出提示詞過關，每個技巧附官方文件出處\n 討論在哪裡：不明",
+      "to": "做什麼：邊玩邊學怎麼對 AI 下指令的網頁遊戲\n給誰、解決什麼：不知道怎麼跟 AI 下指令、不想讀厚重官方文件的人\n怎麼運作：在遊戲世界挑句子片段組出提示詞過關，每個技巧附官方文件出處\n討論在哪裡：作者在 Facebook 發表作品的影片貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://raw.githubusercontent.com/romanticamaj/promptasy/main/README.md\n https://www.facebook.com/reel/1043309405336645\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://raw.githubusercontent.com/romanticamaj/promptasy/main/README.md\nhttps://www.facebook.com/reel/1043309405336645\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

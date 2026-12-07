@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recAH8q1iYOcOUIuC",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：在地質圖上畫剖面線就產生剖面圖的網頁\n給誰、解決什麼：學構造地質的人；不必徒手畫剖面，也能看懂地下立體構造\n怎麼運作：用內建範例或匯入 QGIS 圖資，畫剖面線看地質剖面與 3D 模型\n討論在哪裡：作者在 Facebook 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://yoshihuang.github.io/geomap-workbench/?\nhttps://www.facebook.com/share/1TRrFKSzh5/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec5JJDPTEBOOAWlx",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：開會用的即時字幕與英文回覆提詞桌面程式\n給誰、解決什麼：英文看得懂、開會時卻一下子想不出怎麼說的人\n怎麼運作：對方的話即時出中文字幕；用中文打想說的話，變成英文短句自己唸\n討論在哪裡：GitHub；作者發表在臉書社團「Claude Taiwan」的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://ownvoice.chroniclecore.com\nhttps://raw.githubusercontent.com/Zaious/ownvoice-meet/main/README.md\nhttps://www.facebook.com/groups/1224997379198346/permalink/1454662506231831/?ref=s\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

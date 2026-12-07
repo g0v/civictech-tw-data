@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "reczCKNCPqWft8fzU",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：用約 500 元修好 QCPR 安妮斷腿的方法\n 給誰、解決什麼：救護訓練單位；安妮的海綿下肢容易爛，原廠維修昂貴\n 怎麼運作：用 PVC 管、隔熱橡膠棉、束帶重做下肢，做法刊在《消防月刊》\n 討論在哪裡：不明",
+      "to": "做什麼：用約 500 元修好 QCPR 安妮斷腿的方法\n給誰、解決什麼：救護訓練單位；安妮的海綿下肢容易爛，原廠維修昂貴\n怎麼運作：用 PVC 管、隔熱橡膠棉、束帶重做下肢，做法刊在《消防月刊》\n討論在哪裡：作者在 Facebook 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://mag.nfa.gov.tw/article.php?id=4168\n https://www.facebook.com/story.php?story_fbid=pfbid0RuQuhUs6Mz7RVN8UjKQjuw2kdLhYWyvRCTDn9t6oBfy7JYepXXBbZiyzn7yxa5Wql&id=100000026299571&post_id=100000026299571_pfbid0RuQuhUs6Mz7RVN8UjKQjuw2kdLhYWyvRCTDn9t6oBfy7JYepXXBbZiyzn7yxa5Wql&mibextid=NOb6eG",
+      "to": "https://mag.nfa.gov.tw/article.php?id=4168\nhttps://www.facebook.com/story.php?story_fbid=pfbid0RuQuhUs6Mz7RVN8UjKQjuw2kdLhYWyvRCTDn9t6oBfy7JYepXXBbZiyzn7yxa5Wql&id=100000026299571&post_id=100000026299571_pfbid0RuQuhUs6Mz7RVN8UjKQjuw2kdLhYWyvRCTDn9t6oBfy7JYepXXBbZiyzn7yxa5Wql&mibextid=NOb6eG"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

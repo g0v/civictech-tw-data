@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recpfERTzdMtEPK3Z",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：走讀社區歷史、水文與微氣候的互動地圖\n 給誰、解決什麼：社區居民；一起觀察社區環境，記錄街道的熱舒適感受\n 怎麼運作：沿水文路線與站點走讀，在地圖上標記與回饋；與信義社區大學等合作\n 討論在哪裡：不明",
+      "to": "做什麼：走讀社區歷史、水文與微氣候的互動地圖\n給誰、解決什麼：社區居民；一起觀察社區環境，記錄街道的熱舒適感受\n怎麼運作：沿水文路線與站點走讀，在地圖上標記與回饋；與信義社區大學等合作\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://xinyi-water-map-theta.vercel.app/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://xinyi-water-map-theta.vercel.app/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

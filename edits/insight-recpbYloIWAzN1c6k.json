@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recpbYloIWAzN1c6k",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：呈現社區熱風險與綠化程度的互動地圖\n 給誰、解決什麼：想知道社區公共空間哪裡較熱、哪裡能改善降溫的人\n 怎麼運作：用熱像儀與街景分析收集測點，在地圖上按溫度、綠化與改善優先度篩選\n 討論在哪裡：不明",
+      "to": "做什麼：呈現社區熱風險與綠化程度的互動地圖\n給誰、解決什麼：想知道社區公共空間哪裡較熱、哪裡能改善降溫的人\n怎麼運作：用熱像儀與街景分析收集測點，在地圖上按溫度、綠化與改善優先度篩選\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://heatgreenmap.netlify.app/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://heatgreenmap.netlify.app/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec5Cz0BdrNT0kdtj",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：免費的商家營運管理系統\n給誰、解決什麼：個人創業者與小店家；不再因昂貴的系統費用提高創業門檻\n怎麼運作：在 Gumroad 免費取得，整合收銀、庫存、客戶、訂單與營運數據管理\n討論在哪裡：作者在 Facebook 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://hao0321.gumroad.com/l/Kindwide\nhttps://www.facebook.com/lo.jain.hao/posts/pfbid02z9K4QFRxv1dWSaCc9EE2VTRXemV3dGsEEH4Uw88mRqmfTq7xfEvwfgLKixcWcwXxl?locale=zh_TW\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

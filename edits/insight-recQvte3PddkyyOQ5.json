@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recQvte3PddkyyOQ5",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：給高中生的 108 課綱學習資源網站\n給誰、解決什麼：高中生，尤其偏鄉學生；升學與學習資源散在各處難找\n怎麼運作：分自主學習、學習歷程、生涯探索等區整理資源，部分功能可問 AI\n討論在哪裡：GitHub Issues"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://api.github.com/repos/thc1006/sch001-108platform\nhttps://raw.githubusercontent.com/thc1006/sch001-108platform/main/README.md\nhttps://thc1006.github.io/sch001-108platform/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

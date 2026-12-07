@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recouMPjmiJZLGE4I",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：試算退休需要存多少錢的網頁工具\n 給誰、解決什麼：想知道自己退休要準備多少錢的人\n 怎麼運作：選保守、中間或樂觀情境，再調整生活費、勞保、長照等數字算出金額\n 討論在哪裡：不明",
+      "to": "做什麼：試算退休需要存多少錢的網頁工具\n給誰、解決什麼：想知道自己退休要準備多少錢的人\n怎麼運作：選保守、中間或樂觀情境，再調整生活費、勞保、長照等數字算出金額\n討論在哪裡：作者在 Substack「退休研究室」發表作品的文章"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://retire-lab.pages.dev/target/",
+      "to": "https://retire-lab.pages.dev/target/\nhttps://potawang.substack.com/p/how-much-money-do-you-need-to-retire-in-taiwan"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

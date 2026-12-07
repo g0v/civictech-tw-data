@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec59fjJcZem8rAwO",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：遮住候選人身分、只看政見內容來選的小遊戲\n給誰、解決什麼：2026 縣市長選舉，蓋掉名字後只憑政見內容比較候選人\n怎麼運作：每輪一個議題，選完才翻牌；另列 2022 當選者政見與官方紀錄\n討論在哪裡：作者的 Threads 帳號，新城市與資料更新會發在那裡"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://blindvote.app/about\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

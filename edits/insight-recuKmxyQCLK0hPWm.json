@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recuKmxyQCLK0hPWm",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：在網頁上走一趟山路、學登山保命觀念的遊戲\n 給誰、解決什麼：明天要上山的人；行前決定會影響山上安全\n 怎麼運作：選山與角色上山，沿路互動答題，最後看本趟保命觀念總結\n 討論在哪裡：不明",
+      "to": "做什麼：在網頁上走一趟山路、學登山保命觀念的遊戲\n給誰、解決什麼：明天要上山的人；行前決定會影響山上安全\n怎麼運作：選山與角色上山，沿路互動答題，最後看本趟保命觀念總結\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://hiking.aimingdata.com/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://hiking.aimingdata.com/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

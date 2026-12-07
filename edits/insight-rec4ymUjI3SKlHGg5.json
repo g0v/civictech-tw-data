@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec4ymUjI3SKlHGg5",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：把台灣門牌地址轉成經緯度的查詢工具\n給誰、解決什麼：需要地址座標的人，資料來自 18 縣市公開的門牌資料\n怎麼運作：輸入地址查座標、給座標找最近門牌，或貼上地址清單批次比對\n討論在哪裡：歐噴 OpenFun 的 Facebook 粉專"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://taiwan-address.data.openfun.app/\nhttps://www.facebook.com/share/p/1EWRNjhtTY/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

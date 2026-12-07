@@ -1,0 +1,27 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec3wuqxqjEvrSi9w",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：重新改版開源群眾影像標註工具的計畫\n給誰、解決什麼：公民科學社群；為生態調查、汙染回報等影像議題收集分析資料\n怎麼運作：上傳照片後由社群標註、投票驗證，資料集可打包下載訓練 AI\n討論在哪裡：g0v Slack #gis_commutag_群眾標註地圖工具"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://g0v.hackmd.io/@Dong/CommuTag\nhttps://raw.githubusercontent.com/cooldongdong/CommuTag/master/README.md"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    },
+    {
+      "field": "slack channel",
+      "from": "",
+      "to": "gis_commutag_群眾標註地圖工具"
+    }
+  ]
+}

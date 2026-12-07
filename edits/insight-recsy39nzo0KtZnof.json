@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recsy39nzo0KtZnof",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：記錄 g0v 參與者成就與貢獻歷程的網站\n 給誰、解決什麼：g0v 社群的參與者；留下各自的參與與貢獻紀錄\n 怎麼運作：參與者建立個人頁，寫下自我介紹與關注領域，首頁列出最新使用者\n 討論在哪裡：不明",
+      "to": "做什麼：記錄 g0v 參與者成就與貢獻歷程的網站\n給誰、解決什麼：g0v 社群的參與者；留下各自的參與與貢獻紀錄\n怎麼運作：參與者建立個人頁，寫下自我介紹與關注領域，首頁列出最新使用者\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://badge.g0v.tw/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://badge.g0v.tw/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

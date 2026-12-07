@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec5g41rl4sQusKs1",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：查詢選區候選人登記資料與政見的網站\n給誰、解決什麼：選民；查到自己選區每位候選人的官方登記資料與政見\n怎麼運作：用定位或選縣市、區、里找到選區，看候選人名單與選舉公報政見\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://aic368.com/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

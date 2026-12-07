@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recwHZT8o0zVnLocv",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：批次計算大眾運輸通勤路線與交通費的網頁\n 給誰、解決什麼：要計算替代役等人員交通費的單位；手算數百筆地址費時\n 怎麼運作：上傳編號、姓名、地址的表格，自動找最省時路線與票價，匯出 CSV 或 Excel\n 討論在哪裡：不明",
+      "to": "做什麼：批次計算大眾運輸通勤路線與交通費的網頁\n給誰、解決什麼：要計算替代役等人員交通費的單位；手算數百筆地址費時\n怎麼運作：上傳編號、姓名、地址的表格，自動找最省時路線與票價，匯出 CSV 或 Excel\n討論在哪裡：作者在 Facebook 發表作品的影片貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://sweet-app-portal.lovable.app/\n https://www.facebook.com/share/v/1Gocjn3oHe/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://sweet-app-portal.lovable.app/\nhttps://www.facebook.com/share/v/1Gocjn3oHe/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

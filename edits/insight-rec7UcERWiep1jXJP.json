@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec7UcERWiep1jXJP",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：臺大數位人文研究中心規劃的人文研究平台\n給誰、解決什麼：人文學者；建置個人雲端資料庫，整理、使用與分析研究材料\n怎麼運作：把個人文本做格式轉換、標記建庫、探勘分析，並做視覺化與地圖整合\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://docusky.org.tw/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

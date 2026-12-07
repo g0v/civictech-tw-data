@@ -1,0 +1,17 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recpRhQioDIfvhJXE",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：營造業職業安全衛生法規與管理的知識圖譜\n 給誰、解決什麼：關心營造業職安衛的人；把相關法規與管理概念串起來查\n 怎麼運作：依承攬、施工、源頭管理等分類瀏覽條目，點節點循連結看相關條目\n 討論在哪裡：作者分享在 Facebook 社團「營造業職安衛科技應用筆記」的貼文",
+      "to": "做什麼：營造業職業安全衛生法規與管理的知識圖譜\n給誰、解決什麼：關心營造業職安衛的人；把相關法規與管理概念串起來查\n怎麼運作：依承攬、施工、源頭管理等分類瀏覽條目，點節點循連結看相關條目\n討論在哪裡：作者分享在 Facebook 社團「營造業職安衛科技應用筆記」的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://osh-wiki-knowledge.alanleetw.chatgpt.site/\n https://www.facebook.com/groups/753980442028763/permalink/2263569381069854/",
+      "to": "https://osh-wiki-knowledge.alanleetw.chatgpt.site/\nhttps://www.facebook.com/groups/753980442028763/permalink/2263569381069854/"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recB7fFAxffZXdSaw",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：把台語做成會出聲牌仔的學台語工具\n給誰、解決什麼：台語完全不會、會聽不會講到台語老師，想學歌或用台語說故事的人\n怎麼運作：輸入想講的台語，做成會出聲的方塊；也能查一個詞的不同講法\n討論在哪裡：Threads 帳號「taigicubes」"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://taigicubes.com/sponsor\nhttps://taigicubes.com/\nhttps://www.threads.com/@taigicubes"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

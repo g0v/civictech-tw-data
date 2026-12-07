@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec6pLvj1zZLNo4JY",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：版塊設計建立、蒐集台灣競選設計與民眾政策的平台\n給誰、解決什麼：公眾；整理民眾的問題與期待，讓候選人與執政者看見\n怎麼運作：依地區、年份、職稱瀏覽競選設計並投票；也能提出問題、分享政策\n討論在哪裡：政治設計 Politics Design 的 Facebook 粉專"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://politicsdesign.tw/gallery\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://www.facebook.com/PoliticsDesign.tw/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

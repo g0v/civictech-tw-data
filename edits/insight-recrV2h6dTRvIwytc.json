@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recrV2h6dTRvIwytc",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：導入移動機器人時，場域環境要注意事項的指引\n 給誰、解決什麼：導入移動機器人的場域使用者與廠商；減少部署時的障礙\n 怎麼運作：免費下載英文版 PDF，照建築空間等檢核點與廠商討論導入事項\n 討論在哪裡：不明",
+      "to": "做什麼：導入移動機器人時，場域環境要注意事項的指引\n給誰、解決什麼：導入移動機器人的場域使用者與廠商；減少部署時的障礙\n怎麼運作：免費下載英文版 PDF，照建築空間等檢核點與廠商討論導入事項\n討論在哪裡：AMRA 自主移動機器人聯盟的 Facebook 粉專"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://www.amr-alliance.org/amra-300/\n https://www.facebook.com/share/v/1FTSzYGEZC/",
+      "to": "https://www.amr-alliance.org/amra-300/\nhttps://www.facebook.com/share/v/1FTSzYGEZC/\nhttps://www.facebook.com/AMRAlliance.TW/"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

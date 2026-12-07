@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec4w2gO2HPMtw6KN",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：貼上台語文章，邊讀邊看臺羅、查解釋、聽發音\n給誰、解決什麼：讀台語文章時不知道怎麼唸、意思是什麼\n怎麼運作：貼文章按開始閱讀，自動標臺羅與詞性，點詞看教育部辭典釋義、聽發音\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://taigireadassist.naer.site/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

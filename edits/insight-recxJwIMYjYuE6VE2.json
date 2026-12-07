@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recxJwIMYjYuE6VE2",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：準備社工師國考的免費網頁練習工具\n 給誰、解決什麼：準備社工師國考的人，用零碎時間刷考古題、補弱點\n 怎麼運作：手機瀏覽器開啟後加到主畫面，練歷屆考題、模擬考，錯題自動留下\n 討論在哪裡：不明",
+      "to": "做什麼：準備社工師國考的免費網頁練習工具\n給誰、解決什麼：準備社工師國考的人，用零碎時間刷考古題、補弱點\n怎麼運作：手機瀏覽器開啟後加到主畫面，練歷屆考題、模擬考，錯題自動留下\n討論在哪裡：作者發表在 Facebook 粉專「飽螺的社工甘苦便條紙」的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://paulchen01.github.io/goodasocialworker/\n https://www.facebook.com/swbao/posts/pfbid031oQtuvLsHBBUdk9qtunad8qLWnABR4R6kymUB9qc5EaoVtGRxYiYieGjWqSRx7Lnl",
+      "to": "https://paulchen01.github.io/goodasocialworker/\nhttps://www.facebook.com/swbao/posts/pfbid031oQtuvLsHBBUdk9qtunad8qLWnABR4R6kymUB9qc5EaoVtGRxYiYieGjWqSRx7Lnl"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

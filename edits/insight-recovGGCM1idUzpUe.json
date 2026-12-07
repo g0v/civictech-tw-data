@@ -1,0 +1,17 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recovGGCM1idUzpUe",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：為外國人設計的注音符號學習網頁\n 給誰、解決什麼：想學注音的在台外國人，或要複習注音的小孩\n 怎麼運作：在網頁上聽發音、看筆畫順序動畫，並做聽力測驗練習\n 討論在哪裡：發起人在 Threads 貼文徵求錯誤回報與建議",
+      "to": "做什麼：為外國人設計的注音符號學習網頁\n給誰、解決什麼：想學注音的在台外國人，或要複習注音的小孩\n怎麼運作：在網頁上聽發音、看筆畫順序動畫，並做聽力測驗練習\n討論在哪裡：發起人在 Threads 貼文徵求錯誤回報與建議"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://www.threads.com/@yui.uiuxrookie/post/DYo2x_zke1V\n https://zhuyin-learning.vercel.app/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://www.threads.com/@yui.uiuxrookie/post/DYo2x_zke1V\nhttps://zhuyin-learning.vercel.app/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rectBHEPnM9IfYbhX",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：操作黑冠麻鷺走回地瓜宮的網頁遊戲\n 給誰、解決什麼：一般玩家；認識黑冠麻鷺面對遊蕩犬貓、人類干擾與路殺的困境\n 怎麼運作：踩鼓點操作，吃蚯蚓、召集同伴、裝成樹枝，闖過三關\n 討論在哪裡：不明",
+      "to": "做什麼：操作黑冠麻鷺走回地瓜宮的網頁遊戲\n給誰、解決什麼：一般玩家；認識黑冠麻鷺面對遊蕩犬貓、人類干擾與路殺的困境\n怎麼運作：踩鼓點操作，吃蚯蚓、召集同伴、裝成樹枝，闖過三關\n討論在哪裡：作者在 Facebook 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://3d.brade-hu.workers.dev/game/\n https://www.facebook.com/share/p/1BH48tDDSC/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://3d.brade-hu.workers.dev/game/\nhttps://www.facebook.com/share/p/1BH48tDDSC/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

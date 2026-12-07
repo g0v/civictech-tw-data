@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "reczDKMXXsKIwPCFd",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：推動多元性別平權的協會，發布彩虹選民投票指南\n 給誰、解決什麼：關心性別平權的選民；想知道哪些候選人支持性別友善\n 怎麼運作：在 PrideWatch 頁面查看表態支持性別友善的候選人\n 討論在哪裡：不明",
+      "to": "做什麼：推動多元性別平權的協會，發布彩虹選民投票指南\n給誰、解決什麼：關心性別平權的選民；想知道哪些候選人支持性別友善\n怎麼運作：在 PrideWatch 頁面查看表態支持性別友善的候選人\n討論在哪裡：彩虹平權大平台的 Facebook 粉專"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://equallove.tw/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://equallove.tw/\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://www.facebook.com/equallovetw"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

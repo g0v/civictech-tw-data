@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recoptoX3DWMdb2Z8",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：學校用 AI 與 Google 工具做行政的教材\n 給誰、解決什麼：學校行政承辦人；公文、期限與成果資料散落各處\n 怎麼運作：填 Google 表單建立行政專案，自動建資料夾、待辦表與行事曆提醒\n 討論在哪裡：不明",
+      "to": "做什麼：學校用 AI 與 Google 工具做行政的教材\n給誰、解決什麼：學校行政承辦人；公文、期限與成果資料散落各處\n怎麼運作：填 Google 表單建立行政專案，自動建資料夾、待辦表與行事曆提醒\n討論在哪裡：作者在 Facebook 發表作品的貼文"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://raw.githubusercontent.com/mihozip/google-workspace-admin-project-workflow/main/README.md",
+      "to": "https://raw.githubusercontent.com/mihozip/google-workspace-admin-project-workflow/main/README.md\nhttps://www.facebook.com/albert.peng.56/posts/pfbid025EPpRAjJMrAWNcwdEHY5CYh8K8sZnH7gxDT9MQqKtZ53yR7SPPKyz2BVjTxcLL33l"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

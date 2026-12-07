@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recr7RAYkd9Z8o8L5",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：整理補助申請、經費核銷與組織經營的線上手冊\n 給誰、解決什麼：地方工作者；處理提案、經費、組織與行政上的難題\n 怎麼運作：依問題或學習路徑查詢詞條，也能玩行政技能情境闖關測驗\n 討論在哪裡：不明",
+      "to": "做什麼：整理補助申請、經費核銷與組織經營的線上手冊\n給誰、解決什麼：地方工作者；處理提案、經費、組織與行政上的難題\n怎麼運作：依問題或學習路徑查詢詞條，也能玩行政技能情境闖關測驗\n討論在哪裡：網站的「讀者留言與建議」頁；牛犁協會的 Facebook 粉專「山下線」"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://guide.mountcounty.com/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://guide.mountcounty.com/\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://guide.mountcounty.com/about/\nhttps://guide.mountcounty.com/feedback/\nhttps://www.facebook.com/mountcounty"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

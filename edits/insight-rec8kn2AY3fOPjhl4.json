@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec8kn2AY3fOPjhl4",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：民間團體自行估算減碳效益的指引\n給誰、解決什麼：民間團體；自己估算行動帶來多少減碳效益\n怎麼運作：照目的、標的、邊界、活動清單、數據、係數、計算、揭露八步估算\n討論在哪裡：主辦單位工研院「懂能源」的 Facebook 粉專"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://drive.google.com/drive/folders/1NVpcrYOmhX9jnLmO547h2FFO8cKsiNHR\nhttps://www.facebook.com/DENDoENergy/posts/pfbid02yE2B5EEkauFMtcHKxsNcgUL1ke8ZeX5Vtiu3LmNHrhLfyFnUVSHNioGgXw5ojSZjl?locale=zh_TW\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recsMU9zBiX5pBD2A",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：公視推出的網路交友情境互動遊戲\n 給誰、解決什麼：12 歲以上的青少年；體驗網路交友的風險，學會保護自己\n 怎麼運作：扮演剛失戀的高中生用交友軟體聊天，依選擇走向不同結局\n 討論在哪裡：不明",
+      "to": "做什麼：公視推出的網路交友情境互動遊戲\n給誰、解決什麼：12 歲以上的青少年；體驗網路交友的風險，學會保護自己\n怎麼運作：扮演剛失戀的高中生用交友軟體聊天，依選擇走向不同結局\n討論在哪裡：公視《青春發言人》的 Facebook 粉絲專頁"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://youth-news.pts.org.tw/onlinedating/\n https://kikinote.net/162794",
+      "to": "https://youth-news.pts.org.tw/onlinedating/\nhttps://kikinote.net/162794\nhttps://www.facebook.com/ptsyouthnews"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

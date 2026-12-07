@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec4K1jss8poQV4ME",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：台灣斷網時數位服務能否運作的情境與備援劇本\n給誰、解決什麼：服務放在台灣，名稱解析、憑證等仍仰賴國外，海纜斷了就可能掛\n怎麼運作：分三級斷網情境，點選故障樹地圖看共同依賴，再照備援做法自行演練\n討論在哪裡：CRC 賽伯格韌性實驗室的 Facebook 粉專"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://crcolab.art/pub/net-resil-report-2026/\nhttps://www.facebook.com/permalink.php?story_fbid=pfbid02wAsL5mRdLY7iEbsfuc92vHRmXnvjKqQqHZNx6mgBVZstuqoH9Qf2Etr8yVLYg6Pgl&id=61587673071547\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-01"
+    }
+  ]
+}

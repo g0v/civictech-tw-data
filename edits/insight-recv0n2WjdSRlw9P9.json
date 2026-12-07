@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recv0n2WjdSRlw9P9",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：集中山區路況、水源、營地資訊的地圖\n 給誰、解決什麼：準備上山的山友；散在各社群的山況分享容易被淹沒、難搜集\n 怎麼運作：山友在點位回報水源、崩塌、封鎖等狀況；網頁行前查，App 可離線回報\n 討論在哪裡：不明",
+      "to": "做什麼：集中山區路況、水源、營地資訊的地圖\n給誰、解決什麼：準備上山的山友；散在各社群的山況分享容易被淹沒、難搜集\n怎麼運作：山友在點位回報水源、崩塌、封鎖等狀況；網頁行前查，App 可離線回報\n討論在哪裡：Facebook 粉專「山閲」"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://ranger.suann.net/\n https://data.civictech.tw/v0/tech/projects.json",
+      "to": "https://ranger.suann.net/\nhttps://data.civictech.tw/v0/tech/projects.json\nhttps://www.facebook.com/suann.net"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

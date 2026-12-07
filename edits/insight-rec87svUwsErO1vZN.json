@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec87svUwsErO1vZN",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：民眾拍照回報河川異常的平台\n給誰、解決什麼：死魚、水變色、斷流常只有路人看得到，單次目擊容易被當成偶發\n怎麼運作：手機拍照、標位置、選類型送出；檢核後公開在地圖，每年整理成報告\n討論在哪裡：主辦單位「川流之島流域學校」的 Facebook 粉專"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://doriver.com.tw/riverwatch/\nhttps://www.facebook.com/permalink.php?story_fbid=pfbid02PV5sAPW7Hn43vs9ioTxzz33RcJVdKKAU3CvQ4azq8ziPdrVAsCR422dnTcLFKZHRl&id=100064190973605"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

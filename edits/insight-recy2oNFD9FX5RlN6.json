@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recy2oNFD9FX5RlN6",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：籽樂教育的兒童社會情緒學習（SEL）服務\n 給誰、解決什麼：家長與老師；理解孩子情緒行為背後的原因，陪孩子適性成長\n 怎麼運作：用數位檢測了解孩子情緒與能力，搭配日常教案、學習單與情緒日記\n 討論在哪裡：不明",
+      "to": "做什麼：籽樂教育的兒童社會情緒學習（SEL）服務\n給誰、解決什麼：家長與老師；理解孩子情緒行為背後的原因，陪孩子適性成長\n怎麼運作：用數位檢測了解孩子情緒與能力，搭配日常教案、學習單與情緒日記\n討論在哪裡：籽樂教育的 Facebook 粉絲專頁"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://sel.keedle.org/\n https://keedle.org/",
+      "to": "https://sel.keedle.org/\nhttps://keedle.org/\nhttps://www.facebook.com/keedle.edu"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}

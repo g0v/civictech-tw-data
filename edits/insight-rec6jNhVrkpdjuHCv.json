@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec6jNhVrkpdjuHCv",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：推送六張犁附近生活消息的通知服務\n給誰、解決什麼：只接收想知道的六張犁在地消息，有消息才通知\n怎麼運作：挑 YouBike、施工交通、停水停電等主題訂閱，用 LINE 接收通知\n討論在哪裡：不明"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://yb75.serveirc.com/quiet-radar/plaza?user=%F0%9F%93%A1%E5%85%AD%E5%BC%B5%E7%8A%81%E7%94%9F%E6%B4%BB%E9%9B%B7%E9%81%94&category=&search=&f\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

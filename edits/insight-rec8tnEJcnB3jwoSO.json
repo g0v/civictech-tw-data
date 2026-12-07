@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rec8tnEJcnB3jwoSO",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "",
+      "to": "做什麼：環境部 LINE 官方帳號的河川廢棄物通報\n給誰、解決什麼：經過河邊或河川步道，看到岸邊或水面堆積廢棄物的民眾\n怎麼運作：拍照後在環境部 LINE 官方帳號的便民服務點選，分享定位、上傳照片\n討論在哪裡：主辦單位「環境部」的 Facebook 粉專"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "",
+      "to": "https://www.facebook.com/share/p/1Cgtakzogr/\nhttps://data.civictech.tw/v0/tech/projects.json"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "",
+      "to": "2026-12-07"
+    }
+  ]
+}

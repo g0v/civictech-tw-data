@@ -1,0 +1,22 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "rectXZL8aTwLcYDKt",
+  "changes": [
+    {
+      "field": "AI insight",
+      "from": "做什麼：用 AI 整理歷年各級法院裁判書的研究平台\n 給誰、解決什麼：法學研究者與實務工作者；快速找到所需判決、做量化實證研究\n 怎麼運作：用統計圖表篩選案件，以關鍵字或案情描述找相似判決，並做標註筆記\n 討論在哪裡：不明",
+      "to": "做什麼：用 AI 整理歷年各級法院裁判書的研究平台\n給誰、解決什麼：法學研究者與實務工作者；快速找到所需判決、做量化實證研究\n怎麼運作：用統計圖表篩選案件，以關鍵字或案情描述找相似判決，並做標註筆記\n討論在哪裡：作者在 udn 部落格發表作品的文章"
+    },
+    {
+      "field": "AI insight sources",
+      "from": "https://hssai-verdictstudy.phys.nthu.edu.tw",
+      "to": "https://hssai-verdictstudy.phys.nthu.edu.tw\nhttps://blog.udn.com/dawweiwang/192800996"
+    },
+    {
+      "field": "AI insight generated",
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
+}
