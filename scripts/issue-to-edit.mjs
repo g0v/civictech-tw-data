@@ -224,9 +224,26 @@ async function handleNew(issue, projects) {
   if (f.note) lines.push(`**補充說明**（不會寫進資料庫）：${f.note.replace(/\n+/g, ' ').slice(0, 1000)}`, '');
   lines.push(
     '---',
-    '合併前可以在這個 PR 補上標籤與 AI 介紹（`AI insight`、`AI insight sources`、`AI insight generated`），直接加進同一份申請檔。',
-    '合併後會填進專案表的一筆空白列，寫進哪一筆會留言在這個 PR 上；下週一同步後出現在 civictech.tw。',
-    '不採用的話直接關掉這個 PR。', '', `Closes #${issue.number}`,
+    '### 給管理員',
+    '',
+    `- **要補標籤或 AI 介紹**：到 **Files changed**，在 \`edits/issue-${issue.number}.json\` 右上角的「⋯」選 **Edit file**，把下面幾項加進 \`changes\` 陣列（不需要的刪掉），commit 到這個分支。`,
+    '  補過之後，投稿人再改 issue 也不會蓋掉你的修改，機器人會改成在 issue 留言。',
+    '- **合併**：寫進專案表 Grid view 由上往下第一個空白列，寫進哪一筆會留言在這個 PR；下週一同步後出現在 civictech.tw。',
+    '- **不採用**：直接關掉這個 PR。',
+    '',
+    '<details><summary>要加進 changes 的格式</summary>',
+    '',
+    '```json',
+    '{ "field": "標籤", "from": null, "to": ["預算決算", "對策_視覺化 / 易讀版 / 儀表板"] },',
+    '{ "field": "AI insight", "from": null, "to": "做什麼：…\\n給誰、解決什麼：…\\n怎麼運作：…\\n討論在哪裡：…" },',
+    '{ "field": "AI insight sources", "from": null, "to": "https://…\\nhttps://…" },',
+    '{ "field": "AI insight generated", "from": null, "to": "YYYY-MM-DD" }',
+    '```',
+    '',
+    '標籤要用標籤表上的完整名稱；換行寫成 `\\n`；前一項的結尾要補逗號。',
+    '',
+    '</details>',
+    '', `Closes #${issue.number}`,
   );
 
   return {

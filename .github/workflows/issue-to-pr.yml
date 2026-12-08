@@ -2,7 +2,8 @@ name: 修改／新增專案的 issue 轉成 PR
 
 # civictech.tw 專案頁的「建議修改」會開一張帶表單的 issue（.github/ISSUE_TEMPLATE/edit-project.yml），
 # 這裡把它轉成一份修改申請 edits/issue-{編號}.json、開 PR，並在 issue 留言附上 PR。
-# 管理員合併 PR 後，apply-edits.yml 寫回 Airtable。issue 被修改時重跑一次，PR 跟著更新。
+# 管理員合併 PR 後，apply-edits.yml 寫回 Airtable。issue 被修改時重跑一次，PR 跟著更新；
+# 但管理員已經在 PR 上推過 commit 的話就不覆蓋，改成留言。
 # 「新增專案」（new-project.yml）走同一條路，寫回時填進專案表的空白列。
 #
 # 安全：issue 的內容是任何人都能寫的。它只會被 scripts/issue-to-edit.mjs 當資料讀（白名單欄位、驗證格式），
@@ -46,9 +47,21 @@ jobs:
             exit 0
           fi
           branch="issue-$NUMBER"
+          bot='41898282+github-actions[bot]@users.noreply.github.com'
+          # 管理員可能已經在 PR 上補了標籤或 AI 介紹。這時投稿人再改 issue，下面的 force push 會把它整個蓋掉，
+          # 所以分支上只要有機器人以外的 commit，就不重新產生，改成留言請管理員手動合進去
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+            others=$(gh api "repos/$GITHUB_REPOSITORY/compare/main...$branch" \
+              --jq "[.commits[] | select(.commit.author.email != \"$bot\")] | length")
+            if [ "$others" != "0" ]; then
+              pr=$(gh pr list --head "$branch" --state open --json number --jq '.[0].number // empty')
+              gh issue comment "$NUMBER" --body "issue 的內容有更新，但 ${pr:+PR #$pr }已經有管理員改過，為了不蓋掉那些修改，這次沒有自動套用。請管理員對照這張 issue，手動更新 \`edits/issue-$NUMBER.json\`。"
+              exit 0
+            fi
+          fi
           git checkout -B "$branch"
           jq -r '.files[]' issue-result.json | xargs git add --
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+          git -c user.name='github-actions[bot]' -c user.email="$bot" \
             commit -m "$(jq -r .title issue-result.json)" -m "由 #$NUMBER 自動產生"
           git push --force origin "$branch"
           jq -r .body issue-result.json > body.md
