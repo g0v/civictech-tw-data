@@ -17,6 +17,13 @@
  * 寫入前先比對 Airtable 現值是否仍等於 from。不相等代表申請送出後有人直接在 Airtable 改過，
  * 整份不寫（不做部分寫入），由人決定。
  *
+ * 新增專案：不帶 record、改帶 "create": true，from 一律是 null。
+ * 這個 base 的筆數遠超過免費方案上限（2026-12-07 量到 9,754 筆，上限 1,000），不能真的新增一列，
+ * 所以改成「找一筆空白列填進去」：專案表裡有 211 筆 2026-05-02 匯入時留下的空白列（只有公式欄位有值）。
+ * 已經有同名專案時，當成同一份申請重跑、就寫那一筆，不會再佔一列。
+ *
+ * 關聯欄位只開放「影響力類別」「標籤」，to 寫選項名稱的陣列，例如 ["19-新聞訊息與媒體識讀"]。
+ *
  * 用法：
  *   AIRTABLE_WRITE_PAT=patXXX node scripts/apply-edit.mjs edit.json            ← 只比對，不寫
  *   AIRTABLE_WRITE_PAT=patXXX node scripts/apply-edit.mjs edit.json --apply    ← 真的寫
@@ -36,6 +43,11 @@ const BASES = {
 
 // 只開放純文字欄位。關聯、選項、附件的寫入格式各不相同，也比較容易一改就壞，等這條路跑順再說
 const EDITABLE_TYPES = new Set(['singleLineText', 'multilineText', 'url', 'email']);
+// 例外：這兩個關聯欄位的選項是固定清單，用名稱對應 record id 不容易出錯（2026-12-07，新增專案要填分類）
+const LINK_FIELDS = new Set(['影響力類別', '標籤']);
+// 算出來的欄位。判斷「空白列」時不看它們：空白列的 record_id、match 這類公式欄位一定有值
+const COMPUTED_TYPES = new Set(['formula', 'rollup', 'count', 'lookup', 'multipleLookupValues', 'autoNumber',
+  'createdTime', 'lastModifiedTime', 'createdBy', 'lastModifiedBy', 'button', 'aiText']);
 
 const API = 'https://api.airtable.com/v0';
 const PAT = process.env.AIRTABLE_WRITE_PAT;
@@ -64,6 +76,57 @@ async function api(method, url, body) {
 
 // Airtable 回傳時會省略空欄位，所以「沒有這個 key」「null」「空字串」視為同一件事
 const norm = (v) => (v == null || v === '' ? null : v);
+// 關聯欄位比的是「選項名稱的集合」：順序不算，空陣列等於沒填
+const normNames = (v) => (!Array.isArray(v) || v.length === 0 ? null : JSON.stringify(v.map((s) => String(s).trim()).sort()));
+
+async function listAll(baseId, tableId, query = '') {
+  const out = [];
+  let offset;
+  do {
+    const page = await api('GET', `${API}/${baseId}/${tableId}?pageSize=100&returnFieldsByFieldId=true${query}${offset ? `&offset=${offset}` : ''}`);
+    out.push(...page.records);
+    offset = page.offset;
+  } while (offset);
+  return out;
+}
+
+// 關聯表的「名稱 ↔ record id」。名稱重複的選項不給用，免得對到錯的那一個
+async function linkIndex(baseId, tables, field) {
+  const linked = tables.find((t) => t.id === field.options.linkedTableId);
+  const records = await listAll(baseId, linked.id, `&fields%5B%5D=${linked.primaryFieldId}`);
+  const byId = new Map(), byName = new Map(), dup = new Set();
+  for (const r of records) {
+    const name = String(r.fields[linked.primaryFieldId] ?? '').trim();
+    byId.set(r.id, name);
+    if (byName.has(name)) dup.add(name);
+    byName.set(name, r.id);
+  }
+  for (const d of dup) byName.delete(d);
+  return { byId, byName };
+}
+
+// 新增專案要寫進哪一列：已經有同名的就用那一筆（重跑），否則挑最早的空白列
+async function pickRow(baseId, table, changes) {
+  const primary = table.fields.find((f) => f.id === table.primaryFieldId);
+  const name = changes.find((c) => c.field.id === primary.id)?.to;
+  if (!name) fail(`新增專案一定要填「${primary.name}」`);
+  const records = await listAll(baseId, table.id);
+
+  const same = records.filter((r) => String(r.fields[primary.id] ?? '').trim() === name.trim());
+  if (same.length > 1) fail(`已經有 ${same.length} 筆叫「${name}」的專案，不知道該寫哪一筆`);
+  if (same.length === 1) {
+    console.log(`已經有叫「${name}」的專案（${same[0].id}），當成同一份申請重跑，逐欄比對：\n`);
+    return same[0].id;
+  }
+
+  const editable = new Set(table.fields.filter((f) => !COMPUTED_TYPES.has(f.type)).map((f) => f.id));
+  const blank = records
+    .filter((r) => !Object.keys(r.fields).some((id) => editable.has(id)))
+    .sort((a, b) => a.createdTime.localeCompare(b.createdTime) || a.id.localeCompare(b.id));
+  if (!blank.length) fail('專案表沒有空白列了。免費方案不能新增列，要先清出空白列或升級方案');
+  console.log(`寫進空白列 ${blank[0].id}（還剩 ${blank.length - 1} 筆空白列）\n`);
+  return blank[0].id;
+}
 
 async function main() {
   if (!PAT) fail('缺少 AIRTABLE_WRITE_PAT 環境變數');
@@ -72,28 +135,43 @@ async function main() {
   const edit = JSON.parse(await readFile(editPath, 'utf8'));
   const baseId = baseOverride ?? BASES[edit.dataset];
   if (!baseId) fail(`不認得的 dataset：${edit.dataset}`);
-  if (!/^rec[A-Za-z0-9]{14}$/.test(edit.record ?? '')) fail(`record id 格式不對：${edit.record}`);
+  if (edit.create) {
+    if (edit.record) fail('新增專案的申請不該帶 record');
+  } else if (!/^rec[A-Za-z0-9]{14}$/.test(edit.record ?? '')) fail(`record id 格式不對：${edit.record}`);
   if (!Array.isArray(edit.changes) || edit.changes.length === 0) fail('changes 是空的');
 
   const { tables } = await api('GET', `${API}/meta/bases/${baseId}/tables`);
   const table = tables.find((t) => t.name === edit.table || t.id === edit.table);
   if (!table) fail(`base 裡找不到表：${edit.table}`);
 
-  const changes = edit.changes.map((c) => {
+  const changes = [];
+  for (const c of edit.changes) {
     const field = table.fields.find((f) => f.name === c.field || f.id === c.field);
     if (!field) fail(`表「${table.name}」裡找不到欄位：${c.field}`);
+    if (field.type === 'multipleRecordLinks' && LINK_FIELDS.has(field.name)) {
+      if (!Array.isArray(c.to) || !c.to.every((s) => typeof s === 'string')) fail(`欄位「${field.name}」的 to 必須是選項名稱的陣列`);
+      const link = await linkIndex(baseId, tables, field);
+      const ids = c.to.map((n) => link.byName.get(n.trim()) ?? fail(`「${field.name}」沒有叫「${n}」的選項（或有兩個同名的）`));
+      changes.push({ field, link, from: normNames(c.from), to: normNames(c.to), write: ids });
+      continue;
+    }
     if (!EDITABLE_TYPES.has(field.type)) fail(`欄位「${field.name}」是 ${field.type}，目前不開放修改`);
     if (typeof c.to !== 'string') fail(`欄位「${field.name}」的 to 必須是字串`);
-    return { field, from: norm(c.from), to: norm(c.to) };
-  });
+    changes.push({ field, from: norm(c.from), to: norm(c.to), write: norm(c.to) });
+  }
 
+  const record = edit.create ? await pickRow(baseId, table, changes) : edit.record;
+  console.log(`→ record：${record}`);
   const current = await api(
     'GET',
-    `${API}/${baseId}/${table.id}/${edit.record}?returnFieldsByFieldId=true`,
+    `${API}/${baseId}/${table.id}/${record}?returnFieldsByFieldId=true`,
   );
 
   // 現值已經是 to 的欄位算已套用：同一份申請重跑（例如 Action 重試）不該被當成衝突
-  const nowOf = (c) => norm(current.fields[c.field.id]);
+  const valueOf = (fields, c) => (c.link
+    ? normNames((fields[c.field.id] ?? []).map((id) => c.link.byId.get(id) ?? id))
+    : norm(fields[c.field.id]));
+  const nowOf = (c) => valueOf(current.fields, c);
   const done = changes.filter((c) => nowOf(c) === c.to);
   const pending = changes.filter((c) => !done.includes(c));
   const conflicts = pending.filter((c) => nowOf(c) !== c.from);
@@ -117,14 +195,14 @@ async function main() {
   }
 
   // typecast 關掉：值不合欄位型別時寧可失敗，也不要 Airtable 自作主張轉型
-  const updated = await api('PATCH', `${API}/${baseId}/${table.id}/${edit.record}`, {
-    fields: Object.fromEntries(pending.map((c) => [c.field.id, c.to])),
+  const updated = await api('PATCH', `${API}/${baseId}/${table.id}/${record}`, {
+    fields: Object.fromEntries(pending.map((c) => [c.field.id, c.write])),
     returnFieldsByFieldId: true,
     typecast: false,
   });
 
   // 寫完讀回來核對，不拿「API 回 200」當成功
-  const mismatched = pending.filter((c) => norm(updated.fields[c.field.id]) !== c.to);
+  const mismatched = pending.filter((c) => valueOf(updated.fields, c) !== c.to);
   if (mismatched.length) {
     fail(`寫入後讀回的值不一致：${mismatched.map((c) => c.field.name).join('、')}`);
   }

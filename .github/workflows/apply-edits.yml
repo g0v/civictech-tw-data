@@ -60,7 +60,8 @@ jobs:
             set -e
             cat out.txt
             case $code in
-              0) ok=$((ok + 1)); echo "- ✅ \`$f\`" >> ok.md; continue ;;
+              # 新增專案寫進哪一列（空白列）事前不知道，附上 record id
+              0) ok=$((ok + 1)); echo "- ✅ \`$f\` $(grep -o 'record：rec[A-Za-z0-9]*' out.txt | head -1)" >> ok.md; continue ;;
               2) head="⚠️ \`$f\` 沒有寫入：申請送出後，Airtable 上的值被改過了。請到 Airtable 看過再決定。" ;;
               *) head="❌ \`$f\` 寫回失敗，請看 Actions 的紀錄。" ;;
             esac

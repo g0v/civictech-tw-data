@@ -1,5 +1,7 @@
 // 把「修改專案」的 issue（.github/ISSUE_TEMPLATE/edit-project.yml）轉成一份修改申請 edits/issue-{編號}.json，
 // 交給 workflow 開 PR。合併之後由 apply-edit.mjs 寫回 Airtable。
+// 「新增專案」的 issue（new-project.yml）走同一條路，申請檔帶 "create": true、不帶 record，
+// 寫回時填進專案表的空白列（見 apply-edit.mjs）。
 //
 // 申請裡記下每個欄位「申請時的值」（from），寫回時拿它跟 Airtable 比對，偵測期間有沒有人直接改過。
 // from 取自公開的鏡像（data.civictech.tw），不打 Airtable：這一步不需要任何 token，
@@ -26,11 +28,14 @@ const LABELS = {
   '專案代號': 'project_id', '專案名稱': 'name', '英文名稱': 'name_en', '簡介': 'intro',
   '官方網站': 'website', '原始碼': 'github', '專案文件': 'document', 'Facebook': 'facebook',
   '為什麼要改': 'reason',
+  // 新增專案的表單才有
+  'g0v Slack 頻道': 'slack', '影響力類別': 'categories', '補充說明': 'note',
 };
 // 表單欄位 → Airtable 欄位。apply-edit.mjs 另外會擋掉非純文字的欄位
 const TO_AIRTABLE = {
   name: 'project name', name_en: 'project name EN', intro: 'Intro',
   website: 'Website URL', github: 'github', document: 'document', facebook: 'Facebook Page Link',
+  slack: 'slack channel',
 };
 const URL_FIELDS = new Set(['website', 'github', 'document', 'facebook']);
 // civictech.tw 用這三個欄位算專案頁網址（civictech.tw 的 src/lib/projects.ts baseSlug）
@@ -61,8 +66,15 @@ function validate(f, errors) {
     } else if (URL_FIELDS.has(k)) {
       if (!/^https?:\/\/\S+$/.test(s)) errors.push(`「${FIELD_NAME[k]}」要以 http:// 或 https:// 開頭，現在是「${s}」`);
       else v[k] = s.slice(0, 500);
-    } else if (k === 'intro' || k === 'reason') {
+    } else if (k === 'intro' || k === 'reason' || k === 'note') {
       v[k] = s.slice(0, 2000);
+    } else if (k === 'slack') {
+      const ch = s.replace(/^#/, '');
+      if (!/^[^\s#,]{1,80}$/.test(ch)) errors.push(`「g0v Slack 頻道」只要填頻道名稱，現在是「${s}」`);
+      else v[k] = ch;
+    } else if (k === 'categories') {
+      // 複選下拉選單送來的是「a, b」。分類名稱裡只有全形頓號，不會被切開
+      v[k] = s.split(/,\s*/).map((c) => c.trim()).filter(Boolean);
     } else {
       v[k] = s.replace(/\s+/g, ' ').slice(0, 200);
     }
@@ -97,9 +109,72 @@ async function author(issue) {
 
 const show = (v) => (v == null || v === '' ? '（空）' : String(v).replace(/\|/g, '\\|').replace(/\n+/g, ' '));
 
+const normUrl = (u) => (u ?? '').trim().toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/\/+$/, '');
+
+// 跟 sync.mjs 的個資掃描同一組規則：那邊掃到沒審過的會讓整個同步失敗，所以合併前就要知道
+const hasPii = (text) => text.split(/\s+/).some((t) => !/https?:\/\//.test(t) && (EMAIL_RE.test(t) || PHONE_RE.test(t)));
+
+async function handleNew(issue, projects) {
+  const errors = [];
+  const f = validate(parseIssueBody(issue.body), errors);
+  if (!f.name) errors.push('缺少「專案名稱」');
+  if (!f.intro) errors.push('缺少「簡介」');
+
+  // 同名的直接擋：寫回時同名會被當成同一筆（重跑），等於改到別人的專案
+  const same = f.name && projects.records.find((r) => (r.fields['project name'] ?? '').trim().toLowerCase() === f.name.toLowerCase());
+  if (same) errors.push(`已經有叫「${same.fields['project name'].trim()}」的專案（\`${same.id}\`）。要更正它的資料，請從 civictech.tw 專案頁的「建議修改」進來`);
+  const known = new Set(projects.records.flatMap((r) => (r.fields['影響力類別'] ?? []).map((c) => c.name)));
+  for (const c of f.categories ?? []) if (!known.has(c)) errors.push(`不認得的影響力類別：「${c}」`);
+  if (errors.length) return { ok: false, errors };
+
+  const changes = Object.entries(TO_AIRTABLE)
+    .filter(([k]) => f[k])
+    .map(([k, field]) => ({ key: k, field, from: null, to: f[k] }));
+  if (f.categories?.length) changes.push({ key: 'categories', field: '影響力類別', from: null, to: f.categories });
+
+  const edit = {
+    dataset: 'tech',
+    table: 'project list',
+    create: true,
+    issue: issue.number,
+    changes: changes.map(({ field, from, to }) => ({ field, from, to })),
+  };
+
+  const lines = [`由 #${issue.number} 自動產生，送出的人：${await author(issue)}`, ''];
+  lines.push('| 欄位 | 值 |', '|---|---|');
+  for (const c of changes) lines.push(`| ${FIELD_NAME[c.key]} | ${show(Array.isArray(c.to) ? c.to.join('、') : c.to)} |`);
+  lines.push('');
+  const warn = [];
+  // 網址相同不一定是重複（同一個組織的 GitHub），所以只提醒
+  for (const k of ['website', 'github']) {
+    const hit = f[k] && projects.records.find((r) => normUrl(r.fields[TO_AIRTABLE[k]]) === normUrl(f[k]));
+    if (hit) warn.push(`「${FIELD_NAME[k]}」跟已收錄的「${hit.fields['project name']}」（\`${hit.id}\`）一樣，確認不是重複收錄。`);
+  }
+  const pii = changes.filter((c) => typeof c.to === 'string' && hasPii(c.to));
+  if (pii.length) {
+    warn.push(`「${pii.map((c) => FIELD_NAME[c.key]).join('、')}」裡有像 email 或電話的字串。**合併後同步的個資掃描會擋下整個匯出**，除非先把它加進 sync.mjs 的 PII_REVIEWED。`);
+  }
+  if (warn.length) lines.push('### 合併前請注意', '', ...warn.map((w) => `- ${w}`), '');
+  if (f.note) lines.push(`**補充說明**（不會寫進資料庫）：${f.note.replace(/\n+/g, ' ').slice(0, 1000)}`, '');
+  lines.push(
+    '---',
+    '合併前可以在這個 PR 補上標籤與 AI 介紹（`AI insight`、`AI insight sources`、`AI insight generated`），直接加進同一份申請檔。',
+    '合併後會填進專案表的一筆空白列，寫進哪一筆會留言在這個 PR 上；下週一同步後出現在 civictech.tw。',
+    '不採用的話直接關掉這個 PR。', '', `Closes #${issue.number}`,
+  );
+
+  return {
+    ok: true,
+    files: [[`edits/issue-${issue.number}.json`, edit]],
+    title: `新增：${f.name}`.slice(0, 120),
+    body: lines.join('\n'),
+  };
+}
+
 export async function handle(issue, projects) {
   const labels = (issue.labels ?? []).map((l) => (typeof l === 'string' ? l : l.name));
-  if (!labels.includes('修改專案')) return { ok: false, errors: ['這張 issue 沒有「修改專案」標籤'] };
+  if (labels.includes('新增專案')) return handleNew(issue, projects);
+  if (!labels.includes('修改專案')) return { ok: false, errors: ['這張 issue 沒有「修改專案」或「新增專案」標籤'] };
   const errors = [];
   const f = validate(parseIssueBody(issue.body), errors);
 
@@ -132,8 +207,7 @@ export async function handle(issue, projects) {
   if (changes.some((c) => SLUG_FIELDS.has(c.key))) {
     warn.push('改到名稱、英文名稱或原始碼網址，**civictech.tw 上這個專案頁的網址可能會跟著變**，舊連結會失效。');
   }
-  // 跟 sync.mjs 的個資掃描同一組規則：那邊掃到沒審過的會讓整個同步失敗，所以合併前就要知道
-  const pii = changes.filter((c) => c.to.split(/\s+/).some((t) => !/https?:\/\//.test(t) && (EMAIL_RE.test(t) || PHONE_RE.test(t))));
+  const pii = changes.filter((c) => hasPii(c.to));
   if (pii.length) {
     warn.push(`「${pii.map((c) => FIELD_NAME[c.key]).join('、')}」裡有像 email 或電話的字串。**合併後同步的個資掃描會擋下整個匯出**，除非先把它加進 sync.mjs 的 PII_REVIEWED。`);
   }
