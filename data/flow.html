@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>資料怎麼流動｜civictech.tw 開放資料</title>
+<meta name="description" content="civictech.tw 上的資料從哪裡來、送出之後會經過哪些步驟，以及現在有多少東西停在哪一步。">
+<script>
+  // 跟 civictech.tw 同一套：選過的優先，沒選過跟系統；在畫面出來前決定，免得閃一下
+  (function () {
+    var root = document.documentElement;
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    function stored() { try { return localStorage.getItem("theme"); } catch (e) { return null; } }
+    function apply() {
+      var s = stored();
+      root.dataset.theme = s === "light" || s === "dark" ? s : mq.matches ? "dark" : "light";
+    }
+    apply();
+    mq.addEventListener("change", apply);
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap">
+<style>
+  /* 色票與字體照 civictech.tw 的 src/styles/global.css，與首頁、/status 同一套。 */
+  :root{
+    --paper:#f4f7f7; --surface:#ffffff; --surface-2:#e9eff0;
+    --ink:#0f1a1d; --ink-2:#33434a; --ink-muted:#56676e;
+    --line:#dde5e7; --line-strong:#c6d2d5;
+    --accent:#0d5f74; --accent-soft:#e0eef1;
+    --good:#2f7d55; --warn:#c58a1a; --crit:#b6453c;
+    --font-sans:'Geist','PingFang TC','Noto Sans TC','Microsoft JhengHei',system-ui,sans-serif;
+    --font-mono:'Geist Mono','SF Mono',ui-monospace,monospace;
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){
+    --paper:#0e1319; --surface:#161d26; --surface-2:#1d2631;
+    --ink:#e8eef5; --ink-2:#c3ccd8; --ink-muted:#93a0b2;
+    --line:#263140; --line-strong:#35424f;
+    --accent:#2e9cb8; --accent-soft:#0f3340;
+    --good:#5fbf8a; --warn:#f2b94b; --crit:#ec7b70;
+    color-scheme:dark;
+  } }
+  :root[data-theme="dark"]{
+    --paper:#0e1319; --surface:#161d26; --surface-2:#1d2631;
+    --ink:#e8eef5; --ink-2:#c3ccd8; --ink-muted:#93a0b2;
+    --line:#263140; --line-strong:#35424f;
+    --accent:#2e9cb8; --accent-soft:#0f3340;
+    --good:#5fbf8a; --warn:#f2b94b; --crit:#ec7b70;
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);
+    font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--accent-soft);color:var(--ink)}
+  .topbar{border-bottom:1px solid var(--line);background:var(--surface)}
+  .topbar div{max-width:900px;margin:0 auto;padding:.85rem 16px;display:flex;
+    justify-content:space-between;align-items:center;gap:1rem;font-size:.85rem}
+  .brand{font-weight:600;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+  .brand span{color:var(--accent)}
+  .topbar nav{display:flex;align-items:center;gap:1.1rem}
+  .topbar nav a{color:var(--ink-2);text-decoration:none;white-space:nowrap}
+  .topbar nav a:hover,.topbar nav a[aria-current]{color:var(--accent)}
+  .icon-btn{display:inline-flex;align-items:center;justify-content:center;width:2.25rem;height:2.25rem;
+    margin:-.4rem -.35rem;border:0;border-radius:6px;background:transparent;color:var(--ink-muted);cursor:pointer;
+    transition:color .2s ease,background-color .2s ease}
+  .topbar nav a.icon-btn{color:var(--ink-muted)}
+  .icon-btn:hover,.topbar nav a.icon-btn:hover{color:var(--ink);background:var(--surface-2)}
+  .icon-sun{display:none}
+  html[data-theme="dark"] .icon-sun{display:block}
+  html[data-theme="dark"] .icon-moon{display:none}
+  html:not([data-theme]) .theme-toggle{display:none}
+  @media (max-width:560px){.topbar nav{gap:.8rem} .topbar nav .home{display:none}}
+  @media (max-width:420px){.topbar nav{gap:.7rem} .topbar div{gap:.5rem} .topbar nav a.icon-btn{display:none}}
+  main{max-width:900px;margin:0 auto;padding:40px 16px 80px}
+  h1,h2,h3{letter-spacing:-.02em;line-height:1.3;text-wrap:balance}
+  h1{font-size:1.75rem;font-weight:650;margin:0 0 .4rem}
+  h2{font-size:1.2rem;font-weight:650;margin:3.2rem 0 .3rem}
+  h3{font-size:1.02rem;font-weight:600;margin:0}
+  .lede{color:var(--ink-2);margin:0 0 2rem;text-wrap:pretty}
+  .note{color:var(--ink-muted);font-size:.85rem;margin:0 0 1rem;text-wrap:pretty}
+  a{color:var(--accent);text-decoration:none;text-underline-offset:3px}
+  a:hover{text-decoration:underline}
+  code{font-family:var(--font-mono);font-size:.86em;background:var(--surface-2);padding:.1em .35em;border-radius:4px}
+  .num{font-family:var(--font-mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+
+  /* ── 總覽：四站一條線 ── */
+  .pipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:1.2rem}
+  .node{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:10px;
+    padding:14px 14px 12px;display:flex;flex-direction:column;gap:.35rem}
+  .node.main{border-color:var(--accent);box-shadow:inset 0 3px 0 var(--accent)}
+  .node .role{font-size:.75rem;color:var(--ink-muted)}
+  .node .when{font-size:.8rem;color:var(--ink-2)}
+  .node .live-line{font-size:.78rem;color:var(--ink-muted);min-height:1.3em}
+  .node:not(:last-child)::after{content:"";position:absolute;right:-22px;top:28px;width:16px;height:16px;
+    border-top:2px solid var(--line-strong);border-right:2px solid var(--line-strong);transform:rotate(45deg)}
+  .node .out{font-size:.76rem;font-weight:600;color:var(--accent)}
+  .node .out::before{content:"→ "}
+  .entries{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.4rem;padding-top:.55rem;border-top:1px dashed var(--line)}
+  .entries .lbl{width:100%;font-size:.7rem;color:var(--ink-muted)}
+  .chip{display:inline-block;font-size:.76rem;line-height:1.5;background:var(--surface-2);border:1px solid var(--line);
+    border-radius:999px;padding:.05rem .55rem;color:var(--ink-2);text-decoration:none}
+  a.chip:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+  @media (max-width:760px){
+    .pipe{grid-template-columns:1fr;gap:34px}
+    .node:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-25px;margin-left:-8px;transform:rotate(135deg)}
+  }
+
+  /* ── 現在卡在哪 ── */
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:1rem}
+  .tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;
+    display:flex;flex-direction:column;gap:.2rem;color:inherit;text-decoration:none}
+  a.tile:hover{border-color:var(--accent);text-decoration:none}
+  .tile .k{font-size:.8rem;color:var(--ink-2)}
+  .tile .v{font-family:var(--font-mono);font-size:1.7rem;font-weight:500;line-height:1.15;letter-spacing:-.03em}
+  .tile .v small{font-family:var(--font-sans);font-size:.85rem;font-weight:500;letter-spacing:0;color:var(--ink-2);margin-left:.25rem}
+  .tile .m{font-size:.76rem;color:var(--ink-muted)}
+  .tile.warn{border-color:color-mix(in srgb,var(--warn) 60%,var(--line))}
+  .tile.warn .v{color:var(--warn)}
+  .tile.crit{border-color:color-mix(in srgb,var(--crit) 60%,var(--line))}
+  .tile.crit .v{color:var(--crit)}
+  .tile.ok .v{color:var(--good)}
+  .waiting{margin-top:1rem;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .waiting .row{display:grid;grid-template-columns:minmax(0,1fr) auto 4.5rem;gap:.4rem 1rem;align-items:baseline;
+    padding:.6rem 1rem;border-bottom:1px solid var(--line);font-size:.88rem}
+  .waiting .row:last-child{border-bottom:0}
+  .waiting .row .t{min-width:0;overflow-wrap:anywhere}
+  .waiting .row .s{font-size:.78rem;color:var(--ink-muted);white-space:nowrap}
+  .waiting .row .d{text-align:right;font-family:var(--font-mono);font-variant-numeric:tabular-nums;color:var(--ink-2);white-space:nowrap}
+  .waiting .row .d.old{color:var(--warn);font-weight:600}
+  .waiting .empty{padding:.9rem 1rem;color:var(--ink-muted);font-size:.88rem}
+  @media (max-width:560px){
+    .waiting .row{grid-template-columns:minmax(0,1fr) auto}
+    .waiting .row .s{grid-column:1;grid-row:2}
+    .waiting .row .d{grid-row:1/3;grid-column:2;align-self:center}
+  }
+  .status-line{font-size:.78rem;color:var(--ink-muted);margin-top:.7rem}
+  .status-line.err{color:var(--crit)}
+
+  /* ── 每一條路 ── */
+  .legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.8rem;color:var(--ink-2);margin:.8rem 0 0}
+  .legend span{display:inline-flex;align-items:center;gap:.4em}
+  .who{display:inline-flex;align-items:center;gap:.35em;font-size:.72rem;font-weight:600;color:var(--ink-2);
+    letter-spacing:.02em}
+  .who::before{content:"";width:.6em;height:.6em;border-radius:50%;background:var(--c,var(--ink-muted));flex:none}
+  .who.you{--c:var(--accent)} .who.bot{--c:var(--good)} .who.human{--c:var(--warn)}
+  .who.cron{--c:var(--ink-muted)} .who.none{--c:var(--crit)}
+  .route{margin-top:1.4rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;
+    scroll-margin-top:16px}
+  .route:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+  .route-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .8rem}
+  .route-head .no{font-family:var(--font-mono);font-size:.8rem;color:var(--ink-muted)}
+  .route .for{font-size:.86rem;color:var(--ink-2);margin:.25rem 0 0;text-wrap:pretty}
+  .route .meta{display:flex;flex-wrap:wrap;gap:.3rem .5rem;margin-top:.55rem;font-size:.8rem;color:var(--ink-muted)}
+  .route .meta b{font-weight:600;color:var(--ink-2)}
+  .steps{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:22px}
+  .step{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 11px;
+    display:flex;flex-direction:column;gap:.25rem}
+  .step:not(:last-child)::after{content:"";position:absolute;right:-16px;top:18px;width:9px;height:9px;
+    border-top:2px solid var(--line-strong);border-right:2px solid var(--line-strong);transform:rotate(45deg)}
+  .step.stuck{border-color:var(--crit);border-style:dashed}
+  .step .what{font-size:.9rem;font-weight:600;line-height:1.4}
+  .step .desc{font-size:.78rem;color:var(--ink-2);line-height:1.55;text-wrap:pretty}
+  .step .time{font-size:.74rem;color:var(--ink-muted);margin-top:auto;padding-top:.25rem}
+  .live{display:none;font-size:.76rem;line-height:1.45;border-radius:6px;padding:.25rem .45rem;
+    background:var(--accent-soft);color:var(--ink)}
+  .live.on{display:block}
+  .live.warn{background:color-mix(in srgb,var(--warn) 22%,transparent)}
+  .live.crit{background:color-mix(in srgb,var(--crit) 20%,transparent)}
+  .live.quiet{background:var(--surface-2);color:var(--ink-muted)}
+  .route .aside{margin:.8rem 0 0;font-size:.8rem;color:var(--ink-muted);text-wrap:pretty}
+  @media (max-width:760px){
+    .steps{grid-auto-flow:row;grid-auto-columns:auto;gap:14px}
+    .step:not(:last-child)::after{right:auto;left:22px;top:auto;bottom:-11px;transform:rotate(135deg)}
+  }
+  footer{margin-top:3.5rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-muted);font-size:.83rem}
+</style>
+</head>
+<body>
+<header class="topbar"><div><a class="brand" href="/">data.civictech<span>.tw</span></a>
+<nav><a href="/">資料 API</a><a href="/flow" aria-current="page">資料流動</a><a href="/status">運作狀況</a><a class="home" href="https://civictech.tw">回主站</a>
+<a class="icon-btn" href="https://github.com/g0v/civictech-tw-data" aria-label="GitHub 原始碼" title="GitHub 原始碼"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+<button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="切換淺色／深色模式"><svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></nav></div></header>
+
+<main>
+  <h1>資料怎麼流動</h1>
+  <p class="lede">civictech.tw 上的每一筆資料，都是從某個入口送進來、經過幾個步驟才出現在網站上。這一頁畫出每一條路，並顯示現在有多少東西停在哪一步。</p>
+
+  <!-- ── 總覽 ── -->
+  <h2 id="overview">一條主線，四個站</h2>
+  <p class="note">大部分資料都走這條線。底下的標籤是「從這一站進來」的入口，點了會跳到那條路的說明。</p>
+  <div class="pipe">
+    <div class="node main">
+      <span class="role">正本</span>
+      <h3>資料庫</h3>
+      <span class="when">管理員在 Airtable 維護，隨時都可能有人在改</span>
+      <span class="live-line" data-live="node-db"></span>
+      <span class="out">每週一 04:17 匯出到開放資料</span>
+      <div class="entries"><span class="lbl">從這裡進來</span>
+        <a class="chip" href="#new">推薦新專案</a><a class="chip" href="#edit">建議修改</a><a class="chip" href="#email">寄信</a>
+        <a class="chip" href="#issue">自己開 issue</a><a class="chip" href="#admin">管理員整理</a><a class="chip" href="#insight">AI 介紹</a>
+        <a class="chip" href="#science">公民科學清冊</a>
+      </div>
+    </div>
+    <div class="node">
+      <span class="role">開放資料</span>
+      <h3>data.civictech.tw</h3>
+      <span class="when">把資料庫匯出成任何人都能取用的 JSON</span>
+      <span class="live-line" data-live="node-open"></span>
+      <span class="out">每週一 05:00 拉進網站</span>
+      <div class="entries"><span class="lbl">從這裡進來</span>
+        <a class="chip" href="#aimonday">AI Monday 講題</a>
+      </div>
+    </div>
+    <div class="node">
+      <span class="role">網站</span>
+      <h3>civictech.tw</h3>
+      <span class="when">讀開放資料的快照蓋出每個專案頁</span>
+      <span class="live-line" data-live="node-site"></span>
+      <span class="out">網站更新後自動上傳給松鼠</span>
+      <div class="entries"><span class="lbl">從這裡進來</span>
+        <a class="chip" href="#wish">許願池</a>
+      </div>
+    </div>
+    <div class="node">
+      <span class="role">問答機器人</span>
+      <h3>黑客松鼠</h3>
+      <span class="when">網站右下角的問答機器人，讀的是網站上的專案與指引</span>
+      <span class="live-line">網站資料更新後幾分鐘內跟上</span>
+    </div>
+  </div>
+
+  <!-- ── 現在卡在哪 ── -->
+  <h2 id="now">現在停在半路的</h2>
+  <p class="note">打開這一頁時，向 GitHub 查詢的即時數字。等超過 7 天的會標成黃色。</p>
+  <div class="tiles" id="tiles">
+    <a class="tile" href="#issue" data-tile="unhandled"><span class="k">沒有流程接手的 issue</span><span class="v">…</span><span class="m">&nbsp;</span></a>
+    <a class="tile" href="#new" data-tile="review"><span class="k">等管理員審核的申請</span><span class="v">…</span><span class="m">&nbsp;</span></a>
+    <a class="tile" href="#edit" data-tile="formerr"><span class="k">表單內容要修改</span><span class="v">…</span><span class="m">&nbsp;</span></a>
+    <a class="tile" href="#wish" data-tile="wish"><span class="k">等社群看過的許願</span><span class="v">…</span><span class="m">&nbsp;</span></a>
+    <a class="tile" href="#admin" data-tile="sync"><span class="k">已進資料庫、等下次同步</span><span class="v">…</span><span class="m">&nbsp;</span></a>
+  </div>
+  <div class="waiting" id="waiting"><div class="empty">查詢中…</div></div>
+  <p class="status-line" id="status-line"></p>
+
+  <!-- ── 每一條路 ── -->
+  <h2 id="routes">九條進來的路</h2>
+  <p class="note">每一步標出是誰在做。人要做的步驟時間不固定，通常也是最容易卡住的地方。</p>
+  <div class="legend">
+    <span class="who you">你</span><span class="who bot">程式自動</span><span class="who human">要有人處理</span>
+    <span class="who cron">固定排程</span><span class="who none">沒有人負責</span>
+  </div>
+
+  <section class="route" id="new">
+    <div class="route-head"><span class="no">01</span><h3>推薦一個新專案</h3></div>
+    <p class="for">有 GitHub 帳號，知道一個還沒收錄的公民科技專案。自己的或別人的都可以。</p>
+    <div class="meta"><span><b>入口</b>　<a href="https://github.com/g0v/civictech-tw-data/issues/new?template=new-project.yml">GitHub 上的「新增專案」表單</a></span>
+      <span><b>多久上站</b>　管理員合併後，最慢 7 天</span></div>
+    <ol class="steps">
+      <li class="step"><span class="who you">你</span><span class="what">填表單</span>
+        <span class="desc">寫上專案名稱、簡介和連結，送出後會變成一張 issue。</span><span class="time">幾分鐘</span></li>
+      <li class="step"><span class="who bot">程式自動</span><span class="what">整理成新增申請</span>
+        <span class="desc">檢查欄位格式，沒問題就開一份申請（PR）；有問題會在 issue 上留言說哪裡要改。</span>
+        <span class="live" data-live="formerr-new"></span><span class="time">1 分鐘內</span></li>
+      <li class="step"><span class="who human">管理員</span><span class="what">審核、補上 AI 介紹</span>
+        <span class="desc">確認內容，補上四行專案介紹後合併。</span>
+        <span class="live" data-live="review-new"></span><span class="time">不固定</span></li>
+      <li class="step"><span class="who bot">程式自動</span><span class="what">寫進資料庫</span>
+        <span class="desc">合併後自動寫進資料庫，結果留言在申請上。</span>
+        <span class="live" data-live="apply"></span><span class="time">1 分鐘內</span></li>
+      <li class="step"><span class="who cron">固定排程</span><span class="what">每週一上站</span>
+        <span class="desc">清晨 04:17 同步到開放資料，05:00 更新網站，黑客松鼠接著跟上。</span>
+        <span class="live" data-live="next-weekly"></span><span class="time">最多等 7 天</span></li>
+    </ol>
+  </section>
+
+  <section class="route" id="edit">
+    <div class="route-head"><span class="no">02</span><h3>建議修改既有專案</h3></div>
+    <p class="for">看到專案頁上的名稱、簡介或連結有錯，或想補一句介紹。</p>
+    <div class="meta"><span><b>入口</b>　civictech.tw 專案頁的「建議修改」</span>
+      <span><b>多久上站</b>　管理員合併後，最慢 7 天</span></div>
+    <ol class="steps">
+      <li class="step"><span class="who you">你</span><span class="what">按「建議修改」</span>
+        <span class="desc">網站帶你到 GitHub，表單已經填好現在的值，只改要改的欄位。</span><span class="time">幾分鐘</span></li>
+      <li class="step"><span class="who bot">程式自動</span><span class="what">整理成修改申請</span>
+        <span class="desc">比對改了哪些欄位、開一份申請；格式有問題會留言請你修。</span>
+        <span class="live" data-live="formerr-edit"></span><span class="time">1 分鐘內</span></li>
+      <li class="step"><span class="who human">管理員</span><span class="what">審核、合併</span>
+        <span class="desc">看過修改內容沒問題就合併，不採用就關掉申請。</span>
+        <span class="live" data-live="review-edit"></span><span class="time">不固定</span></li>
+      <li class="step"><span class="who bot">程式自動</span><span class="what">寫回資料庫</span>
+        <span class="desc">寫入前先比對：你送出後若有人改過同一筆，整份不寫入，並留言說明。</span>
+        <span class="live" data-live="apply"></span><span class="time">1 分鐘內</span></li>
+      <li class="step"><span class="who cron">固定排程</span><span class="what">每週一上站</span>
+        <span class="desc">清晨 04:17 同步到開放資料，05:00 更新網站。</span>
+        <span class="live" data-live="next-weekly"></span><span class="time">最多等 7 天</span></li>
+    </ol>
+    <p class="aside">表單能改的欄位：名稱、英文名稱、簡介、官網、原始碼、專案文件、Facebook。AI 介紹不能從表單改，請在 GitHub 開 issue 並附上正確的來源。</p>
+  </section>
+
+  <section class="route" id="email">
+    <div class="route-head"><span class="no">03</span><h3>沒有 GitHub 帳號：寄信</h3></div>
+    <p class="for">想新增或修改專案，但沒有 GitHub 帳號。</p>
+    <div class="meta"><span><b>入口</b>　寄到 <a href="mailto:g0v-jothon@googlegroups.com">g0v-jothon@googlegroups.com</a>，主旨加上［civictech.tw］</span>
+      <span><b>多久上站</b>　不固定</span></div>
+    <ol class="steps">
+      <li class="step"><span class="who you">你</span><span class="what">寄信</span>
+        <span class="desc">寫清楚是哪個專案、要改成什麼、資料來源。</span><span class="time">幾分鐘</span></li>
+      <li class="step"><span class="who human">揪松團</span><span class="what">看信、手動改資料庫</span>
+        <span class="desc">由揪松團成員讀信後直接改。</span>
+        <span class="live on quiet">這一步在信箱裡，這頁查不到進度</span><span class="time">不固定</span></li>
+      <li class="step"><span class="who cron">固定排程</span><span class="what">每週一上站</span>
+        <span class="desc">清晨 04:17 同步到開放資料，05:00 更新網站。</span>
+        <span class="live" data-live="next-weekly"></span><span class="time">最多等 7 天</span></li>
+    </ol>
+  </section>
+
+  <section class="route" id="issue">
+    <div class="route-head"><span class="no">04</span><h3>自己開一張一般的 issue</h3></div>
+    <p class="for">直接在 GitHub 開 issue，沒有用表單。</p>
+    <div class="meta"><span><b>入口</b>　<a href="https://github.com/g0v/civictech-tw-data/issues">civictech-tw-data 的 issues</a></span>
+      <span><b>多久上站</b>　要等有人看到</span></div>
+    <ol class="steps">
+      <li class="step"><span class="who you">你</span><span class="what">開 issue</span>
+        <span class="desc">用自己的話寫想新增或修改什麼。</span><span class="time">幾分鐘</span></li>
+      <li class="step stuck"><span class="who none">沒有人負責</span><span class="what">等有人看到</span>
+        <span class="desc">沒有任何程式會處理這種 issue，也沒有人被指派，要等管理員剛好看到。</span>
+        <span class="live" data-live="unhandled"></span><span class="time">不固定</span></li>
+      <li class="step"><span class="who human">管理員</span><span class="what">手動改資料庫</span>
+        <span class="desc">看懂需求後直接在資料庫新增或修改，再回覆 issue。</span><span class="time">不固定</span></li>
+      <li class="step"><span class="who cron">固定排程</span><span class="what">每週一上站</span>
+        <span class="desc">清晨 04:17 同步到開放資料，05:00 更新網站。</span>
+        <span class="live" data-live="next-weekly"></span><span class="time">最多等 7 天</span></li>
+    </ol>
+    <p class="aside">想新增或修改專案的話，用上面第 1、2 條路的表單會快很多：表單會自動變成申請，管理員一定會看到。</p>
+  </section>
+
+  <section class="route" id="admin">
+    <div class="route-head"><span class="no">05</span><h3>管理員直接整理資料庫</h3></div>
+    <p class="for">管理員在資料庫裡新增專案、修正錯字、整理分類標籤。</p>
+    <div class="meta"><span><b>入口</b>　Airtable（只有管理員能進）</span>
+      <span><b>多久上站</b>　最慢 7 天</span></div>
+    <ol class="steps">
+      <li class="step"><span class="who human">管理員</span><span class="what">在資料庫裡改</span>
+        <span class="desc">改完就是正本，不需要另外送申請。</span><span class="time">隨時</span></li>
+      <li class="step"><span class="who cron">固定排程</span><span class="what">週一同步到開放資料</span>
+        <span class="desc">清晨 04:17 把資料庫匯出成 JSON。急的時候維護者可以手動提早跑。</span>
+        <span class="live" data-live="tech-commit"></span><span class="time">每週一 04:17</span></li>
+      <li class="step"><span class="who cron">固定排程</span><span class="what">週一更新網站</span>
+        <span class="desc">05:00 把開放資料拉進網站，檢查通過就直接上線。</span>
+        <span class="live" data-live="site-commit"></span><span class="time">每週一 05:00</span></li>
+      <li class="step"><span class="who bot">程式自動</span><span class="what">黑客松鼠跟上</span>
+        <span class="desc">網站資料更新後，把有變的專案重新上傳給問答機器人。</span><span class="time">幾分鐘</span></li>
+    </ol>
+    <p class="aside">網站更新前會先檢查：專案數比上次少超過 5%、網站建置失敗、同步程式出錯，任一項沒過就不上線，改成通知維護者。</p>
+  </section>
+
+  <section class="route" id="insight">
+    <div class="route-head"><span class="no">06</span><h3>專案的 AI 介紹怎麼產生</h3></div>
+    <p class="for">每個專案頁上「做什麼／給誰／怎麼運作／討論在哪裡」那四行。</p>
+    <div class="meta"><span><b>入口</b>　維護者整批產生，<a href="https://github.com/g0v/civictech-tw-data/blob/main/scripts/insight-prompt.md">提示詞公開</a></span>
+      <span><b>多久上站</b>　合併後最慢 7 天</span></div>
+    <ol class="steps">
+      <li class="step"><span class="who human">維護者</span><span class="what">收集素材</span>
+        <span class="desc">程式把專案的原始碼、官網、共筆、Slack 討論整理成素材包，每段附出處。</span><span class="time">不固定</span></li>
+      <li class="step"><span class="who bot">AI</span><span class="what">寫四行介紹</span>
+        <span class="desc">只能用素材包裡的內容，找不到的寫「不明」。</span><span class="time">幾分鐘</span></li>
+      <li class="step"><span class="who human">程式＋人</span><span class="what">檢查</span>
+        <span class="desc">程式數字數、抓評價用語；再由人對著來源看一次。</span><span class="time">不固定</span></li>
+      <li class="step"><span class="who human">管理員</span><span class="what">整批合併、寫回資料庫</span>
+        <span class="desc">一批介紹做成一份申請，合併後自動寫回。</span>
+        <span class="live" data-live="review-insight"></span><span class="time">不固定</span></li>
+      <li class="step"><span class="who cron">固定排程</span><span class="what">每週一上站</span>
+        <span class="desc">清晨 04:17 同步到開放資料，05:00 更新網站。</span>
+        <span class="live" data-live="next-weekly"></span><span class="time">最多等 7 天</span></li>
+    </ol>
+  </section>
+
+  <section class="route" id="wish">
+    <div class="route-head"><span class="no">07</span><h3>許願池</h3></div>
+    <p class="for">有一個想解決的問題，想找人一起做。不用 GitHub 帳號。</p>
+    <div class="meta"><span><b>入口</b>　<a href="https://civictech.tw/w">civictech.tw 的許願池</a></span>
+      <span><b>多久上站</b>　社群看過後幾分鐘</span></div>
+    <ol class="steps">
+      <li class="step"><span class="who you">你</span><span class="what">許願</span>
+        <span class="desc">在網站填表，網站代你在 GitHub 開一張 issue。</span><span class="time">幾分鐘</span></li>
+      <li class="step"><span class="who bot">程式自動</span><span class="what">貼到 g0v Slack</span>
+        <span class="desc">每個願望一送出就進 Slack 頻道，讓大家討論。</span><span class="time">幾秒</span></li>
+      <li class="step"><span class="who human">社群</span><span class="what">有人看過、按下通過</span>
+        <span class="desc">有權限的社群成員在 Slack 上替它貼「通過」標籤。</span>
+        <span class="live" data-live="wish"></span><span class="time">不固定</span></li>
+      <li class="step"><span class="who bot">程式自動</span><span class="what">出現在網站上</span>
+        <span class="desc">貼上標籤後網站立刻重新建置，願望會有自己的一頁。</span><span class="time">幾分鐘</span></li>
+    </ol>
+    <p class="aside">許願不會進資料庫，也不在開放資料裡；它一直留在 GitHub issue 上。</p>
+  </section>
+
+  <section class="route" id="aimonday">
+    <div class="route-head"><span class="no">08</span><h3>AI Monday 講題</h3></div>
+    <p class="for">AI Monday、國會松等活動的場次與講題紀錄。</p>
+    <div class="meta"><span><b>入口</b>　揪松團維護的 Google 試算表</span>
+      <span><b>多久上站</b>　隔天清晨</span></div>
+    <ol class="steps">
+      <li class="step"><span class="who human">揪松團</span><span class="what">填試算表</span>
+        <span class="desc">在試算表或手機編輯器填場次、講者、影片。</span><span class="time">隨時</span></li>
+      <li class="step"><span class="who cron">固定排程</span><span class="what">每天同步到開放資料</span>
+        <span class="desc">清晨 04:17 匯出；填寫格式不對的地方會列出來，自動開 issue 通知。</span>
+        <span class="live" data-live="aimonday-commit"></span><span class="time">每天 04:17</span></li>
+      <li class="step"><span class="who cron">固定排程</span><span class="what">更新 AI Monday 網站</span>
+        <span class="desc">05:00 重新建置 <a href="https://github.com/g0v/AI-Monday">AI Monday 網站</a>。</span><span class="time">每天 05:00</span></li>
+    </ol>
+    <p class="aside">這條路不經過 Airtable，也不在 civictech.tw 上；它有自己的網站。</p>
+  </section>
+
+  <section class="route" id="science">
+    <div class="route-head"><span class="no">09</span><h3>公民科學計畫清冊</h3></div>
+    <p class="for">公民科學與群眾參與計畫的研究清冊，包含類別、器材、文獻等。</p>
+    <div class="meta"><span><b>入口</b>　另一個 Airtable 資料庫，由維護者整理</span>
+      <span><b>多久上站</b>　最慢 7 天</span></div>
+    <ol class="steps">
+      <li class="step"><span class="who human">維護者</span><span class="what">在清冊裡整理</span>
+        <span class="desc">這份清冊跟公民科技專案分開維護。</span><span class="time">隨時</span></li>
+      <li class="step"><span class="who cron">固定排程</span><span class="what">週一同步到開放資料</span>
+        <span class="desc">清晨 04:17 匯出到 <a href="/#science"><code>/v0/science/</code></a>。</span>
+        <span class="live" data-live="science-commit"></span><span class="time">每週一 04:17</span></li>
+    </ol>
+    <p class="aside">civictech.tw 網站上的公民科學計畫，已經跟一般專案一起放在主資料庫，走第 5 條路。</p>
+  </section>
+
+  <footer>
+    即時數字來自 GitHub 公開 API，同一個瀏覽器 10 分鐘內只查一次。每一步的細節見
+    <a href="https://github.com/cooldongdong/civictech.tw/blob/master/CONTRIBUTING.md">CONTRIBUTING.md</a>；
+    同步有沒有成功見<a href="/status">運作狀況</a>。<br>
+    資料 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant">CC BY 4.0</a>（姓名標示「g0v civictech.tw」）／程式碼 MIT　·
+    維護：<a href="https://jothon.g0v.tw">g0v jothon</a>
+  </footer>
+</main>
+
+<script>
+  // 圖示顯示「按下去會變成什麼」：淺色時是月亮、深色時是太陽
+  (function () {
+    var btn = document.getElementById("theme-toggle"), root = document.documentElement;
+    function label() { btn.setAttribute("aria-label", root.dataset.theme === "dark" ? "切換成淺色模式" : "切換成深色模式"); }
+    label();
+    btn.addEventListener("click", function () {
+      var next = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", next); } catch (e) { /* 存不進去就只換這一頁 */ }
+      root.dataset.theme = next;
+      label();
+    });
+  })();
+</script>
+<script>
+  // 即時數字：開頁時向 GitHub 公開 API 查 7 次。
+  // 未登入的 API 每個 IP 每小時 60 次，所以結果在這個分頁存 10 分鐘，重新整理不會再查。
+  // 任何一個查詢失敗只讓那一格顯示「查不到」，不讓整頁壞掉。
+  (function () {
+    var REPO = "g0v/civictech-tw-data", SITE = "cooldongdong/civictech.tw";
+    var CACHE = "flow.live.v1", TTL = 10 * 60 * 1000, OLD = 7;
+    var DAY = 86400000;
+
+    function gh(path) {
+      return fetch("https://api.github.com/" + path, { headers: { Accept: "application/vnd.github+json" } })
+        .then(function (r) {
+          if (!r.ok) throw new Error(r.status === 403 || r.status === 429 ? "rate" : "http " + r.status);
+          return r.json();
+        });
+    }
+    function fetchAll() {
+      var q = {
+        issues: "repos/" + REPO + "/issues?state=open&per_page=100",
+        pulls: "repos/" + REPO + "/pulls?state=open&per_page=100",
+        apply: "repos/" + REPO + "/actions/workflows/apply-edits.yml/runs?per_page=10&branch=main",
+        tech: "repos/" + REPO + "/commits?path=data/v0/tech/projects.json&per_page=1",
+        science: "repos/" + REPO + "/commits?path=data/v0/science&per_page=1",
+        aimonday: "repos/" + REPO + "/commits?path=data/v0/aimonday&per_page=1",
+        site: "repos/" + SITE + "/commits?path=src/data/projects.json&sha=master&per_page=1"
+      };
+      var keys = Object.keys(q);
+      return Promise.allSettled(keys.map(function (k) { return gh(q[k]); })).then(function (rs) {
+        var out = { t: Date.now(), data: {}, errors: [] };
+        rs.forEach(function (r, i) {
+          if (r.status === "fulfilled") out.data[keys[i]] = r.value;
+          else out.errors.push(r.reason && r.reason.message);
+        });
+        return out;
+      });
+    }
+    function load() {
+      try {
+        var c = JSON.parse(sessionStorage.getItem(CACHE) || "null");
+        if (c && Date.now() - c.t < TTL) return Promise.resolve(c);
+      } catch (e) { /* 存取不到就直接查 */ }
+      return fetchAll().then(function (r) {
+        if (!r.errors.length) { try { sessionStorage.setItem(CACHE, JSON.stringify(r)); } catch (e) {} }
+        return r;
+      });
+    }
+
+    // ── 時間 ──
+    function days(iso) { return Math.max(0, Math.floor((Date.now() - new Date(iso).getTime()) / DAY)); }
+    function ago(iso) {
+      var ms = Date.now() - new Date(iso).getTime(), h = Math.floor(ms / 3600000);
+      if (h < 1) return "不到 1 小時前";
+      if (h < 24) return h + " 小時前";
+      return Math.floor(h / 24) + " 天前";
+    }
+    var WD = "日一二三四五六";
+    function tw(d) { return new Date(d.getTime() + 8 * 3600000); } // 用 UTC 欄位讀台北時間
+    function fmt(d) {
+      var t = tw(d);
+      return (t.getUTCMonth() + 1) + "/" + t.getUTCDate() + "（" + WD[t.getUTCDay()] + "）" +
+        String(t.getUTCHours()).padStart(2, "0") + ":" + String(t.getUTCMinutes()).padStart(2, "0");
+    }
+    // 下一次台北時間 h:m（weekday 給 1 代表只在週一）
+    function next(h, m, weekday) {
+      var now = new Date(), t = tw(now);
+      var c = new Date(Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate(), h, m) - 8 * 3600000);
+      for (var i = 0; i < 8; i++) {
+        var cd = new Date(c.getTime() + i * DAY);
+        if (cd > now && (weekday == null || tw(cd).getUTCDay() === weekday)) return cd;
+      }
+      return null;
+    }
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+    function setLive(key, text, tone) {
+      document.querySelectorAll('[data-live="' + key + '"]').forEach(function (el) {
+        el.textContent = text;
+        el.className = el.classList.contains("live-line") ? "live-line" : "live on" + (tone ? " " + tone : "");
+      });
+    }
+    function setTile(key, value, unit, meta, tone) {
+      var el = document.querySelector('[data-tile="' + key + '"]');
+      if (!el) return;
+      el.querySelector(".v").innerHTML = esc(value) + (unit ? "<small>" + esc(unit) + "</small>" : "");
+      el.querySelector(".m").textContent = meta || " ";
+      el.classList.remove("warn", "crit", "ok");
+      if (tone) el.classList.add(tone);
+    }
+    // 一組東西 → 「現在 N 件，最久 X 天」
+    function countLine(list, none, crit) {
+      if (!list.length) return [none, "quiet"];
+      var oldest = Math.max.apply(null, list.map(function (x) { return x.age; }));
+      var tone = crit ? "crit" : oldest >= OLD ? "warn" : "";
+      return ["現在 " + list.length + " 件，" + (oldest ? "最久等了 " + oldest + " 天" : "都是今天送出的"), tone];
+    }
+
+    function render(r) {
+      var d = r.data, line = document.getElementById("status-line");
+      var items = []; // 停在半路的東西，給底下的清單
+
+      // ── issue 與 PR 分類 ──
+      if (d.issues && d.pulls) {
+        var issues = d.issues.filter(function (i) { return !i.pull_request; });
+        var labels = function (i) { return i.labels.map(function (l) { return l.name; }); };
+        var byNo = {};
+        issues.forEach(function (i) { byNo[i.number] = i; });
+        var prFor = {}; // issue 編號 → 由它自動產生的 PR
+        d.pulls.forEach(function (p) {
+          var m = /^issue-(\d+)$/.exec(p.head.ref);
+          if (m) prFor[m[1]] = p;
+        });
+        var item = function (x, step, href) {
+          return { title: x.title, url: x.html_url, age: days(x.created_at), step: step, href: href };
+        };
+
+        var unhandled = issues.filter(function (i) { return !i.labels.length; })
+          .map(function (i) { return item(i, "沒有流程接手", "#issue"); });
+        var wish = issues.filter(function (i) { var l = labels(i); return l.indexOf("wish") >= 0 && l.indexOf("wish-approved") < 0; })
+          .map(function (i) { return item(i, "等社群看過", "#wish"); });
+        var formErr = { new: [], edit: [] }, review = { new: [], edit: [], insight: [] };
+        issues.forEach(function (i) {
+          var l = labels(i), kind = l.indexOf("新增專案") >= 0 ? "new" : l.indexOf("修改專案") >= 0 ? "edit" : null;
+          if (kind && !prFor[i.number]) formErr[kind].push(item(i, "表單內容要修改", kind === "new" ? "#new" : "#edit"));
+        });
+        d.pulls.forEach(function (p) {
+          var m = /^issue-(\d+)$/.exec(p.head.ref);
+          if (m) {
+            var src = byNo[m[1]], kind = src && labels(src).indexOf("新增專案") >= 0 ? "new" : "edit";
+            review[kind].push(item(p, kind === "new" ? "新增申請等審核" : "修改申請等審核", kind === "new" ? "#new" : "#edit"));
+          } else if (/^data\/insight/.test(p.head.ref)) {
+            review.insight.push(item(p, "AI 介紹等合併", "#insight"));
+          }
+        });
+
+        var x;
+        x = countLine(unhandled, "現在沒有", unhandled.length > 0); setLive("unhandled", x[0], x[1]);
+        x = countLine(wish, "現在沒有在等的", false); setLive("wish", x[0], x[1]);
+        x = countLine(formErr.new, "現在沒有", false); setLive("formerr-new", x[0], x[1]);
+        x = countLine(formErr.edit, "現在沒有", false); setLive("formerr-edit", x[0], x[1]);
+        x = countLine(review.new, "現在沒有在等的", false); setLive("review-new", x[0], x[1]);
+        x = countLine(review.edit, "現在沒有在等的", false); setLive("review-edit", x[0], x[1]);
+        x = countLine(review.insight, "現在沒有在等的", false); setLive("review-insight", x[0], x[1]);
+
+        var oldestOf = function (l) { return l.length ? Math.max.apply(null, l.map(function (y) { return y.age; })) : 0; };
+        var tileFor = function (key, list, critIfAny) {
+          var o = oldestOf(list);
+          setTile(key, list.length, "件", !list.length ? "沒有在等的" : o ? "最久等了 " + o + " 天" : "都是今天送出的",
+            !list.length ? "ok" : critIfAny ? "crit" : o >= OLD ? "warn" : "");
+        };
+        var allReview = review.new.concat(review.edit, review.insight), allErr = formErr.new.concat(formErr.edit);
+        tileFor("unhandled", unhandled, true);
+        tileFor("review", allReview, false);
+        tileFor("formerr", allErr, false);
+        tileFor("wish", wish, false);
+        items = items.concat(unhandled, allReview, allErr, wish);
+      } else {
+        ["unhandled", "review", "formerr", "wish"].forEach(function (k) { setTile(k, "—", "", "查不到"); });
+      }
+
+      // ── 同步時間 ──
+      var commitTime = function (list) { return list && list[0] && list[0].commit.committer.date; };
+      var techT = commitTime(d.tech), siteT = commitTime(d.site), sciT = commitTime(d.science), aimT = commitTime(d.aimonday);
+      var nextOpen = next(4, 17, 1), nextSite = next(5, 0, 1), nextDaily = next(4, 17, null);
+      setLive("next-weekly", "下一次：" + fmt(nextOpen), "quiet");
+      if (techT) {
+        setLive("tech-commit", "上次有變動：" + ago(techT), "quiet");
+        setLive("node-open", "專案資料上次有變動：" + ago(techT));
+      }
+      if (siteT) {
+        var lag = techT && new Date(techT) > new Date(siteT);
+        setLive("site-commit", "上次更新：" + ago(siteT) + (lag ? "（還沒拿到最新的開放資料）" : ""), lag ? "warn" : "quiet");
+        setLive("node-site", "專案資料上次更新：" + ago(siteT));
+      }
+      if (sciT) setLive("science-commit", "上次有變動：" + ago(sciT), "quiet");
+      if (aimT) setLive("aimonday-commit", "上次有變動：" + ago(aimT) + "；下一次：" + fmt(nextDaily), "quiet");
+
+      // 寫進資料庫的時間晚於上次匯出 → 有東西在等週一
+      var runs = d.apply && d.apply.workflow_runs || [];
+      var lastOk = runs.filter(function (w) { return w.conclusion === "success"; })[0];
+      var lastFail = runs[0] && runs[0].conclusion && runs[0].conclusion !== "success" ? runs[0] : null;
+      if (lastFail) setLive("apply", "上一次寫入沒有成功（" + ago(lastFail.updated_at) + "），維護者會重跑", "warn");
+      else if (lastOk) setLive("apply", "上次寫入：" + ago(lastOk.updated_at), "quiet");
+      setLive("node-db", lastOk ? "上次從申請寫入：" + ago(lastOk.updated_at) : "");
+      if (lastOk && techT) {
+        var waiting = new Date(lastOk.updated_at) > new Date(techT);
+        setTile("sync", waiting ? "有" : "沒有", "", waiting ? "下一次同步：" + fmt(nextOpen) : "最近寫入的都已上站", waiting ? "" : "ok");
+        if (waiting) items.push({ title: "從申請寫進資料庫的修改（" + ago(lastOk.updated_at) + "）", url: lastOk.html_url,
+          age: days(lastOk.updated_at), step: "等週一同步", href: "#admin" });
+      } else {
+        setTile("sync", "—", "", "查不到");
+      }
+
+      // ── 清單 ──
+      var box = document.getElementById("waiting");
+      items.sort(function (a, b) { return b.age - a.age; });
+      box.innerHTML = items.length ? items.map(function (it) {
+        return '<div class="row"><span class="t"><a href="' + esc(it.url) + '">' + esc(it.title) + "</a></span>" +
+          '<a class="s" href="' + it.href + '">' + esc(it.step) + "</a>" +
+          '<span class="d' + (it.age >= OLD ? " old" : "") + '">' + (it.age ? it.age + " 天" : "今天") + "</span></div>";
+      }).join("") : '<div class="empty">現在沒有停在半路的東西。</div>';
+
+      var when = "查詢時間 " + fmt(new Date(r.t));
+      if (r.errors.length) {
+        line.className = "status-line err";
+        line.textContent = when + "。有 " + r.errors.length + " 項查不到" +
+          (r.errors.indexOf("rate") >= 0 ? "：GitHub 限制每小時的查詢次數，稍後再開這一頁就會恢復。" : "。");
+      } else {
+        line.className = "status-line";
+        line.textContent = when + "。";
+      }
+    }
+
+    load().then(render).catch(function () {
+      document.getElementById("waiting").innerHTML = '<div class="empty">查不到即時資料，稍後再試。</div>';
+    });
+  })();
+</script>
+</body>
+</html>
