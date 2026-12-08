@@ -11,7 +11,7 @@
     "label": "公民科技專案",
     "id": "tblDkM54gu9kbmAbW"
   },
-  "recordCount": 677,
+  "recordCount": 680,
   "fields": [
     {
       "id": "fldRxrQ1qAuQfqDOS",
@@ -26157,6 +26157,84 @@
         ],
         "Website URL": "https://urli.ai/line/q-XM5s?muid=bot-jh9qk",
         "補充內容筆記區": "https://www.facebook.com/share/p/1Cgtakzogr/"
+      }
+    },
+    {
+      "id": "rec97AOE3by1H5Z7G",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "AI insight sources": "https://data.civictech.tw/v0/tech/projects.json\nhttps://politics-9as.pages.dev/\nhttps://politics-9as.pages.dev/method/\n",
+        "影響力類別": [
+          {
+            "id": "recly22S88GEA06AM",
+            "name": "18-行政制度變革與民主治理"
+          }
+        ],
+        "AI insight": "做什麼：整理中央決策、立法與地方政治資訊並附官方來源的網站\n給誰、解決什麼：想查行政院決策、立法進度、縣市長政見與地方工程進度的人\n怎麼運作：選縣市看候選人政見與公報，或依路口、行政區查工程進度與佐證\n討論在哪裡：不明\n",
+        "Intro": "整理行政院院會決策、立法院議案進程與表決、縣市長候選人政見與地方公共工程進度，每筆都附官方來源。目前為公開測試版。網站由 AI 協助製作。",
+        "document": "https://politics-9as.pages.dev/method/",
+        "AI insight generated": "2026-12-07",
+        "project name": "政事時期",
+        "標籤": [
+          {
+            "id": "rec4i8fsRaSEKJcHu",
+            "name": "選舉 / 政見"
+          },
+          {
+            "id": "recKhdDtxpN7LRpyY",
+            "name": "對策_各項資訊彙整提供給使用者 / 懶人包 / 一站式"
+          }
+        ],
+        "Website URL": "https://politics-9as.pages.dev/"
+      }
+    },
+    {
+      "id": "rec984P0KprlP296S",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "影響力類別": [
+          {
+            "id": "rec2Tb3wIdxoRKePG",
+            "name": "4-SDGS-優質教育"
+          }
+        ],
+        "project name": "練台羅 Liān Tâi-lô 一起練習基本功",
+        "github": "https://github.com/luke871016/tailo_practice",
+        "標籤": [
+          {
+            "id": "reckSHnHZfmEmmDIm",
+            "name": "社會文化-文字 / 語言 / 發音"
+          }
+        ],
+        "Website URL": "https://kiantiong.com/tailo_practice/?fbclid=IwdGRjcAWESiNjbGNrBYRKEmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfMWOSgCXxiHaMzMsOvZzd9FncCw5aMnTgnieElV9FbG7J1",
+        "補充內容筆記區": "https://www.facebook.com/share/1AGe3v9ZVS/"
+      }
+    },
+    {
+      "id": "rec9MhNqc80XPZ1wK",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "AI insight sources": "https://data.civictech.tw/v0/tech/projects.json\nhttps://check.vtaiwan.tw/\nhttps://github.com/g0v/fact-check-api\n",
+        "slack channel": "vtaiwan",
+        "影響力類別": [
+          {
+            "id": "recaRe0BPGfeCMFXC",
+            "name": "19-新聞訊息與媒體識讀"
+          }
+        ],
+        "AI insight": "做什麼：用 AI 與 Cofacts 資料做事實查核的服務\n給誰、解決什麼：想在網站、聊天機器人或討論平台加入事實查核功能的開發者\n怎麼運作：輸入文字、可附網址，取得證據、支持度與信心水準；網頁免費試用，串接按次付費\n討論在哪裡：g0v Slack #vtaiwan\n",
+        "Intro": "vTaiwan 社群開發的開源事實查核服務，結合 AI 與 Cofacts 真的假的查核資料庫。輸入待查核的文字（可附背景網址），回傳相關查核資料、證據來源、綜合判斷，以及支持度、信心水準等結構化結果，並保留判斷的不確定性。網站提供免費的互動查核介面；第三方串接 API 採 x402 按次付費，也可以參考原始碼自行部署。查核核心：https://github.com/g0v/fact-check-core（MIT 授權）",
+        "AI insight generated": "2026-12-07",
+        "project name": "vTaiwan 事實查核 API",
+        "github": "https://github.com/g0v/fact-check-api",
+        "標籤": [
+          {
+            "id": "recAvkwSO7vSuVRwl",
+            "name": "社會文化-媒體識讀 / 防詐 / 反詐騙"
+          }
+        ],
+        "Website URL": "https://check.vtaiwan.tw/",
+        "project name EN": "Fact Check API"
       }
     }
   ]

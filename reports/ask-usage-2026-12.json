@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T20:28:07+00:00",
+  "generated_at": "2026-12-08T06:11:09+00:00",
   "month": "2026-12",
   "scope": "整個 Cloudflare 帳號（目前只有黑客松鼠用 AI Search）",
   "included_semantic": 1000,
-  "semantic_total": 100,
+  "semantic_total": 101,
   "fulltext_total": 0,
   "semantic_billed": 0,
   "estimated_cost_usd": 0.0,
@@ -20,6 +20,11 @@
     },
     "2026-12-07": {
       "semantic": 5,
+      "fulltext": 0,
+      "semantic_billed": 0
+    },
+    "2026-12-08": {
+      "semantic": 1,
       "fulltext": 0,
       "semantic_billed": 0
     }

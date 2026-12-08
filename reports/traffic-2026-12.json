@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-07T20:27:57+00:00",
+  "generated_at": "2026-12-08T06:10:58+00:00",
   "host": "civictech.tw",
   "retention_note": "Cloudflare 免費版 RUM 資料約保留半年；本檔是為了讓資料過期後仍留得住。",
-  "oldest_queryable": "2026-06-10",
+  "oldest_queryable": "2026-06-11",
   "earliest_data": "2026-06-09",
-  "latest_data": "2026-12-07",
-  "days_with_traffic": 132,
-  "total_pageviews": 4960,
-  "total_visits": 3270,
+  "latest_data": "2026-12-08",
+  "days_with_traffic": 133,
+  "total_pageviews": 5030,
+  "total_visits": 3300,
   "sites": {
     "ed3980eafa224201807b702455184599": {
-      "pageviews": 3810,
-      "visits": 2120,
+      "pageviews": 3880,
+      "visits": 2150,
       "first_day": "2026-08-22",
-      "last_day": "2026-12-07",
-      "days_with_traffic": 78
+      "last_day": "2026-12-08",
+      "days_with_traffic": 79
     },
     "b33b28572f6d4f899b766d715d41689e": {
-      "pageviews": 1140,
-      "visits": 1140,
-      "first_day": "2026-06-10",
+      "pageviews": 1130,
+      "visits": 1130,
+      "first_day": "2026-06-11",
       "last_day": "2026-12-07",
-      "days_with_traffic": 55
+      "days_with_traffic": 54
     }
   },
   "by_month": {
@@ -56,9 +56,9 @@
       "days": 28
     },
     "2026-12": {
-      "count": 910,
-      "visits": 430,
-      "days": 7
+      "count": 980,
+      "visits": 460,
+      "days": 8
     }
   },
   "by_date": {
@@ -587,15 +587,19 @@
       "visits": 20
     },
     "2026-12-07": {
-      "count": 80,
-      "visits": 50
+      "count": 90,
+      "visits": 60
+    },
+    "2026-12-08": {
+      "count": 60,
+      "visits": 20
     }
   },
   "dimensions_recent_180d": {
     "refererHost": {
       "(無／直接進入)": 2100,
-      "civictech.tw": 1690,
-      "www.google.com": 600,
+      "civictech.tw": 1730,
+      "www.google.com": 620,
       "g0v.hackmd.io": 150,
       "www.facebook.com": 100,
       "l.facebook.com": 70,
@@ -620,7 +624,7 @@
       "reurl.cc": 10
     },
     "countryName": {
-      "TW": 4260,
+      "TW": 4320,
       "US": 520,
       "CN": 80,
       "NO": 30,
@@ -638,17 +642,17 @@
       "TH": 10
     },
     "deviceType": {
-      "desktop": 3600,
-      "mobile": 1360,
+      "desktop": 3630,
+      "mobile": 1390,
       "tablet": 110
     },
     "userAgentBrowser": {
       "Chrome": 2930,
-      "ChromeMobile": 670,
-      "MobileSafari": 340,
+      "ChromeMobile": 690,
+      "MobileSafari": 350,
       "Unknown": 250,
+      "Edge": 220,
       "Safari": 190,
-      "Edge": 190,
       "ChromeHeadless": 180,
       "ChromeMobileWebview": 150,
       "Firefox": 110,
@@ -659,29 +663,29 @@
     "requestPath": {
       "/": 2900,
       "/g": 140,
+      "/w": 140,
       "/c/budget": 140,
-      "/w": 120,
-      "/data": 100,
+      "/data": 110,
       "/p/%E7%AB%8B%E6%B3%95%E9%99%A2%E5%9C%8B%E6%9C%83%E9%A0%BB%E9%81%93ai%E5%8D%B3%E6%99%82%E8%BD%89%E6%8F%9B%E9%80%90%E5%AD%97%E7%A8%BF-legislatureai": 80,
       "/g/ai-applications": 50,
       "/c/ecology": 50,
+      "/g/government-budget": 50,
       "/g/data-visualization": 50,
       "/c/local": 50,
       "/p/twbudget": 50,
       "/c/facts": 50,
       "/p/cofacts": 40,
+      "/w/new": 40,
       "/c/health": 40,
       "/p/legislator-voting-guide": 40,
       "/p/cc0-centences": 30,
-      "/g/government-budget": 30,
       "/g/maps-and-gis": 30,
-      "/w/new": 30,
       "/w/30": 30,
       "/c/community": 30,
       "/c/rights": 30,
       "/p/%E5%85%A8%E7%90%83%E5%8B%95%E7%89%A9%E7%8F%BE%E5%A0%B4-animalia-live": 30,
       "/p/sch001": 20,
-      "/p/tw-budget-platform": 20,
+      "/w/23": 20,
       "/c/law": 20,
       "/p/%E6%B5%B7%E5%BB%A2%E5%BF%AB%E7%AF%A9": 20,
       "/w/14": 20,
@@ -696,12 +700,12 @@
       "/p/goodjob": 20,
       "/p/sunnyjudge": 20,
       "/p/%E9%96%8B%E6%BA%90%E5%87%BA%E7%89%88": 20,
-      "/w/23": 20,
+      "/p/tw-budget-platform": 20,
       "/c/democracy": 10,
       "/p/%E6%B3%95%E5%BE%8B%E5%81%B5%E6%8E%A2-%E5%85%8D%E8%B2%BB-ai-%E6%B3%95%E5%BE%8B%E8%AB%AE%E8%A9%A2": 10,
       "/p/%E5%B7%A1%E5%B1%B1%E5%93%A1%E5%9C%B0%E5%9C%96": 10,
-      "/p/%E5%A4%AA%E9%AD%AF%E9%96%A3%E8%99%9F%E5%88%97%E8%BB%8A%E8%84%AB%E8%BB%8C%E4%BA%8B%E6%95%85%E7%81%BD%E6%83%85%E6%95%B4%E5%90%88%E5%B9%B3%E5%8F%B0": 10,
       "/c/landuse": 10,
+      "/p/%E5%A4%AA%E9%AD%AF%E9%96%A3%E8%99%9F%E5%88%97%E8%BB%8A%E8%84%AB%E8%BB%8C%E4%BA%8B%E6%95%85%E7%81%BD%E6%83%85%E6%95%B4%E5%90%88%E5%B9%B3%E5%8F%B0": 10,
       "/p/uniway-%E8%83%BD%E5%8E%BB%E5%93%AA%E4%BA%9B%E4%BA%A4%E6%8F%9B%E5%AD%B8%E6%A0%A1-%E4%B8%80%E6%AC%A1%E7%9C%8B%E6%B8%85%E6%A5%9A": 10,
       "/w/26": 10,
       "/c/disaster": 10,
@@ -728,8 +732,8 @@
       "/w/18": 10,
       "/p/g0v-air-quality-monitor": 10,
       "/p/%E7%97%85%E5%BE%8C%E4%BA%BA%E7%94%9F-%E4%B8%80%E7%AB%99%E5%BC%8F%E6%9C%8D%E5%8B%99%E7%B6%B2": 10,
-      "/p/bopobear-%E7%82%BA%E5%A4%96%E5%9C%8B%E4%BA%BA%E8%A8%AD%E8%A8%88%E7%9A%84%E6%B3%A8%E9%9F%B3%E7%AC%A6%E8%99%9F%E5%AD%B8%E7%BF%92%E7%B6%B2%E9%A0%81/edit": 10,
       "/p/online-counseling-information": 10,
+      "/p/bopobear-%E7%82%BA%E5%A4%96%E5%9C%8B%E4%BA%BA%E8%A8%AD%E8%A8%88%E7%9A%84%E6%B3%A8%E9%9F%B3%E7%AC%A6%E8%99%9F%E5%AD%B8%E7%BF%92%E7%B6%B2%E9%A0%81/edit": 10,
       "/p/%C3%A8%C2%A6%C2%8B%C3%A5%C2%9F%C2%8E%C3%A8%C2%A8%C2%88%C3%A7%C2%95%C2%AB": 10,
       "/v0/aimonday/events.json": 10,
       "/p/%E9%AB%98%E9%9B%84%E6%B0%A3%E7%88%86": 10,
