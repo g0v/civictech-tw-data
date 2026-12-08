@@ -41,23 +41,40 @@ body:
       label: 專案文件
       placeholder: "共筆、簡報或說明文件的網址"
   - type: input
-    id: facebook
+    id: venue
     attributes:
-      label: Facebook
-      placeholder: "https://www.facebook.com/…"
-  - type: input
-    id: slack
-    attributes:
-      label: g0v Slack 頻道
-      description: 有在 g0v Slack 討論的話，填頻道名稱
-      placeholder: "#頻道名稱"
-  # 不用下拉選單：GitHub 的下拉選單不吃網址參數，civictech.tw/new 選好的類別帶不過來（2026-12-08 實測）
-  - type: input
+      label: 討論的地方
+      description: 想參與或想問問題的人該去哪裡找你們。g0v Slack 頻道填「#頻道名稱」，其他填網址（Discord、LINE 社群、Facebook 社團或粉專、GitHub Discussions…）
+      placeholder: "#頻道名稱 或 https://…"
+  # 下拉選單不吃網址參數，所以 civictech.tw/new 勾的類別改寫在「補充說明」第一行「建議影響力類別：…」，
+  # issue-to-edit.mjs 兩邊都讀、合併（2026-12-08）
+  - type: dropdown
     id: categories
     attributes:
       label: 影響力類別
-      description: 填編號就好，多個用逗號隔開，例如「19, 4」。不確定就留空，管理員會補。編號：1-終結貧窮、2-終結飢餓、3-健全生活品質、4-優質教育、5-性別平權、6-乾淨飲用水、7-人人可負擔的乾淨能源、8-良好就業和經濟成長、9-工業化、創新及基礎建設、10-消弭不平等、11-永續城鄉、12-負責任生產消費循環、13-氣候變遷對策、14-海洋生態、15-陸域生態、16-和平、正義和公平的制度、17-全球夥伴關係、18-行政制度變革與民主治理、19-新聞訊息與媒體識讀、20-開放資料與開源社群基礎建設
-      placeholder: "19, 4"
+      description: 可以複選，不確定就留空，管理員會補
+      multiple: true
+      options:
+        - 1-SDGS-終結貧窮
+        - 2-SDGS-終結飢餓
+        - 3-SDGS-健全生活品質
+        - 4-SDGS-優質教育
+        - 5-SDGS-性別平權
+        - 6-SDGS-乾淨飲用水
+        - 7-SDGS-人人可負擔的乾淨能源
+        - 8-SDGS-良好就業和經濟成長
+        - 9-SDGS-工業化、創新及基礎建設
+        - 10-SDGS-消弭不平等
+        - 11-SDGS-永續城鄉
+        - 12-SDGS-負責任生產消費循環
+        - 13-SDGS-氣候變遷對策
+        - 14-SDGS-海洋生態
+        - 15-SDGS-陸域生態
+        - 16-SDGS-和平、正義和公平的制度
+        - 17-SDGS-全球夥伴關係
+        - 18-行政制度變革與民主治理
+        - 19-新聞訊息與媒體識讀
+        - 20-開放資料與開源社群基礎建設
   - type: textarea
     id: note
     attributes:
