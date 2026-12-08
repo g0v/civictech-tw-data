@@ -73,8 +73,8 @@ function validate(f, errors) {
       if (!/^[^\s#,]{1,80}$/.test(ch)) errors.push(`「g0v Slack 頻道」只要填頻道名稱，現在是「${s}」`);
       else v[k] = ch;
     } else if (k === 'categories') {
-      // 複選下拉選單送來的是「a, b」。分類名稱裡只有全形頓號，不會被切開
-      v[k] = s.split(/,\s*/).map((c) => c.trim()).filter(Boolean);
+      // 用逗號分（半形全形都收）。分類名稱裡只有頓號「、」，不會被切開；編號與名稱的對應在 handleNew 做
+      v[k] = s.split(/\s*[,，]\s*/).map((c) => c.trim()).filter(Boolean);
     } else {
       v[k] = s.replace(/\s+/g, ' ').slice(0, 200);
     }
@@ -124,7 +124,14 @@ async function handleNew(issue, projects) {
   const same = f.name && projects.records.find((r) => (r.fields['project name'] ?? '').trim().toLowerCase() === f.name.toLowerCase());
   if (same) errors.push(`已經有叫「${same.fields['project name'].trim()}」的專案（\`${same.id}\`）。要更正它的資料，請從 civictech.tw 專案頁的「建議修改」進來`);
   const known = new Set(projects.records.flatMap((r) => (r.fields['影響力類別'] ?? []).map((c) => c.name)));
-  for (const c of f.categories ?? []) if (!known.has(c)) errors.push(`不認得的影響力類別：「${c}」`);
+  // 影響力類別可以填完整名稱（civictech.tw/new 帶過來的）、編號（「19」）或去掉編號的名稱（「新聞訊息與媒體識讀」）
+  const resolveCategory = (c) => known.has(c) ? c
+    : [...known].find((k) => (/^\d+$/.test(c) && k.startsWith(`${c}-`)) || k.replace(/^\d+-(SDGS-)?/, '') === c);
+  if (f.categories) {
+    const resolved = f.categories.map((c) => [c, resolveCategory(c)]);
+    for (const [c, r] of resolved) if (!r) errors.push(`不認得的影響力類別：「${c}」，請填 1 到 20 的編號`);
+    f.categories = [...new Set(resolved.map(([, r]) => r).filter(Boolean))];
+  }
   if (errors.length) return { ok: false, errors };
 
   const changes = Object.entries(TO_AIRTABLE)
