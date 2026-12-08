@@ -46,10 +46,11 @@ body:
       label: 專案文件
       placeholder: "共筆、簡報或說明文件的網址"
   - type: input
-    id: facebook
+    id: venue
     attributes:
-      label: Facebook
-      placeholder: "https://www.facebook.com/…"
+      label: 討論的地方
+      description: 想參與或想問問題的人該去哪裡找你們。g0v Slack 頻道填「#頻道名稱」，其他填網址（Discord、LINE 社群、Facebook 社團或粉專、GitHub Discussions…）
+      placeholder: "#頻道名稱 或 https://…"
   - type: textarea
     id: reason
     attributes:

@@ -29,14 +29,14 @@ const LABELS = {
   '官方網站': 'website', '原始碼': 'github', '專案文件': 'document', 'Facebook': 'facebook',
   '為什麼要改': 'reason',
   // 新增專案的表單才有
-  'g0v Slack 頻道': 'slack', '影響力類別': 'categories', '補充說明': 'note',
+  '討論的地方': 'venue', '影響力類別': 'categories', '補充說明': 'note',
 };
 // 表單欄位 → Airtable 欄位。apply-edit.mjs 另外會擋掉非純文字的欄位
 const TO_AIRTABLE = {
   name: 'project name', name_en: 'project name EN', intro: 'Intro',
   website: 'Website URL', github: 'github', document: 'document', facebook: 'Facebook Page Link',
-  slack: 'slack channel',
 };
+// 「討論的地方」不在上面：要先判斷是 Slack 頻道還是網址，才知道寫進哪一欄（見 classifyVenue）
 const URL_FIELDS = new Set(['website', 'github', 'document', 'facebook']);
 // civictech.tw 用這三個欄位算專案頁網址（civictech.tw 的 src/lib/projects.ts baseSlug）
 const SLUG_FIELDS = new Set(['name', 'name_en', 'github']);
@@ -68,10 +68,8 @@ function validate(f, errors) {
       else v[k] = s.slice(0, 500);
     } else if (k === 'intro' || k === 'reason' || k === 'note') {
       v[k] = s.slice(0, 2000);
-    } else if (k === 'slack') {
-      const ch = s.replace(/^#/, '');
-      if (!/^[^\s#,]{1,80}$/.test(ch)) errors.push(`「g0v Slack 頻道」只要填頻道名稱，現在是「${s}」`);
-      else v[k] = ch;
+    } else if (k === 'venue') {
+      v[k] = s.slice(0, 500);
     } else if (k === 'categories') {
       // 用逗號分（半形全形都收）。分類名稱裡只有頓號「、」，不會被切開；編號與名稱的對應在 handleNew 做
       v[k] = s.split(/\s*[,，]\s*/).map((c) => c.trim()).filter(Boolean);
@@ -109,6 +107,52 @@ async function author(issue) {
 
 const show = (v) => (v == null || v === '' ? '（空）' : String(v).replace(/\|/g, '\\|').replace(/\n+/g, ' '));
 
+// g0v Slack 的頻道清單：封存站首頁每個頻道的 title 屬性是 Slack 給的完整 JSON（名稱、ID、建立時間）。
+// 公開、不用 token。新開的頻道幾天內就會出現（2026-12-08 看到 12/02 建的）；私人頻道永遠不會有。
+// 連不上就回 null，呼叫端改成「沒能核對」，不擋下送出
+const SLACK_INDEX = process.env.SLACK_INDEX_SOURCE || 'https://g0v-slack-archive.g0v.ronny.tw/';
+const unescapeHtml = (s) => s.replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+export async function loadSlackChannels(source = SLACK_INDEX) {
+  try {
+    const html = /^https?:\/\//.test(source) ? await (await fetch(source)).text() : await readFile(source, 'utf8');
+    const byName = new Map(), byId = new Map();
+    for (const m of html.matchAll(/title="(\{[^"]*\})"/g)) {
+      let c;
+      try { c = JSON.parse(unescapeHtml(m[1])); } catch { continue; }
+      if (!c.is_channel || !c.name) continue;
+      byName.set(c.name.toLowerCase(), c.name);
+      byId.set(c.id, c.name);
+    }
+    return byName.size ? { byName, byId } : null;
+  } catch {
+    return null;
+  }
+}
+
+// 「討論的地方」寫進哪一欄：Slack 頻道（#名稱、頻道網址、封存站網址）→ slack channel，其他網址 → non-slack。
+// Slack 網址很常見：在 Slack 裡「複製連結」拿到的就是它，所以不能只看開頭有沒有 #
+export function classifyVenue(raw, channels) {
+  const v = raw.trim();
+  const id = v.match(/(?:slack\.com\/archives\/|slack\.com\/client\/T\w+\/|g0v-slack-archive\.g0v\.ronny\.tw\/index\/channel\/)([CG][A-Z0-9]+)/)?.[1];
+  if (id) {
+    const name = channels?.byId.get(id);
+    if (name) return { field: 'slack channel', to: name };
+    return { error: `「討論的地方」是 Slack 頻道網址，但${channels ? '對不到是哪個公開頻道' : '這次沒能連上 g0v Slack 封存站'}，請改填「#頻道名稱」` };
+  }
+  if (/^https?:\/\/\S+$/.test(v)) return { field: 'non-slack', to: v };
+  const name = v.replace(/^#/, '');
+  if (/^[\p{L}\p{N}_-]{1,80}$/u.test(name)) {
+    if (!channels) return { field: 'slack channel', to: name, warn: `這次沒能連上 g0v Slack 封存站，沒核對 #${name} 是否存在。` };
+    const hit = channels.byName.get(name.toLowerCase());
+    if (hit) return { field: 'slack channel', to: hit };
+    return { field: 'slack channel', to: name, warn: `g0v Slack 封存站找不到 #${name}：新開的頻道可能還沒收錄，也可能打錯字或是私人頻道。` };
+  }
+  return { error: `「討論的地方」請填 g0v Slack 頻道（#頻道名稱）或討論區的網址，現在是「${v}」` };
+}
+
+// civictech.tw/new 勾的影響力類別寫在補充說明的這一行（GitHub 的下拉選單不吃網址參數）
+const NOTE_CATEGORIES = /^建議影響力類別[:：]\s*(.+)$/m;
+
 const normUrl = (u) => (u ?? '').trim().toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/\/+$/, '');
 
 // 跟 sync.mjs 的個資掃描同一組規則：那邊掃到沒審過的會讓整個同步失敗，所以合併前就要知道
@@ -127,17 +171,33 @@ async function handleNew(issue, projects) {
   // 影響力類別可以填完整名稱（civictech.tw/new 帶過來的）、編號（「19」）或去掉編號的名稱（「新聞訊息與媒體識讀」）
   const resolveCategory = (c) => known.has(c) ? c
     : [...known].find((k) => (/^\d+$/.test(c) && k.startsWith(`${c}-`)) || k.replace(/^\d+-(SDGS-)?/, '') === c);
-  if (f.categories) {
-    const resolved = f.categories.map((c) => [c, resolveCategory(c)]);
-    for (const [c, r] of resolved) if (!r) errors.push(`不認得的影響力類別：「${c}」，請填 1 到 20 的編號`);
-    f.categories = [...new Set(resolved.map(([, r]) => r).filter(Boolean))];
+  const warn = [];
+  // 下拉選單的值一定認得；補充說明那一行是人可以改的文字，認不得的只提醒、不擋
+  const fromNote = f.note?.match(NOTE_CATEGORIES)?.[1].split(/\s*[,，]\s*/).filter(Boolean) ?? [];
+  const cats = [];
+  for (const c of f.categories ?? []) {
+    const r = resolveCategory(c);
+    if (r) cats.push(r); else errors.push(`不認得的影響力類別：「${c}」`);
+  }
+  for (const c of fromNote) {
+    const r = resolveCategory(c);
+    if (r) cats.push(r); else warn.push(`補充說明裡的「建議影響力類別」有一個認不得：「${c}」，沒有寫進申請檔。`);
+  }
+  f.categories = [...new Set(cats)];
+
+  let venue;
+  if (f.venue) {
+    venue = classifyVenue(f.venue, await loadSlackChannels());
+    if (venue.error) errors.push(venue.error);
+    if (venue.warn) warn.push(venue.warn);
   }
   if (errors.length) return { ok: false, errors };
 
   const changes = Object.entries(TO_AIRTABLE)
     .filter(([k]) => f[k])
     .map(([k, field]) => ({ key: k, field, from: null, to: f[k] }));
-  if (f.categories?.length) changes.push({ key: 'categories', field: '影響力類別', from: null, to: f.categories });
+  if (venue) changes.push({ key: 'venue', field: venue.field, from: null, to: venue.to });
+  if (f.categories.length) changes.push({ key: 'categories', field: '影響力類別', from: null, to: f.categories });
 
   const edit = {
     dataset: 'tech',
@@ -151,7 +211,6 @@ async function handleNew(issue, projects) {
   lines.push('| 欄位 | 值 |', '|---|---|');
   for (const c of changes) lines.push(`| ${FIELD_NAME[c.key]} | ${show(Array.isArray(c.to) ? c.to.join('、') : c.to)} |`);
   lines.push('');
-  const warn = [];
   // 網址相同不一定是重複（同一個組織的 GitHub），所以只提醒
   for (const k of ['website', 'github']) {
     const hit = f[k] && projects.records.find((r) => normUrl(r.fields[TO_AIRTABLE[k]]) === normUrl(f[k]));
@@ -194,6 +253,14 @@ export async function handle(issue, projects) {
   const changes = Object.entries(TO_AIRTABLE)
     .filter(([k, field]) => f[k] && f[k] !== (record.fields[field] ?? '').trim())
     .map(([k, field]) => ({ key: k, field, from: record.fields[field] ?? null, to: f[k] }));
+  const venueWarn = [];
+  if (f.venue) {
+    const venue = classifyVenue(f.venue, await loadSlackChannels());
+    if (venue.error) return { ok: false, errors: [venue.error] };
+    if (venue.warn) venueWarn.push(venue.warn);
+    const now = String(record.fields[venue.field] ?? '').trim().replace(/^#/, '');
+    if (venue.to !== now) changes.push({ key: 'venue', field: venue.field, from: record.fields[venue.field] ?? null, to: venue.to });
+  }
   if (!changes.length) return { ok: false, errors: ['沒有填任何跟現在不一樣的欄位'] };
 
   const edit = {
@@ -210,7 +277,11 @@ export async function handle(issue, projects) {
   lines.push('| 欄位 | 現在 | 改成 |', '|---|---|---|');
   for (const c of changes) lines.push(`| ${FIELD_NAME[c.key]} | ${show(c.from)} | **${show(c.to)}** |`);
   lines.push('');
-  const warn = [];
+  const warn = [...venueWarn];
+  // 專案頁的「討論在哪裡」主要來自 AI insight 第四行，改了討論處，那一行也要跟著改，不然頁面還是舊的
+  if (changes.some((c) => c.key === 'venue')) {
+    warn.push('改到討論的地方：合併前請把這筆的 AI insight「討論在哪裡」那一行也一起更新（加進同一份申請檔）。');
+  }
   if (changes.some((c) => SLUG_FIELDS.has(c.key))) {
     warn.push('改到名稱、英文名稱或原始碼網址，**civictech.tw 上這個專案頁的網址可能會跟著變**，舊連結會失效。');
   }
