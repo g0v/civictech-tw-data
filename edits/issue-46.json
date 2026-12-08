@@ -1,0 +1,32 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "create": true,
+  "issue": 46,
+  "changes": [
+    {
+      "field": "project name",
+      "from": null,
+      "to": "測試"
+    },
+    {
+      "field": "Intro",
+      "from": null,
+      "to": "123"
+    },
+    {
+      "field": "non-slack",
+      "from": null,
+      "to": "https://feat-new-project-page.civictech-tw.pages.dev/p/new"
+    },
+    {
+      "field": "影響力類別",
+      "from": null,
+      "to": [
+        "1-SDGS-終結貧窮",
+        "4-SDGS-優質教育",
+        "7-SDGS-人人可負擔的乾淨能源"
+      ]
+    }
+  ]
+}
