@@ -105,12 +105,17 @@ async function linkIndex(baseId, tables, field) {
   return { byId, byName };
 }
 
-// 新增專案要寫進哪一列：已經有同名的就用那一筆（重跑），否則挑最早的空白列
+// 新增專案要寫進哪一列：已經有同名的就用那一筆（重跑），否則挑 Grid view 由上往下第一個空白列。
+// 不能照 createdTime 排：空白列全是 2026-05-02 同一秒匯入的，同秒時只能比 record id，
+// 而 id 是亂數，挑到的列在畫面上會跳到中間（2026-12-08 第一次實測寫進了第 797 列，空白列從 682 開始）。
+// 帶 view 參數時 API 照那個 view 的排序回傳，跟管理員在 Airtable 看到的順序一樣。
 async function pickRow(baseId, table, changes) {
   const primary = table.fields.find((f) => f.id === table.primaryFieldId);
   const name = changes.find((c) => c.field.id === primary.id)?.to;
   if (!name) fail(`新增專案一定要填「${primary.name}」`);
-  const records = await listAll(baseId, table.id);
+  const view = table.views.find((v) => v.type === 'grid');
+  if (!view) fail(`表「${table.name}」沒有 Grid view，不知道空白列的順序`);
+  const records = await listAll(baseId, table.id, `&view=${view.id}`);
 
   const same = records.filter((r) => String(r.fields[primary.id] ?? '').trim() === name.trim());
   if (same.length > 1) fail(`已經有 ${same.length} 筆叫「${name}」的專案，不知道該寫哪一筆`);
@@ -120,12 +125,11 @@ async function pickRow(baseId, table, changes) {
   }
 
   const editable = new Set(table.fields.filter((f) => !COMPUTED_TYPES.has(f.type)).map((f) => f.id));
-  const blank = records
-    .filter((r) => !Object.keys(r.fields).some((id) => editable.has(id)))
-    .sort((a, b) => a.createdTime.localeCompare(b.createdTime) || a.id.localeCompare(b.id));
+  const rows = records.map((r, i) => ({ r, row: i + 1 }));
+  const blank = rows.filter(({ r }) => !Object.keys(r.fields).some((id) => editable.has(id)));
   if (!blank.length) fail('專案表沒有空白列了。免費方案不能新增列，要先清出空白列或升級方案');
-  console.log(`寫進空白列 ${blank[0].id}（還剩 ${blank.length - 1} 筆空白列）\n`);
-  return blank[0].id;
+  console.log(`寫進空白列 ${blank[0].r.id}（「${view.name}」第 ${blank[0].row} 列，還剩 ${blank.length - 1} 筆空白列）\n`);
+  return blank[0].r.id;
 }
 
 async function main() {
