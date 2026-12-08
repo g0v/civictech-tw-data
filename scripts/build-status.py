@@ -151,10 +151,13 @@ A(f"""<!doctype html>
     function stored() {{ try {{ return localStorage.getItem("theme"); }} catch (e) {{ return null; }} }}
     function apply() {{
       var s = stored();
-      root.dataset.theme = s === "light" || s === "dark" ? s : mq.matches ? "dark" : "light";
+      var mode = s === "light" || s === "dark" ? s : "system";
+      root.dataset.themeMode = mode;
+      root.dataset.theme = mode === "system" ? (mq.matches ? "dark" : "light") : mode;
     }}
     apply();
     mq.addEventListener("change", apply);
+    window.addEventListener("storage", function (e) {{ if (e.key === "theme" || e.key === null) apply(); }});
   }})();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -206,11 +209,13 @@ body{{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-s
   transition:color .2s ease,background-color .2s ease}}
 .topbar nav a.icon-btn{{color:var(--ink-muted)}}
 .icon-btn:hover,.topbar nav a.icon-btn:hover{{color:var(--ink);background:var(--surface-2)}}
-.icon-sun{{display:none}}
-html[data-theme="dark"] .icon-sun{{display:block}}
-html[data-theme="dark"] .icon-moon{{display:none}}
+.icon-system,.icon-sun,.icon-moon{{display:none}}
+html:not([data-theme-mode="light"]):not([data-theme-mode="dark"]) .icon-system{{display:block}}
+html[data-theme-mode="light"] .icon-sun{{display:block}}
+html[data-theme-mode="dark"] .icon-moon{{display:block}}
 html:not([data-theme]) .theme-toggle{{display:none}}
 @media (max-width:480px){{.topbar nav{{gap:.8rem}} .topbar nav .home{{display:none}}}}
+@media (max-width:420px){{.topbar nav{{gap:.7rem}} .topbar div{{gap:.5rem}} .topbar nav a.icon-btn{{display:none}}}}
 main{{max-width:900px;margin:0 auto;padding:40px 16px 80px}}
 h1,h2{{letter-spacing:-.02em;line-height:1.25;text-wrap:balance}}
 h1{{font-size:1.75rem;font-weight:650;margin:0 0 .4rem}}
@@ -263,9 +268,9 @@ svg text{{fill:var(--ink-muted);font-size:11px}}
   box-shadow:inset 0 0 0 1px var(--accent)}}
 </style></head><body>
 <header class="topbar"><div><a class="brand" href="/">data.civictech<span>.tw</span></a>
-<nav><a href="/">資料 API</a><a href="/status" aria-current="page">運作狀況</a><a class="home" href="https://civictech.tw">回主站</a>
+<nav><a href="/">資料 API</a><a href="/flow">資料流動</a><a href="/status" aria-current="page">運作狀況</a><a class="home" href="https://civictech.tw">回主站</a>
 <a class="icon-btn" href="https://github.com/g0v/civictech-tw-data" aria-label="GitHub 原始碼" title="GitHub 原始碼"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
-<button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="切換淺色／深色模式"><svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></nav></div></header>
+<button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="跟隨系統（點擊切換成淺色模式）" title="跟隨系統（點擊切換成淺色模式）"><svg class="icon-system" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg><svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></nav></div></header>
 <main>
 <h1>civictech.tw 運作狀況</h1>
 <p class="sub">每日 04:00 自動更新　·　產生於 <time id="generated" datetime="{now.isoformat(timespec='seconds')}">{now:%Y-%m-%d %H:%M}</time>（台灣時間）</p>
@@ -423,17 +428,24 @@ API 在 <a href="/">data.civictech.tw</a>　·　<a href="https://civictech.tw">
       g.parentNode.insertAdjacentElement("afterend", p);
     }}
   }})();
-  // 圖示顯示「按下去會變成什麼」：淺色時是月亮、深色時是太陽
+  // 跟 civictech.tw 同一套：跟隨系統 → 淺色 → 深色 → 跟隨系統；圖示顯示「目前模式」
   (function () {{
+    var ORDER = ["system", "light", "dark"];
+    var LABELS = {{ system: "跟隨系統（點擊切換成淺色模式）", light: "淺色模式（點擊切換成深色模式）", dark: "深色模式（點擊切換成跟隨系統）" }};
     var btn = document.getElementById("theme-toggle"), root = document.documentElement;
-    function label() {{ btn.setAttribute("aria-label", root.dataset.theme === "dark" ? "切換成淺色模式" : "切換成深色模式"); }}
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    function mode() {{ var m = root.dataset.themeMode; return m === "light" || m === "dark" ? m : "system"; }}
+    function label() {{ btn.setAttribute("aria-label", LABELS[mode()]); btn.setAttribute("title", LABELS[mode()]); }}
     label();
     btn.addEventListener("click", function () {{
-      var next = root.dataset.theme === "dark" ? "light" : "dark";
-      try {{ localStorage.setItem("theme", next); }} catch (e) {{ /* 存不進去就只換這一頁 */ }}
-      root.dataset.theme = next;
+      var next = ORDER[(ORDER.indexOf(mode()) + 1) % ORDER.length];
+      try {{ if (next === "system") localStorage.removeItem("theme"); else localStorage.setItem("theme", next); }}
+      catch (e) {{ /* 存不進去就只換這一頁 */ }}
+      root.dataset.themeMode = next;
+      root.dataset.theme = next === "system" ? (mq.matches ? "dark" : "light") : next;
       label();
     }});
+    mq.addEventListener("change", label);
   }})();
 </script>
 </body></html>""")

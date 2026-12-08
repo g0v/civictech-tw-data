@@ -2,7 +2,7 @@
 
 台灣公民科技資料庫（[civictech.tw](https://civictech.tw)）的開放資料出口。每週一從 Airtable 匯出成靜態 JSON，提供公開、免 token、免 rate limit 的唯讀取用。
 
-Open data export for the Taiwan Civic Tech Database ([civictech.tw](https://civictech.tw)). Synced daily from Airtable into static JSON — publicly readable, no token, no rate limit.
+Open data export for the Taiwan Civic Tech Database ([civictech.tw](https://civictech.tw)). Synced weekly (Mondays) from Airtable into static JSON — publicly readable, no token, no rate limit.
 
 **授權 License**：資料 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hant)（姓名標示「g0v civictech.tw」）／程式碼 [MIT](LICENSE)
 
