@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T11:57:09+00:00",
+  "generated_at": "2026-12-08T20:22:43+00:00",
   "host": "civictech.tw",
   "retention_note": "Cloudflare 免費版 RUM 資料約保留半年；本檔是為了讓資料過期後仍留得住。",
   "oldest_queryable": "2026-06-11",
   "earliest_data": "2026-06-09",
   "latest_data": "2026-12-08",
   "days_with_traffic": 133,
-  "total_pageviews": 5040,
+  "total_pageviews": 5050,
   "total_visits": 3310,
   "sites": {
     "ed3980eafa224201807b702455184599": {
-      "pageviews": 3890,
+      "pageviews": 3900,
       "visits": 2160,
       "first_day": "2026-08-22",
       "last_day": "2026-12-08",
@@ -56,7 +56,7 @@
       "days": 28
     },
     "2026-12": {
-      "count": 990,
+      "count": 1000,
       "visits": 470,
       "days": 8
     }
@@ -591,14 +591,14 @@
       "visits": 60
     },
     "2026-12-08": {
-      "count": 70,
+      "count": 80,
       "visits": 30
     }
   },
   "dimensions_recent_180d": {
     "refererHost": {
       "(無／直接進入)": 2090,
-      "civictech.tw": 1730,
+      "civictech.tw": 1740,
       "www.google.com": 630,
       "g0v.hackmd.io": 150,
       "www.facebook.com": 100,
@@ -624,7 +624,7 @@
       "reurl.cc": 10
     },
     "countryName": {
-      "TW": 4320,
+      "TW": 4330,
       "US": 520,
       "CN": 80,
       "NO": 30,
@@ -642,12 +642,12 @@
       "TH": 10
     },
     "deviceType": {
-      "desktop": 3630,
+      "desktop": 3640,
       "mobile": 1390,
       "tablet": 110
     },
     "userAgentBrowser": {
-      "Chrome": 2930,
+      "Chrome": 2940,
       "ChromeMobile": 690,
       "MobileSafari": 350,
       "Unknown": 250,
@@ -667,8 +667,8 @@
       "/c/budget": 140,
       "/data": 110,
       "/p/%E7%AB%8B%E6%B3%95%E9%99%A2%E5%9C%8B%E6%9C%83%E9%A0%BB%E9%81%93ai%E5%8D%B3%E6%99%82%E8%BD%89%E6%8F%9B%E9%80%90%E5%AD%97%E7%A8%BF-legislatureai": 90,
+      "/c/ecology": 60,
       "/g/ai-applications": 50,
-      "/c/ecology": 50,
       "/g/government-budget": 50,
       "/g/data-visualization": 50,
       "/c/local": 50,
