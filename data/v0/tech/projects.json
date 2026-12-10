@@ -11,7 +11,7 @@
     "label": "公民科技專案",
     "id": "tblDkM54gu9kbmAbW"
   },
-  "recordCount": 680,
+  "recordCount": 682,
   "fields": [
     {
       "id": "fldRxrQ1qAuQfqDOS",
@@ -21742,7 +21742,8 @@
             "name": "3-SDGS-健全生活品質"
           }
         ],
-        "AI insight": "做什麼：用手機找附近廁所的工具\n給誰、解決什麼：出門在外需要找廁所的人\n怎麼運作：用手機一鍵導航到附近廁所，也整理熱門景點的廁所\n討論在哪裡：開發公司瑪帛科技的 Facebook 粉絲專頁",
+        "AI insight": "做什麼：用手機查周邊廁所與設施資訊的地圖\n給誰、解決什麼：外出有需求，卻找不到合適廁所的人\n怎麼運作：民眾自行新增廁所、共同回報設施狀況，也能一鍵導航\n討論在哪裡：開發公司瑪帛科技的 Facebook 粉絲專頁",
+        "Intro": "用手機快速查詢周邊廁所與設施資訊的廁所地圖，結合大眾自主新增與共同回報，解決外出有需求卻找不到合適廁所的困擾。",
         "AI insight generated": "2026-12-07",
         "project name": "917厝邊 - 廁所地圖",
         "標籤": [
@@ -21751,7 +21752,8 @@
             "name": "環境-廁所"
           }
         ],
-        "Website URL": "https://www.mabow.com.tw/product_goodhood.html"
+        "Website URL": "https://www.mabow.com.tw/product_goodhood.html",
+        "project name EN": "917 toilet"
       }
     },
     {
@@ -26235,6 +26237,53 @@
         ],
         "Website URL": "https://check.vtaiwan.tw/",
         "project name EN": "Fact Check API"
+      }
+    },
+    {
+      "id": "rec9mKSVnCZibNGQk",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "影響力類別": [
+          {
+            "id": "rec2Tb3wIdxoRKePG",
+            "name": "4-SDGS-優質教育"
+          }
+        ],
+        "Intro": "Study and practice authentic Taiwanese Mandarin through high-quality curated materials, linguistic fundamentals, and established methodologies.",
+        "project name": "TaiwanCards",
+        "github": "https://github.com/taiwancards",
+        "標籤": [
+          {
+            "id": "reckSHnHZfmEmmDIm",
+            "name": "社會文化-文字 / 語言 / 發音"
+          }
+        ],
+        "Website URL": "https://taiwancards.app/",
+        "補充內容筆記區": "https://g0v-slack-archive.g0v.ronny.tw/index/channel/C012AG0SC0H#ts-1796715271.1459"
+      }
+    },
+    {
+      "id": "rec9oeYl4rtXIKynB",
+      "createdTime": "2026-05-02T21:00:43.000Z",
+      "fields": {
+        "Intro": "「Power Drink 請支援收飲」是我們發起的一個「幫醫護人員/防疫相關人員訂飲料」的計劃，我們會以每次 100 杯的方式，透過集資贈送飲料、能量飲、巧克力牛奶等給在醫護現場的工作人員。",
+        "project name": "Power Drink 請支援收飲",
+        "標籤": [
+          {
+            "id": "recmNjusE9u9rOH6X",
+            "name": "對策_群眾外包 Crowdsourcing"
+          },
+          {
+            "id": "rec2KjjESBbnmnzdY",
+            "name": "捐款"
+          },
+          {
+            "id": "recTbVXCmn68RATTG",
+            "name": "物資捐贈"
+          }
+        ],
+        "Website URL": "https://powerdrinks.tw/",
+        "補充內容筆記區": "https://www.facebook.com/Powerdrinks.tw/posts/pfbid037Kqy5HJhdLF1YET2k4moj36cQaCSb9uJZ5ES6FFjVWyGgqzy27fZrbK7tHc3Szd8l"
       }
     }
   ]

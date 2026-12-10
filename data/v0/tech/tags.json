@@ -11,7 +11,7 @@
     "label": "標籤",
     "id": "tbldJciCsar1CCjYx"
   },
-  "recordCount": 151,
+  "recordCount": 152,
   "fields": [
     {
       "id": "fldGLkzEjr1wVn5CX",
@@ -877,6 +877,10 @@
           {
             "id": "recu8RFYnCVjJIxhL",
             "name": "物資捐贈類專案"
+          },
+          {
+            "id": "rec9oeYl4rtXIKynB",
+            "name": "Power Drink 請支援收飲"
           }
         ],
         "tag": "物資捐贈"
@@ -2377,6 +2381,10 @@
           {
             "id": "rec8ntZWXOAmFXoUj",
             "name": "臺灣熱地圖"
+          },
+          {
+            "id": "rec9oeYl4rtXIKynB",
+            "name": "Power Drink 請支援收飲"
           }
         ],
         "tag": "對策_群眾外包 Crowdsourcing"
@@ -2620,6 +2628,10 @@
           {
             "id": "rec984P0KprlP296S",
             "name": "練台羅 Liān Tâi-lô 一起練習基本功"
+          },
+          {
+            "id": "rec9mKSVnCZibNGQk",
+            "name": "TaiwanCards"
           }
         ],
         "tag": "社會文化-文字 / 語言 / 發音"
@@ -2653,6 +2665,19 @@
           }
         ],
         "tag": "通用 / 無障礙"
+      }
+    },
+    {
+      "id": "rec2KjjESBbnmnzdY",
+      "createdTime": "2026-04-21T02:57:20.000Z",
+      "fields": {
+        "project list": [
+          {
+            "id": "rec9oeYl4rtXIKynB",
+            "name": "Power Drink 請支援收飲"
+          }
+        ],
+        "tag": "捐款"
       }
     },
     {
