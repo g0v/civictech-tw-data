@@ -1,0 +1,18 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "record": "recnoyGWvwhxDCBwj",
+  "issue": 51,
+  "changes": [
+    {
+      "field": "project name EN",
+      "from": null,
+      "to": "917 toilet"
+    },
+    {
+      "field": "Intro",
+      "from": null,
+      "to": "用手機快速查詢周邊廁所與設施資訊的廁所地圖，結合大眾自主新增與共同回報，解決外出有需求卻找不到合適廁所的困擾。"
+    }
+  ]
+}
