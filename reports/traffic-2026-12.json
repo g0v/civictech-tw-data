@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-10T20:22:44+00:00",
+  "generated_at": "2026-12-11T20:17:05+00:00",
   "host": "civictech.tw",
   "retention_note": "Cloudflare 免費版 RUM 資料約保留半年；本檔是為了讓資料過期後仍留得住。",
-  "oldest_queryable": "2026-06-13",
+  "oldest_queryable": "2026-06-14",
   "earliest_data": "2026-06-09",
-  "latest_data": "2026-12-10",
-  "days_with_traffic": 135,
-  "total_pageviews": 5310,
-  "total_visits": 3460,
+  "latest_data": "2026-12-11",
+  "days_with_traffic": 136,
+  "total_pageviews": 5380,
+  "total_visits": 3500,
   "sites": {
     "ed3980eafa224201807b702455184599": {
-      "pageviews": 4160,
-      "visits": 2310,
+      "pageviews": 4230,
+      "visits": 2350,
       "first_day": "2026-08-22",
-      "last_day": "2026-12-10",
-      "days_with_traffic": 81
+      "last_day": "2026-12-11",
+      "days_with_traffic": 82
     },
     "b33b28572f6d4f899b766d715d41689e": {
-      "pageviews": 1100,
-      "visits": 1100,
-      "first_day": "2026-06-14",
+      "pageviews": 1080,
+      "visits": 1080,
+      "first_day": "2026-06-15",
       "last_day": "2026-12-07",
-      "days_with_traffic": 52
+      "days_with_traffic": 51
     }
   },
   "by_month": {
@@ -56,9 +56,9 @@
       "days": 28
     },
     "2026-12": {
-      "count": 1260,
-      "visits": 620,
-      "days": 10
+      "count": 1330,
+      "visits": 660,
+      "days": 11
     }
   },
   "by_date": {
@@ -601,23 +601,28 @@
     "2026-12-10": {
       "count": 160,
       "visits": 100
+    },
+    "2026-12-11": {
+      "count": 70,
+      "visits": 40
     }
   },
   "dimensions_recent_180d": {
     "refererHost": {
-      "(無／直接進入)": 2170,
-      "civictech.tw": 1850,
-      "www.google.com": 680,
+      "(無／直接進入)": 2180,
+      "civictech.tw": 1880,
+      "www.google.com": 700,
       "g0v.hackmd.io": 150,
       "www.facebook.com": 100,
       "l.facebook.com": 70,
       "m.facebook.com": 50,
       "g0v-jothon.kktix.cc": 40,
       "com.slack": 30,
-      "lm.facebook.com": 30,
       "l.instagram.com": 30,
+      "data.civictech.tw": 20,
       "github.com": 20,
       "jothon.g0v.tw": 20,
+      "lm.facebook.com": 20,
       "gemini.google.com": 20,
       "facebook.com": 20,
       "vocus.cc": 10,
@@ -632,7 +637,7 @@
       "reurl.cc": 10
     },
     "countryName": {
-      "TW": 4520,
+      "TW": 4590,
       "US": 560,
       "CN": 90,
       "NO": 30,
@@ -650,37 +655,37 @@
       "TH": 10
     },
     "deviceType": {
-      "desktop": 3830,
-      "mobile": 1440,
+      "desktop": 3860,
+      "mobile": 1480,
       "tablet": 110
     },
     "userAgentBrowser": {
-      "Chrome": 3110,
-      "ChromeMobile": 690,
-      "MobileSafari": 390,
-      "Unknown": 270,
-      "Edge": 220,
-      "Safari": 200,
+      "Chrome": 3400,
+      "ChromeMobile": 520,
+      "MobileSafari": 400,
+      "Unknown": 360,
+      "Safari": 280,
       "ChromeHeadless": 180,
-      "ChromeMobileWebview": 150,
-      "Firefox": 110,
-      "Facebook": 30,
+      "Edge": 180,
+      "Firefox": 170,
+      "ChromeMobileWebview": 60,
       "ChromeDerivative": 20,
-      "SamsungInternet": 10
+      "SamsungInternet": 20,
+      "Facebook": 20
     },
     "requestPath": {
-      "/": 2910,
+      "/": 2940,
       "/c/budget": 150,
       "/g": 140,
       "/w": 140,
       "/data": 120,
-      "/p/%E7%AB%8B%E6%B3%95%E9%99%A2%E5%9C%8B%E6%9C%83%E9%A0%BB%E9%81%93ai%E5%8D%B3%E6%99%82%E8%BD%89%E6%8F%9B%E9%80%90%E5%AD%97%E7%A8%BF-legislatureai": 90,
-      "/c/health": 70,
+      "/p/%E7%AB%8B%E6%B3%95%E9%99%A2%E5%9C%8B%E6%9C%83%E9%A0%BB%E9%81%93ai%E5%8D%B3%E6%99%82%E8%BD%89%E6%8F%9B%E9%80%90%E5%AD%97%E7%A8%BF-legislatureai": 110,
+      "/c/health": 80,
       "/c/ecology": 60,
       "/g/government-budget": 60,
       "/c/local": 60,
+      "/g/data-visualization": 60,
       "/g/ai-applications": 50,
-      "/g/data-visualization": 50,
       "/c/facts": 50,
       "/p/twbudget": 50,
       "/p/legislator-voting-guide": 40,
@@ -690,8 +695,8 @@
       "/p/917%E5%8E%9D%E9%82%8A-%E5%BB%81%E6%89%80%E5%9C%B0%E5%9C%96": 30,
       "/g/maps-and-gis": 30,
       "/c/community": 30,
-      "/c/rights": 30,
       "/p/cc0-centences": 30,
+      "/c/rights": 30,
       "/p/%E5%85%A8%E7%90%83%E5%8B%95%E7%89%A9%E7%8F%BE%E5%A0%B4-animalia-live": 30,
       "/data/sdg/14": 30,
       "/p/sch001": 20,
@@ -717,15 +722,15 @@
       "/p/%E6%B3%95%E5%BE%8B%E5%81%B5%E6%8E%A2-%E5%85%8D%E8%B2%BB-ai-%E6%B3%95%E5%BE%8B%E8%AB%AE%E8%A9%A2": 10,
       "/w/20": 10,
       "/p/%E5%B7%A1%E5%B1%B1%E5%93%A1%E5%9C%B0%E5%9C%96": 10,
-      "/c/landuse": 10,
       "/c/housing": 10,
+      "/c/landuse": 10,
       "/p/uniway-%E8%83%BD%E5%8E%BB%E5%93%AA%E4%BA%9B%E4%BA%A4%E6%8F%9B%E5%AD%B8%E6%A0%A1-%E4%B8%80%E6%AC%A1%E7%9C%8B%E6%B8%85%E6%A5%9A": 10,
       "/p/talk-to-the-city-t3c": 10,
       "/c/disaster": 10,
       "/p/vaxx-tw": 10,
-      "/p/openbudget-%E6%94%BF%E5%BA%9C%E9%A0%90%E7%AE%97%E6%9F%A5%E8%A9%A2": 10,
-      "/p/civic-talk": 10,
       "/p/%E8%87%BA%E7%81%A3%E7%8F%8A%E7%91%9A%E7%A4%81%E9%AB%94%E6%AA%A2%E8%A8%88%E7%95%AB": 10,
+      "/p/civic-talk": 10,
+      "/p/openbudget-%E6%94%BF%E5%BA%9C%E9%A0%90%E7%AE%97%E6%9F%A5%E8%A9%A2": 10,
       "/g/regional-revitalization": 10,
       "/p/lee-su-threads-automatically-displays-location-i": 10,
       "/p/taiwan-gods-hand-project": 10,
@@ -734,8 +739,8 @@
       "/p/%E5%8F%B0%E7%81%A3%E7%88%AC%E8%A1%8C%E9%A1%9E%E5%9B%9E%E5%A0%B1-taiwan-reptile-report-program": 10,
       "/p/%E5%8F%B0%E7%81%A3%E9%96%80%E7%89%8C%E7%B6%93%E7%B7%AF%E5%BA%A6%E6%9F%A5%E8%A9%A2-%E5%8F%B0%E7%81%A3%E9%96%80%E7%89%8C%E5%9C%B0%E5%9D%80%E8%BD%89%E7%B6%93%E7%B7%AF%E5%BA%A6-api-taiwan-address": 10,
       "/p/cofacts/edit": 10,
-      "/p/%E4%B8%AD%E5%A4%AE%E6%94%BF%E5%BA%9C%E7%B8%BD%E9%A0%90%E7%AE%97%E6%A1%88%E5%AF%A9%E6%9F%A5%E7%9B%A3%E7%9D%A3%E5%B9%B3%E5%8F%B0": 10,
       "/p/%E5%9C%8B%E5%9C%9F%E5%88%A9%E7%94%A8%E7%9B%A3%E6%B8%AC": 10,
+      "/p/%E4%B8%AD%E5%A4%AE%E6%94%BF%E5%BA%9C%E7%B8%BD%E9%A0%90%E7%AE%97%E6%A1%88%E5%AF%A9%E6%9F%A5%E7%9B%A3%E7%9D%A3%E5%B9%B3%E5%8F%B0": 10,
       "/p/inaturalist": 10,
       "/p/%E7%97%85%E5%BE%8C%E4%BA%BA%E7%94%9F-%E4%B8%80%E7%AB%99%E5%BC%8F%E6%9C%8D%E5%8B%99%E7%B6%B2": 10,
       "/p/%E7%A7%92%E6%87%82%E7%81%BD%E5%AE%B3%E6%BD%9B%E5%8B%A2": 10,
@@ -746,8 +751,8 @@
       "/w/18": 10,
       "/p/%E9%AB%98%E9%9B%84%E6%B0%A3%E7%88%86": 10,
       "/g/legislation-tracking": 10,
-      "/p/online-counseling-information": 10,
       "/p/bopobear-%E7%82%BA%E5%A4%96%E5%9C%8B%E4%BA%BA%E8%A8%AD%E8%A8%88%E7%9A%84%E6%B3%A8%E9%9F%B3%E7%AC%A6%E8%99%9F%E5%AD%B8%E7%BF%92%E7%B6%B2%E9%A0%81/edit": 10,
+      "/p/online-counseling-information": 10,
       "/p/%C3%A8%C2%A6%C2%8B%C3%A5%C2%9F%C2%8E%C3%A8%C2%A8%C2%88%C3%A7%C2%95%C2%AB": 10,
       "/p/%E6%A8%B9%E5%B0%8E%E8%88%AA-treeway": 10,
       "/p/%E5%85%AC%E5%8B%99%E4%BA%BA%E5%93%A1%E5%87%BA%E5%9C%8B%E8%80%83%E5%AF%9F%E7%B6%B2": 10,
@@ -766,8 +771,8 @@
       "/data/tags": 10,
       "/p/disinfo": 10,
       "/p/%E6%88%91%E5%80%91%E6%83%B3%E9%80%99%E6%A8%A3%E7%94%9F%E5%B0%8F%E5%AD%A9-%E9%99%AA%E4%BC%B4%E5%AD%95%E7%94%A2%E6%97%85%E7%A8%8B%E7%9A%84%E8%A1%8C%E5%8B%95%E6%89%8B%E5%86%8A": 10,
-      "/p/2020voting-guide": 10,
       "/p/coral-net-%E7%8F%8A%E7%91%9A%E5%BA%95%E8%B3%AA%E7%9B%A3%E6%B8%AC": 10,
+      "/p/2020voting-guide": 10,
       "/p/animal-adoption-platform": 10,
       "/p/taskyventure-%E5%85%92%E7%AB%A5%E4%BB%BB%E5%8B%99%E7%AE%A1%E7%90%86%E5%B9%B3%E5%8F%B0": 10,
       "/p/twcompany": 10,
