@@ -215,7 +215,7 @@
       "format": "線上",
       "venue": null,
       "notes_url": null,
-      "sponsor": "聯發科技開放資料社",
+      "sponsor": "聯發科技開放資料社、AI 麻瓜共學團、開拓文教基金會",
       "promotions": [
         {
           "text": "11/08 週日上下午 g0v 黑客松，台北市重慶南路三段2號2樓",
@@ -238,22 +238,26 @@
       "weekday": "一",
       "series": "AI Monday",
       "series_slug": "ai-monday",
-      "theme": null,
+      "theme": "AI 培力課程推廣經驗",
       "status": "已排定",
       "start_time": "20:00",
       "end_time": "21:30",
       "format": "線上",
       "venue": null,
       "notes_url": null,
-      "sponsor": null,
+      "sponsor": "AI 麻瓜共學團、開拓文教基金會",
       "promotions": [
         {
-          "text": "01/09 週六上下午 g0v 黑客松\n．高雄左營高鐵共構大樓四樓，高雄市新興區七賢一路294號\n．臺北場地，重慶南路三段 2 號 2 樓",
-          "urls": []
+          "text": "01/09 週六上下午 g0v 黑客松，報名網址：https://g0v.hackmd.io/@jothon/g0v-hackathon/\n．高雄左營高鐵共構大樓四樓，高雄市新興區七賢一路294號\n．臺北場地，重慶南路三段 2 號 2 樓",
+          "urls": [
+            "https://g0v.hackmd.io/@jothon/g0v-hackathon/"
+          ]
         },
         {
-          "text": "01/10 週日上下午 g0v 黑客松\n．屏東市讀者城市空間，屏東縣屏東市民生路4-17號\n．臺北場地，重慶南路三段 2 號 2 樓",
-          "urls": []
+          "text": "01/10 週日上下午 g0v 黑客松，報名網址：https://g0v.hackmd.io/@jothon/g0v-hackathon/\n．屏東市讀者城市空間，屏東縣屏東市民生路4-17號\n．臺北場地，重慶南路三段 2 號 2 樓",
+          "urls": [
+            "https://g0v.hackmd.io/@jothon/g0v-hackathon/"
+          ]
         },
         {
           "text": "訂閱揪松團電子報 https://g0v-jothon.oen.tw/",
@@ -285,12 +289,16 @@
       "sponsor": null,
       "promotions": [
         {
-          "text": "01/09 週六下午 g0v 黑客松，暫定 Second Space RED，高雄市新興區七賢一路294號",
-          "urls": []
+          "text": "01/09 週六下午 g0v 黑客松，高雄市高鐵左營站共構大樓四樓 & 臺北市 NPOHUB，報名網址：https://g0v.hackmd.io/@jothon/g0v-hackathon/",
+          "urls": [
+            "https://g0v.hackmd.io/@jothon/g0v-hackathon/"
+          ]
         },
         {
-          "text": "01/10 週日上下午 g0v 黑客松，屏東市讀者城市空間",
-          "urls": []
+          "text": "01/10 週日上下午 g0v 黑客松，屏東市讀者城市空間 & 臺北市 NPOHUB，報名網址：https://g0v.hackmd.io/@jothon/g0v-hackathon/",
+          "urls": [
+            "https://g0v.hackmd.io/@jothon/g0v-hackathon/"
+          ]
         }
       ],
       "talk_ids": [

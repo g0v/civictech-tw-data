@@ -758,7 +758,7 @@
         }
       ],
       "open_slot": false,
-      "duration_min": 10,
+      "duration_min": 20,
       "slides_url": null,
       "video": null,
       "keywords": [],
@@ -781,7 +781,7 @@
         }
       ],
       "open_slot": false,
-      "duration_min": 10,
+      "duration_min": 20,
       "slides_url": null,
       "video": null,
       "keywords": [],
@@ -804,7 +804,7 @@
         }
       ],
       "open_slot": false,
-      "duration_min": 10,
+      "duration_min": 20,
       "slides_url": null,
       "video": null,
       "keywords": [],
@@ -841,8 +841,15 @@
       "kind": "talk",
       "title": null,
       "description": null,
-      "speakers": [],
-      "open_slot": true,
+      "speakers": [
+        {
+          "name": "Dong",
+          "affiliation": null,
+          "affiliation_url": null,
+          "url": null
+        }
+      ],
+      "open_slot": false,
       "duration_min": null,
       "slides_url": null,
       "video": null,
