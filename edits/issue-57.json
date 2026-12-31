@@ -1,0 +1,45 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "create": true,
+  "issue": 57,
+  "changes": [
+    {
+      "field": "project name",
+      "from": null,
+      "to": "台灣駕照通｜汽車筆試圖題練習"
+    },
+    {
+      "field": "project name EN",
+      "from": null,
+      "to": "DrivingTest Taiwan — Visual Practice for the Car Licence Written Test"
+    },
+    {
+      "field": "Intro",
+      "from": null,
+      "to": "台灣駕照通把交通部公路局公開的汽車筆試題庫整理成免費的互動練習，讓準備考照的民眾與交通安全課程的師生，在手機上就能對照標誌、標線和路口情境。選「僅看圖題」可以集中練習 192 道圖題，逐題作答後查看解析，答錯的題目會留在這台裝置的錯題本供複習。"
+    },
+    {
+      "field": "Website URL",
+      "from": null,
+      "to": "https://drivingtest.tw/car/bank"
+    },
+    {
+      "field": "document",
+      "from": null,
+      "to": "https://drivingtest.tw/sources"
+    },
+    {
+      "field": "non-slack",
+      "from": null,
+      "to": "https://github.com/CrabMen/drivingtest.tw/issues"
+    },
+    {
+      "field": "影響力類別",
+      "from": null,
+      "to": [
+        "4-SDGS-優質教育"
+      ]
+    }
+  ]
+}
