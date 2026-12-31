@@ -1,0 +1,40 @@
+{
+  "dataset": "tech",
+  "table": "project list",
+  "create": true,
+  "issue": 55,
+  "changes": [
+    {
+      "field": "project name",
+      "from": null,
+      "to": "台灣農民曆｜22 縣市日出日落與曙暮光查詢"
+    },
+    {
+      "field": "project name EN",
+      "from": null,
+      "to": "Taiwan Sunrise, Sunset and Civil Twilight by County and City"
+    },
+    {
+      "field": "Intro",
+      "from": null,
+      "to": "天開始亮，和太陽升起，是兩個不同的時刻。這個免費工具把中央氣象署的開放資料整理成台灣 22 縣市的每日時間軸，讓民眾安排晨間活動，也讓師生比較同一天各地的日出、日落與晝長。選定日期後，可下載全台對照表（CSV），或把所在地的民用曙光與日出分別加入行事曆（ICS）。"
+    },
+    {
+      "field": "Website URL",
+      "from": null,
+      "to": "https://nongminli.tw/sunrise-sunset"
+    },
+    {
+      "field": "non-slack",
+      "from": null,
+      "to": "https://github.com/CrabMen/nongminli.tw/issues"
+    },
+    {
+      "field": "影響力類別",
+      "from": null,
+      "to": [
+        "4-SDGS-優質教育"
+      ]
+    }
+  ]
+}
