@@ -839,7 +839,7 @@
       "event_id": "2027-01-04-ai-monday",
       "order": 1,
       "kind": "talk",
-      "title": null,
+      "title": "(題目待確認) AI 影片產製經驗分享",
       "description": null,
       "speakers": [
         {
@@ -862,10 +862,17 @@
       "event_id": "2027-01-04-ai-monday",
       "order": 2,
       "kind": "talk",
-      "title": null,
+      "title": "(題目待確認) 3D 地景與建築模型建置經驗分享",
       "description": null,
-      "speakers": [],
-      "open_slot": true,
+      "speakers": [
+        {
+          "name": "RS",
+          "affiliation": null,
+          "affiliation_url": null,
+          "url": null
+        }
+      ],
+      "open_slot": false,
       "duration_min": null,
       "slides_url": null,
       "video": null,
